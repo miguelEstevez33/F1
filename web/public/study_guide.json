@@ -1,0 +1,865 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-16T16:40:58.474448+00:00",
+  "units": [
+    {
+      "unidad": 1,
+      "resumen_corto": "La Física es una ciencia experimental basada en magnitudes medibles. Toda medición posee incertidumbre inevitable; expresar un resultado exige reportar su valor representativo, su error y sus cifras significativas coherentes.",
+      "conceptos_clave": [
+        {
+          "titulo": "Error absoluto, relativo y porcentual",
+          "explicacion": "El error absoluto $\\Delta x$ expresa la cota máxima de incertidumbre con las mismas unidades que la magnitud ($x = \\bar{x} \\pm \\Delta x$). El error relativo $\\varepsilon_r = \\Delta x / |\\bar{x}|$ y el porcentual ($\\varepsilon_{\\%} = 100\\,\\varepsilon_r$) son adimensionales e indican la precisión real de la medición."
+        },
+        {
+          "titulo": "Exactitud vs. Precisión",
+          "explicacion": "La exactitud mide cuán cerca está el promedio de las lecturas del valor verdadero (afectada por errores sistemáticos como un cero mal calibrado). La precisión mide la repetibilidad o baja dispersión entre lecturas (afectada por errores aleatorios)."
+        },
+        {
+          "titulo": "Mediciones directas e indirectas",
+          "explicacion": "En una serie de $N$ mediciones directas bajo las mismas condiciones, el valor representativo es la media aritmética $\\bar{x}$ y la dispersión se acota con el desvío medio o error de apreciación del instrumento (el mayor de ambos)."
+        },
+        {
+          "titulo": "Cifras significativas y redondeo",
+          "explicacion": "El error absoluto se redondea generalmente a 1 cifra significativa (o 2 si empieza con 1), y el valor medido se trunca/redondea en la misma posición decimal que $\\Delta x$. Los ceros a la izquierda nunca son significativos."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Sumar errores relativos cuando las magnitudes se suman o restan: en sumas y restas se suman los errores ABSOLUTOS; en productos y cocientes se suman los errores RELATIVOS.",
+        "Reportar más decimales en el valor central que los que permite la incertidumbre $\\Delta x$ (ej.: escribir $3{,}428 \\pm 0{,}1\\text{ m}$ en vez de $3{,}4 \\pm 0{,}1\\text{ m}$).",
+        "Olvidar multiplicar el error relativo por el exponente $|n|$ en potencias o raíces ($z = x^n \\implies \\varepsilon_{r,z} = |n|\\,\\varepsilon_{r,x}$)."
+      ],
+      "formulas": [
+        {
+          "nombre": "Expresión de una medición",
+          "latex": "x = \\bar{x} \\pm \\Delta x",
+          "variables": "$\\bar{x}$: valor representativo (media); $\\Delta x$: error absoluto (cota de incertidumbre) en las mismas unidades.",
+          "cuando_usar": "Al reportar cualquier resultado experimental o acotar el intervalo de confianza $[\\bar{x}-\\Delta x,\\, \\bar{x}+\\Delta x]$."
+        },
+        {
+          "nombre": "Error relativo y porcentual",
+          "latex": "\\varepsilon_r = \\frac{\\Delta x}{|\\bar{x}|}, \\qquad \\varepsilon_{\\%} = \\varepsilon_r \\cdot 100\\%",
+          "variables": "$\\varepsilon_r$: error relativo (adimensional); $\\varepsilon_{\\%}$: error relativo porcentual ($\\%$).",
+          "cuando_usar": "Para comparar la calidad de mediciones de distinta escala o propagar errores en productos y cocientes."
+        },
+        {
+          "nombre": "Propagación en suma o resta ($z = x \\pm y$)",
+          "latex": "\\Delta z = \\Delta x + \\Delta y",
+          "variables": "$\\Delta x, \\Delta y, \\Delta z$: errores absolutos de cada magnitud en idénticas unidades.",
+          "cuando_usar": "Siempre que la magnitud indirecta sea una suma o diferencia (nótese que los errores se suman incluso en una resta)."
+        },
+        {
+          "nombre": "Propagación en producto o cociente ($z = x\\cdot y$ ó $x/y$)",
+          "latex": "\\frac{\\Delta z}{|z|} = \\frac{\\Delta x}{|x|} + \\frac{\\Delta y}{|y|}",
+          "variables": "$\\frac{\\Delta x}{|x|}, \\frac{\\Delta y}{|y|}$: errores relativos de los factores.",
+          "cuando_usar": "Para hallar la cota máxima de incertidumbre al multiplicar o dividir magnitudes medidas independientemente."
+        },
+        {
+          "nombre": "Propagación en potencia ($z = k\\,x^n$)",
+          "latex": "\\frac{\\Delta z}{|z|} = |n|\\,\\frac{\\Delta x}{|x|}",
+          "variables": "$k$: constante exacta sin error; $n$: exponente real (por ej., $n = 1/2$ para $\\sqrt{x}$ o $n = 2$ para $x^2$).",
+          "cuando_usar": "En áreas, volúmenes, energía cinética ($v^2$) o fórmulas con raíces y potencias."
+        }
+      ]
+    },
+    {
+      "unidad": 2,
+      "resumen_corto": "La óptica geométrica modela la luz mediante rayos que viajan en línea recta en medios homogéneos y sufren reflexión y refracción en las interfaces, formando imágenes reales o virtuales en espejos, prismas y lentes delgadas.",
+      "conceptos_clave": [
+        {
+          "titulo": "Leyes de reflexión y refracción (Snell)",
+          "explicacion": "Todos los ángulos se miden respecto a la **normal** a la superficie. En la reflexión $\\theta_i = \\theta_r$. En la refracción $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$: al pasar a un medio más refringente ($n_2 > n_1$), el rayo se acerca a la normal."
+        },
+        {
+          "titulo": "Reflexión total interna",
+          "explicacion": "Ocurre únicamente cuando la luz intenta pasar de un medio de mayor índice a uno de menor índice ($n_1 > n_2$) con ángulo de incidencia mayor o igual al ángulo límite $\\theta_c$ donde $\\theta_2 = 90^\\circ$."
+        },
+        {
+          "titulo": "Espejos planos y esféricos",
+          "explicacion": "Un espejo plano forma siempre imagen virtual, derecha y de igual tamaño ($m = +1$). Los espejos cóncavos ($f > 0$) pueden dar imágenes reales invertidas o virtuales ampliadas; los convexos ($f < 0$) solo forman imágenes virtuales, derechas y menores."
+        },
+        {
+          "titulo": "Lentes delgadas y potencia óptica",
+          "explicacion": "Las lentes convergentes ($f > 0$, más gruesas en el centro en aire) concentran rayos paralelos en el foco; las divergentes ($f < 0$) los dispersan desde un foco virtual. La potencia se mide en dioptrías ($\\text{m}^{-1}$)."
+        },
+        {
+          "titulo": "Imagen real vs. imagen virtual",
+          "explicacion": "Una imagen es **real** ($s' > 0$) cuando los rayos reflejados o refractados convergen físicamente y puede proyectarse sobre una pantalla; es **virtual** ($s' < 0$) cuando solo convergen sus prolongaciones."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Medir los ángulos de incidencia y refracción respecto de la superficie de separación en vez de medirlos respecto de la normal.",
+        "Descuidar la convención de signos en la ecuación de Gauss: distancia focal negativa ($f < 0$) para espejos convexos y lentes divergentes; imagen virtual con $s' < 0$ e invertida con aumento $m < 0$.",
+        "Buscar ángulo crítico de reflexión total pasando del aire ($n \\approx 1$) al vidrio ($n \\approx 1{,}5$): es imposible, solo ocurre desde $n_{\\text{mayor}}$ hacia $n_{\\text{menor}}$."
+      ],
+      "formulas": [
+        {
+          "nombre": "Índice de refracción absoluto",
+          "latex": "n = \\frac{c}{v}",
+          "variables": "$c \\approx 3{,}00\\times 10^8\\text{ m/s}$: rapidez de la luz en el vacío; $v$: rapidez en el medio ($\\text{m/s}$); $n \\ge 1$ adimensional.",
+          "cuando_usar": "Para calcular la rapidez de propagación en vidrio, agua u otro dieléctrico transparente."
+        },
+        {
+          "nombre": "Ley de Snell (Refracción)",
+          "latex": "n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2",
+          "variables": "$n_1, n_2$: índices de refracción; $\\theta_1, \\theta_2$: ángulos medidos respecto a la normal.",
+          "cuando_usar": "En toda interfaz plana o curva (dioptría, lámina de caras paralelas, prisma)."
+        },
+        {
+          "nombre": "Ángulo límite de reflexión total interna",
+          "latex": "\\sin\\theta_c = \\frac{n_2}{n_1} \\qquad (n_1 > n_2)",
+          "variables": "$\\theta_c$: ángulo crítico límite en el medio más refringente ($n_1$).",
+          "cuando_usar": "Solo cuando el rayo incide desde el medio de mayor índice hacia uno de menor índice."
+        },
+        {
+          "nombre": "Ecuación de Gauss y aumento lateral",
+          "latex": "\\frac{1}{s} + \\frac{1}{s'} = \\frac{1}{f}, \\qquad m = \\frac{y'}{y} = -\\frac{s'}{s}",
+          "variables": "$s$: distancia objeto ($>0$ objeto real); $s'$: distancia imagen ($>0$ real, $<0$ virtual); $f = R/2$ en espejos esféricos; $m$: aumento lateral.",
+          "cuando_usar": "Para espejos esféricos y lentes delgadas bajo aproximación paraxial."
+        },
+        {
+          "nombre": "Ecuación del fabricante de lentes y potencia",
+          "latex": "\\frac{1}{f} = \\left(\\frac{n_{\\text{lente}}}{n_{\\text{medio}}} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right), \\qquad P = \\frac{1}{f\\text{ [m]}}",
+          "variables": "$R_1, R_2$: radios de curvatura (positivos si el centro de curvatura queda del lado de la luz saliente); $P$: potencia en dioptrías ($\\text{D}$).",
+          "cuando_usar": "Al calcular la distancia focal a partir de la geometría y material de una lente delgada."
+        }
+      ]
+    },
+    {
+      "unidad": 3,
+      "resumen_corto": "La cinemática describe el movimiento del punto material respecto a un sistema de referencia mediante posición, velocidad y aceleración, descomponiendo trayectorias curvas en componentes intrínsecas y combinando movimientos relativos.",
+      "conceptos_clave": [
+        {
+          "titulo": "Velocidad y aceleración vectoriales",
+          "explicacion": "La velocidad instantánea $\\vec{v} = d\\vec{r}/dt$ es siempre tangente a la trayectoria. La aceleración $\\vec{a} = d\\vec{v}/dt$ mide cambios en el **módulo** y/o en la **dirección** de $\\vec{v}$ y apunta siempre hacia el lado cóncavo de la curva."
+        },
+        {
+          "titulo": "Componentes intrínsecas ($a_t$ y $a_n$)",
+          "explicacion": "En cualquier movimiento curvilíneo, $a_t = dv/dt$ altera la rapidez, mientras que la aceleración normal o centrípeta $a_n = v^2/\\rho$ altera la dirección del vector velocidad hacia el centro de curvatura."
+        },
+        {
+          "titulo": "Tiro oblicuo (movimiento de proyectiles)",
+          "explicacion": "Sin resistencia del aire, es la superposición de un MRU horizontal ($a_x = 0$, $v_x = \\text{cte}$) y una caída libre vertical ($a_y = -g$). En la altura máxima $v_y = 0$, pero $\\vec{v} = v_x\\hat{\\imath} \\neq \\vec{0}$ y $\\vec{a} = -g\\hat{\\jmath}$."
+        },
+        {
+          "titulo": "Movimiento relativo de traslación (Galileo)",
+          "explicacion": "La velocidad respecto a tierra es la suma vectorial de la velocidad respecto al marco móvil más la velocidad de arrastre del marco respecto a tierra: $\\vec{v}_{P/T} = \\vec{v}_{P/M} + \\vec{v}_{M/T}$."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Confundir aceleración negativa con frenado: un cuerpo frena solo cuando $\\vec{v}$ y $\\vec{a}$ tienen sentidos opuestos ($\\vec{v}\\cdot\\vec{a} < 0$). Si ambos son negativos, su rapidez aumenta.",
+        "Creer que en la altura máxima de un tiro oblicuo la velocidad total o la aceleración valen cero: solo se anula $v_y$; $v_x$ sigue constante y $a_y = -g$.",
+        "Igualar distancia recorrida con módulo del desplazamiento: si el móvil invierte su sentido de marcha, la distancia recorrida es estrictamente mayor que $|\\Delta\\vec{r}|$."
+      ],
+      "formulas": [
+        {
+          "nombre": "Ecuaciones horarias del MRUV",
+          "latex": "v = v_0 + a t, \\qquad x = x_0 + v_0 t + \\frac{1}{2}a t^2, \\qquad v^2 = v_0^2 + 2 a \\Delta x",
+          "variables": "$x_0, x$: posiciones ($\\text{m}$); $v_0, v$: velocidades ($\\text{m/s}$); $a$: aceleración constante ($\\text{m/s}^2$); $t$: tiempo ($\\text{s}$).",
+          "cuando_usar": "Movimiento rectilíneo con aceleración constante (incluye caída libre y tiro vertical tomando $a_y = -g$)."
+        },
+        {
+          "nombre": "Tiro oblicuo desde $(x_0, y_0)$",
+          "latex": "x(t) = x_0 + (v_0\\cos\\alpha)\\,t, \\qquad y(t) = y_0 + (v_0\\sin\\alpha)\\,t - \\frac{1}{2}g t^2",
+          "variables": "$v_0$: rapidez de lanzamiento ($\\text{m/s}$); $\\alpha$: ángulo sobre la horizontal; $g = 9{,}8\\text{ m/s}^2$.",
+          "cuando_usar": "Movimiento de un proyectil bajo gravedad uniforme sin arrastre del aire."
+        },
+        {
+          "nombre": "Aceleración en movimiento curvilíneo y MCU",
+          "latex": "|\\vec{a}| = \\sqrt{a_t^2 + a_n^2}, \\qquad a_t = \\frac{dv}{dt}, \\qquad a_n = \\frac{v^2}{R} = \\omega^2 R",
+          "variables": "$a_t$: componente tangencial; $a_n$: componente normal/centrípeta ($\\text{m/s}^2$); $R$: radio de curvatura ($\\text{m}$); $\\omega = 2\\pi f = v/R$ ($\\text{rad/s}$).",
+          "cuando_usar": "Trayectorias circulares o curvas planas para relacionar rapidez angular, tangencial y aceleración."
+        },
+        {
+          "nombre": "Transformación de velocidades de Galileo",
+          "latex": "\\vec{v}_{A/C} = \\vec{v}_{A/B} + \\vec{v}_{B/C}",
+          "variables": "$\\vec{v}_{A/B}$: velocidad de $A$ medida desde $B$; $\\vec{v}_{B/C}$: velocidad de $B$ medida desde $C$.",
+          "cuando_usar": "Cruce de ríos con corriente, aviones con viento lateral o móviles acercándose en marcos en traslación."
+        }
+      ]
+    },
+    {
+      "unidad": 4,
+      "resumen_corto": "La dinámica establece la relación causal entre las interacciones (fuerzas) y el cambio en el estado de movimiento de los cuerpos respecto a marcos inerciales, e incorpora la Ley de Gravitación Universal.",
+      "conceptos_clave": [
+        {
+          "titulo": "Primera Ley (Inercia) y Marcos Inerciales",
+          "explicacion": "Todo cuerpo conserva su velocidad constante (reposo o MRU) mientras la fuerza neta externa sea nula. Un marco inercial es aquel donde vale este principio; en marcos acelerados aparecen fuerzas ficticias o inerciales ($-m\\vec{a}_{\\text{marco}}$)."
+        },
+        {
+          "titulo": "Segunda Ley de Newton",
+          "explicacion": "La aceleración de una partícula es proporcional a la fuerza neta resultante e inversamente proporcional a su masa inercial: $\\sum\\vec{F} = m\\vec{a}$ (en su forma más general $\\sum\\vec{F} = d\\vec{p}/dt$)."
+        },
+        {
+          "titulo": "Tercera Ley (Acción y Reacción)",
+          "explicacion": "Las fuerzas surgen siempre en pares simultáneos de igual módulo, misma recta de acción y sentidos opuestos, aplicados sobre **cuerpos distintos**, por lo cual nunca se anulan entre sí en el diagrama de un único cuerpo."
+        },
+        {
+          "titulo": "Rozamiento estático y cinético",
+          "explicacion": "El rozamiento estático $f_e$ es variable y ajusta su valor entre $0$ y $\\mu_e N$ para impedir el deslizamiento relativo. Una vez iniciado el movimiento, actúa el rozamiento cinético aproximadamente constante $f_c = \\mu_c N$ (con $\\mu_c < \\mu_e$)."
+        },
+        {
+          "titulo": "Gravitación Universal y peso",
+          "explicacion": "Dos masas se atraen mutuamente con fuerza proporcional al producto de sus masas e inversamente proporcional al cuadrado de la distancia entre sus centros. La masa inercial y la masa gravitatoria resultan experimentalmente equivalentes."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Suponer que la normal $N$ vale siempre $mg$: en planos inclinados o cuando hay fuerzas verticales adicionales (empuje hacia arriba/abajo o aceleración vertical), $N$ se despeja de $\\sum F_{\\perp} = m a_{\\perp}$.",
+        "Considerar al peso y a la normal de un libro sobre una mesa como par acción-reacción: ambos actúan sobre el mismo libro; sus verdaderas reacciones actúan sobre el centro de la Tierra y sobre la mesa.",
+        "Aplicar $f_e = \\mu_e N$ por defecto en reposo: $\\mu_e N$ es solo el límite máximo inminente de deslizamiento."
+      ],
+      "formulas": [
+        {
+          "nombre": "Segunda Ley de Newton",
+          "latex": "\\sum \\vec{F} = m\\,\\vec{a}",
+          "variables": "$\\sum\\vec{F}$: fuerza neta externa ($\\text{N} = \\text{kg}\\cdot\\text{m/s}^2$); $m$: masa inercial ($\\text{kg}$); $\\vec{a}$: aceleración respecto a un marco inercial ($\\text{m/s}^2$).",
+          "cuando_usar": "Tras plantear el diagrama de cuerpo libre (DCL) en ejes elegidos convenientemente (uno paralelo a $\\vec{a}$)."
+        },
+        {
+          "nombre": "Fuerzas de rozamiento seco",
+          "latex": "f_e \\le \\mu_e N, \\qquad f_c = \\mu_c N",
+          "variables": "$N$: fuerza normal perpendicular al contacto ($\\text{N}$); $\\mu_e, \\mu_c$: coeficientes de rozamiento estático y cinético (adimensionales).",
+          "cuando_usar": "Usar $f_e = \\mu_e N$ únicamente en el umbral máximo antes de deslizar; usar $f_c = \\mu_c N$ cuando hay deslizamiento relativo."
+        },
+        {
+          "nombre": "Dinámica del movimiento circular",
+          "latex": "\\sum F_n = m\\,a_n = m\\frac{v^2}{R} = m\\omega^2 R",
+          "variables": "$\\sum F_n$: suma de componentes radiales apuntando hacia el centro de curvatura ($\\text{N}$); $R$: radio ($\\text{m}$).",
+          "cuando_usar": "Péndulos cónicos, curvas peraltadas o rulos verticales (no inventar una fuerza centrífuga en marcos inerciales)."
+        },
+        {
+          "nombre": "Ley de Gravitación Universal y campo $g$",
+          "latex": "F_g = G\\frac{M m}{r^2}, \\qquad g(r) = \\frac{G M}{r^2}",
+          "variables": "$G = 6{,}67\\times 10^{-11}\\text{ N}\\cdot\\text{m}^2/\\text{kg}^2$; $r$: distancia entre centros de masa ($\\text{m}$).",
+          "cuando_usar": "Órbitas de satélites, planetas o variaciones de la gravedad con la altitud ($r = R_T + h$)."
+        }
+      ]
+    },
+    {
+      "unidad": 5,
+      "resumen_corto": "El enfoque energético relaciona el trabajo realizado por las fuerzas sobre un cuerpo con las variaciones de energía cinética y potencial, distinguiendo fuerzas conservativas de fuerzas disipativas.",
+      "conceptos_clave": [
+        {
+          "titulo": "Trabajo de fuerzas constantes y variables",
+          "explicacion": "El trabajo es un escalar que mide la energía transferida por una fuerza durante un desplazamiento ($W = \\int \\vec{F}\\cdot d\\vec{r}$). Fuerzas perpendiculares al desplazamiento (como la normal en superficies fijas o la fuerza centrípeta) realizan trabajo nulo."
+        },
+        {
+          "titulo": "Teorema Trabajo–Energía Cinética",
+          "explicacion": "El trabajo neto realizado por TODAS las fuerzas que actúan sobre una partícula es igual a la variación de su energía cinética: $W_{\\text{neto}} = \\Delta K = K_f - K_0$, válido siempre incluso con fricción."
+        },
+        {
+          "titulo": "Fuerzas conservativas y energía potencial",
+          "explicacion": "Una fuerza es conservativa si su trabajo entre dos puntos es independiente de la trayectoria (y nulo en cualquier camino cerrado), permitiendo asociarle una energía potencial $U$ ($W_{\\text{cons}} = -\\Delta U$)."
+        },
+        {
+          "titulo": "Conservación y balance de energía mecánica",
+          "explicacion": "La energía mecánica $E = K + U$ se conserva cuando no actúan fuerzas no conservativas (o su trabajo neto es cero). Con fricción o fuerzas aplicadas externas, $W_{\\text{no cons}} = \\Delta E$."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Invertir el signo en el trabajo de fuerzas conservativas: $W_{\\text{cons}} = -\\Delta U$, mientras que $W_{\\text{no cons}} = +\\Delta E_m = (K_f + U_f) - (K_0 + U_0)$.",
+        "Medir la compresión del resorte desde una posición arbitraria en lugar de su longitud natural sin deformar, o ignorar que $W_{\\text{roz}} = -f_c\\,d$ siempre resta energía mecánica en rozamiento cinético.",
+        "Confundir potencia media ($W/\\Delta t$) con potencia instantánea ($\\vec{F}\\cdot\\vec{v}$)."
+      ],
+      "formulas": [
+        {
+          "nombre": "Trabajo de fuerza constante y variable",
+          "latex": "W = F\\,d\\cos\\theta = \\vec{F}\\cdot\\Delta\\vec{r}, \\qquad W = \\int_{x_1}^{x_2} F_x(x)\\,dx",
+          "variables": "$W$: trabajo en joules ($\\text{J} = \\text{N}\\cdot\\text{m}$); $\\theta$: ángulo entre la fuerza y el desplazamiento.",
+          "cuando_usar": "Para calcular transferencia de energía; equivale al área bajo el gráfico $F_x$ vs. $x$."
+        },
+        {
+          "nombre": "Energía cinética y teorema de fuerzas vivas",
+          "latex": "K = \\frac{1}{2}m v^2, \\qquad W_{\\text{neto}} = \\Delta K = \\frac{1}{2}m v_f^2 - \\frac{1}{2}m v_0^2",
+          "variables": "$K$: energía cinética ($\\text{J}$); $m$: masa ($\\text{kg}$); $v$: rapidez ($\\text{m/s}$).",
+          "cuando_usar": "Cuando el problema relaciona rapideces con distancias y fuerzas sin pedir tiempos."
+        },
+        {
+          "nombre": "Energías potenciales gravitatoria y elástica",
+          "latex": "U_g = m g y, \\qquad U_e = \\frac{1}{2}k x^2, \\qquad U_{\\text{grav}}(r) = -\\frac{G M m}{r}",
+          "variables": "$y$: altura respecto al nivel de referencia ($\\text{m}$); $k$: constante del resorte ($\\text{N/m}$); $x$: elongación desde equilibrio ($\\text{m}$).",
+          "cuando_usar": "$U_g = mgy$ para altura cercana a la Tierra; $U_{\\text{grav}}(r)$ en órbitas y velocidad de escape."
+        },
+        {
+          "nombre": "Balance general de energía mecánica",
+          "latex": "K_0 + U_0 + W_{\\text{nc}} = K_f + U_f",
+          "variables": "$W_{\\text{nc}}$: trabajo de fuerzas no conservativas como rozamiento ($-f_c d$) o fuerzas externas aplicadas ($\\text{J}$).",
+          "cuando_usar": "En planos inclinados con rozamiento, resortes combinados con desniveles o montañas rusas."
+        },
+        {
+          "nombre": "Potencia media e instantánea",
+          "latex": "P_{\\text{med}} = \\frac{\\Delta W}{\\Delta t}, \\qquad P_{\\text{inst}} = \\vec{F}\\cdot\\vec{v}",
+          "variables": "$P$: potencia en watts ($\\text{W} = \\text{J/s}$); $\\vec{v}$: velocidad instantánea ($\\text{m/s}$).",
+          "cuando_usar": "Al calcular potencia de motores, grúas o vehículos venciendo resistencia a rapidez dada."
+        }
+      ]
+    },
+    {
+      "unidad": 6,
+      "resumen_corto": "Al estudiar sistemas de múltiples partículas, las fuerzas internas se cancelan por pares y el centro de masa se mueve regido únicamente por las fuerzas externas, conservándose la cantidad de movimiento lineal en sistemas aislados.",
+      "conceptos_clave": [
+        {
+          "titulo": "Movimiento del Centro de Masa (CM)",
+          "explicacion": "El CM representa la posición promedio ponderada por masa del sistema. Por la Tercera Ley de Newton las fuerzas internas suman cero, por lo que $\\sum\\vec{F}_{\\text{ext}} = M\\vec{a}_{CM}$: el CM se mueve como una única partícula con toda la masa $M$."
+        },
+        {
+          "titulo": "Teorema del Impulso y Cantidad de Movimiento",
+          "explicacion": "El impulso neto de las fuerzas externas iguala la variación de la cantidad de movimiento lineal: $\\vec{J} = \\int\\vec{F}\\,dt = \\vec{F}_{\\text{med}}\\Delta t = \\Delta\\vec{p}$. Prolongar el tiempo de impacto $\\Delta t$ reduce la fuerza media."
+        },
+        {
+          "titulo": "Conservación de $\\vec{P}$ en colisiones",
+          "explicacion": "Si $\\sum\\vec{F}_{\\text{ext}} = \\vec{0}$ (o durante impactos muy breves donde las fuerzas internas impulsivas dominan), el vector cantidad de movimiento total $\\vec{P} = \\sum m_i\\vec{v}_i$ se conserva siempre, sea el choque elástico o inelástico."
+        },
+        {
+          "titulo": "Clasificación energética de los choques",
+          "explicacion": "En un choque **elástico** ($e = 1$) se conserva $K_{\\text{tot}}$; en uno **inelástico** ($0 < e < 1$) se disipa parte de $K$; en uno **perfectamente inelástico** o plástico ($e = 0$) los cuerpos siguen unidos con máxima pérdida de energía cinética."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Olvidar los signos vectoriales en colisiones: $\\vec{P}$ es un vector, por lo que una velocidad hacia la izquierda entra con signo negativo.",
+        "Aplicar conservación de la energía mecánica **durante** un choque inelástico o plástico (como en el péndulo balístico: se conserva $\\vec{P}$ en el impacto y recién después se conserva la energía en el ascenso).",
+        "Igualar el ángulo de salida a $90^\\circ$ en cualquier choque 2D: solo vale $90^\\circ$ si el choque es perfectamente elástico, las masas son iguales y una estaba en reposo."
+      ],
+      "formulas": [
+        {
+          "nombre": "Posición y dinámica del Centro de Masa",
+          "latex": "\\vec{r}_{CM} = \\frac{\\sum m_i\\vec{r}_i}{M}, \\qquad \\sum\\vec{F}_{\\text{ext}} = M\\,\\vec{a}_{CM} = \\frac{d\\vec{P}}{dt}",
+          "variables": "$M = \\sum m_i$: masa total ($\\text{kg}$); $\\vec{P} = M\\vec{v}_{CM}$: cantidad de movimiento total ($\\text{kg}\\cdot\\text{m/s}$).",
+          "cuando_usar": "Para hallar coordenadas del CM, desvíos en mesas sin fricción o impulso neto sobre un sistema."
+        },
+        {
+          "nombre": "Impulso y cantidad de movimiento",
+          "latex": "\\vec{p} = m\\vec{v}, \\qquad \\vec{J} = \\vec{F}_{\\text{med}}\\,\\Delta t = \\Delta\\vec{p}",
+          "variables": "$\\vec{J}$: impulso en $\\text{N}\\cdot\\text{s} = \\text{kg}\\cdot\\text{m/s}$; $\\Delta t$: duración de la interacción ($\\text{s}$).",
+          "cuando_usar": "Al calcular fuerzas medias en choques cortos, retrocesos de armas o rebotes."
+        },
+        {
+          "nombre": "Conservación de la cantidad de movimiento",
+          "latex": "\\sum m_i\\vec{v}_{i,\\text{inicial}} = \\sum m_i\\vec{v}_{i,\\text{final}}",
+          "variables": "Aplicable componente a componente ($x$ e $y$) cuando $\\sum \\vec{F}_{\\text{ext}} = \\vec{0}$ en esa dirección.",
+          "cuando_usar": "En todo choque, explosión o desintegración entre instantes inmediatamente anterior y posterior."
+        },
+        {
+          "nombre": "Coeficiente de restitución (choque frontal 1D)",
+          "latex": "e = -\\frac{v_{2f} - v_{1f}}{v_{2i} - v_{1i}} \\qquad (0 \\le e \\le 1)",
+          "variables": "$e = 1$: choque elástico; $e = 0$: choque plástico ($v_{1f} = v_{2f}$).",
+          "cuando_usar": "Junto con la conservación de $P$ para resolver choques frontales con elasticidad conocida."
+        }
+      ]
+    },
+    {
+      "unidad": 7,
+      "resumen_corto": "Un sólido rígido mantiene inalterable la distancia entre cualquiera de sus puntos. Su cinemática general combina la traslación de un punto de referencia con una rotación alrededor de un eje, destacando la rodadura sin deslizamiento.",
+      "conceptos_clave": [
+        {
+          "titulo": "Sólido rígido, traslación y rotación pura",
+          "explicacion": "En traslación pura todo segmento del cuerpo permanece paralelo a sí mismo ($\\vec{\\omega} = \\vec{0}$). En rotación pura alrededor de un eje fijo, todos los puntos comparten $\\omega$ y $\\alpha$, mientras las magnitudes lineales escalan con la distancia radial $r$ al eje."
+        },
+        {
+          "titulo": "Aceleración tangencial y centrípeta",
+          "explicacion": "Un punto a distancia $r$ del eje de giro tiene aceleración tangencial $a_t = \\alpha r$ (paralela a $\\vec{v}$, cambia la rapidez) y centrípeta $a_c = \\omega^2 r$ (hacia el eje, cambia la dirección). Son perpendiculares entre sí."
+        },
+        {
+          "titulo": "Movimiento plano general (Teorema de Chasles)",
+          "explicacion": "Cualquier movimiento plano puede descomponerse como la traslación del centro de masa más una rotación alrededor de un eje que pasa por el CM: $\\vec{v}_P = \\vec{v}_{CM} + \\vec{\\omega}\\times\\vec{r}_{P/CM}$."
+        },
+        {
+          "titulo": "Rodadura sin deslizamiento y CIR",
+          "explicacion": "Cuando una rueda rueda sin patinar sobre el suelo, el punto de contacto es el Centro Instantáneo de Rotación ($v_{\\text{base}} = 0$), el CM avanza con $v_{CM} = \\omega R$ y la cima alcanza $2 v_{CM}$."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Usar revoluciones por minuto ($\\text{rpm}$) o vueltas directamente en $v = \\omega r$ o $a_c = \\omega^2 r$: siempre hay que convertir a $\\text{rad/s}$ ($1\\text{ rev/s} = 2\\pi\\text{ rad/s}$).",
+        "Suponer que el punto de contacto de una rueda que rueda sin deslizar tiene aceleración cero porque su velocidad es cero: tiene aceleración centrípeta $a_c = v_{CM}^2/R$ apuntando hacia arriba.",
+        "Confundir aceleración angular $\\alpha$ con aceleración lineal $a$: en rotación con aceleración tangencial nula ($\\alpha = 0$) igual existe aceleración centrípeta si $\\omega \\neq 0$."
+      ],
+      "formulas": [
+        {
+          "nombre": "Cinemática rotacional uniformemente acelerada (MCUV)",
+          "latex": "\\omega = \\omega_0 + \\alpha t, \\qquad \\theta = \\theta_0 + \\omega_0 t + \\frac{1}{2}\\alpha t^2, \\qquad \\omega^2 = \\omega_0^2 + 2\\alpha\\Delta\\theta",
+          "variables": "$\\theta$: ángulo en radianes ($\\text{rad}$, $1\\text{ vuelta} = 2\\pi\\text{ rad}$); $\\omega$: velocidad angular ($\\text{rad/s}$); $\\alpha$: aceleración angular constante ($\\text{rad/s}^2$).",
+          "cuando_usar": "Discos, volantes, poleas y motores con aceleración angular constante."
+        },
+        {
+          "nombre": "Vínculo entre magnitudes angulares y lineales",
+          "latex": "s = \\theta r, \\qquad v_t = \\omega r, \\qquad a_t = \\alpha r, \\qquad a_c = \\omega^2 r = \\frac{v_t^2}{r}",
+          "variables": "$r$: distancia perpendicular desde el punto considerado hasta el eje de giro ($\\text{m}$).",
+          "cuando_usar": "Para hallar la velocidad o aceleración total ($a = \\sqrt{a_t^2 + a_c^2}$) en el borde de un rotor o polea."
+        },
+        {
+          "nombre": "Condiciones de rodadura sin deslizamiento",
+          "latex": "s_{CM} = \\theta R, \\qquad v_{CM} = \\omega R, \\qquad a_{CM} = \\alpha R",
+          "variables": "$R$: radio exterior de la rueda o cilindro que rueda sin patinar ($\\text{m}$).",
+          "cuando_usar": "Siempre que una rueda o esfera ruede sin deslizar sobre una superficie fija."
+        },
+        {
+          "nombre": "Transmisión por correa o engranajes",
+          "latex": "\\omega_1 R_1 = \\omega_2 R_2, \\qquad \\alpha_1 R_1 = \\alpha_2 R_2",
+          "variables": "$R_1, R_2$: radios de las poleas o engranajes acoplados sin deslizamiento.",
+          "cuando_usar": "Sistemas de dos poleas unidas por correa inextensible o engranajes en contacto."
+        }
+      ]
+    },
+    {
+      "unidad": 8,
+      "resumen_corto": "La dinámica rotacional vincula el momento de torsión (torque) y el momento de inercia con la aceleración angular, generalizando el momento cinético, su conservación y la energía cinética de roto-traslación.",
+      "conceptos_clave": [
+        {
+          "titulo": "Momento de inercia y Teorema de Steiner",
+          "explicacion": "El momento de inercia $I = \\int r^2\\,dm$ mide la oposición del sólido a cambiar su rotación y depende de dónde pase el eje. Respecto a cualquier eje paralelo a distancia $d$ del CM vale $I = I_{CM} + M d^2$ (mínimo en el CM)."
+        },
+        {
+          "titulo": "Segunda Ley de Newton para la rotación",
+          "explicacion": "El torque neto respecto a un eje fijo o respecto al CM produce aceleración angular: $\\sum \\tau = I\\alpha$. Más generalmente, para cualquier sistema incluso con $I$ variable, vale $\\sum\\vec{\\tau}_{\\text{ext}} = d\\vec{L}/dt$."
+        },
+        {
+          "titulo": "Energía cinética en rodadura y rol del rozamiento",
+          "explicacion": "Un cuerpo que traslada y rota posee $K = \\frac{1}{2}M v_{CM}^2 + \\frac{1}{2}I_{CM}\\omega^2$. En rodadura pura por un plano inclinado, el rozamiento estático genera el torque necesario sin disipar energía ($W_{f_e} = 0$)."
+        },
+        {
+          "titulo": "Conservación del Momento Angular ($\\vec{L}$)",
+          "explicacion": "Si la suma de torques externos respecto de un eje es nula ($\\sum\\vec{\\tau}_{\\text{ext}} = \\vec{0}$), el momento angular $\\vec{L} = I\\vec{\\omega}$ se conserva aunque cambie la distribución interna de masa ($I_1\\omega_1 = I_2\\omega_2$)."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Tomar iguales las tensiones a ambos lados de una polea con masa ($I \\neq 0$): si la polea acelera angularmente, $T_1$ y $T_2$ son distintas porque su diferencia produce el torque neto $(T_2 - T_1)R = I\\alpha$.",
+        "Olvidar la energía cinética de rotación al aplicar conservación de energía a un cilindro o esfera que rueda ($Mgh = K_{\\text{tras}} + K_{\\text{rot}}$).",
+        "Suponer que al conservarse $L$ cuando alguien recoge los brazos también se conserva la energía cinética: $K = L^2/(2I)$ aumenta gracias al trabajo muscular interno."
+      ],
+      "formulas": [
+        {
+          "nombre": "Momentos de inercia típicos (respecto al CM)",
+          "latex": "I_{\\text{aro}} = M R^2, \\quad I_{\\text{disco/cil}} = \\frac{1}{2}M R^2, \\quad I_{\\text{esf}} = \\frac{2}{5}M R^2, \\quad I_{\\text{barra}} = \\frac{1}{12}M L^2",
+          "variables": "$M$: masa ($\\text{kg}$); $R$: radio ($\\text{m}$); $L$: longitud de la barra ($\\text{m}$); unidades de $I$: $\\text{kg}\\cdot\\text{m}^2$.",
+          "cuando_usar": "Fórmulas estándar alrededor del eje de simetría por el CM; con Steiner se trasladan a otros ejes paralelos."
+        },
+        {
+          "nombre": "Teorema de Steiner y radio de giro",
+          "latex": "I = I_{CM} + M d^2, \\qquad I = M k^2 \\implies k = \\sqrt{\\frac{I}{M}}",
+          "variables": "$d$: distancia perpendicular entre el eje paralelo y el eje por el CM ($\\text{m}$); $k$: radio de giro ($\\text{m}$).",
+          "cuando_usar": "Al calcular $I$ respecto de un extremo de una barra ($d = L/2$) o cualquier eje desplazado."
+        },
+        {
+          "nombre": "Dinámica rotacional de eje fijo",
+          "latex": "\\sum \\tau = I\\,\\alpha, \\qquad W = \\int \\tau\\,d\\theta = \\Delta K_{\\text{rot}}, \\qquad P = \\tau\\,\\omega",
+          "variables": "$\\tau$: momento de torsión ($\\text{N}\\cdot\\text{m}$); $\\alpha$: aceleración angular ($\\text{rad/s}^2$); $P$: potencia ($\\text{W}$).",
+          "cuando_usar": "Poleas con inercia, volantes acelerados por pesas colgantes o motores."
+        },
+        {
+          "nombre": "Energía y dinámica de rodadura pura",
+          "latex": "K_{\\text{tot}} = \\frac{1}{2}M v_{CM}^2 + \\frac{1}{2}I_{CM}\\omega^2 = \\frac{1}{2}M v_{CM}^2\\left(1 + \\frac{I_{CM}}{M R^2}\\right)",
+          "variables": "$v_{CM} = \\omega R$ en rodadura sin deslizamiento.",
+          "cuando_usar": "Esferas, cilindros o aros descendiendo rampas sin patinar; en plano inclinado $a_{CM} = \\frac{g\\sin\\theta}{1 + I_{CM}/(M R^2)}$."
+        },
+        {
+          "nombre": "Momento angular y su conservación",
+          "latex": "\\vec{L} = \\vec{r}\\times\\vec{p} \\quad (\\text{partícula}), \\qquad L = I\\omega \\quad (\\text{eje simetría}), \\qquad I_1\\omega_1 = I_2\\omega_2",
+          "variables": "$L$: momento angular en $\\text{kg}\\cdot\\text{m}^2/\\text{s}$.",
+          "cuando_usar": "Choques rotacionales, discos que se acoplan coaxialmente o patinadores cuando $\\sum\\tau_{\\text{ext}} = 0$."
+        }
+      ]
+    },
+    {
+      "unidad": 9,
+      "resumen_corto": "La estática estudia las condiciones necesarias y suficientes para que un cuerpo rígido permanezca en equilibrio mecánico (traslacional y rotacional), analizando fuerzas, cuplas, vínculos y estabilidad.",
+      "conceptos_clave": [
+        {
+          "titulo": "Las dos condiciones de equilibrio",
+          "explicacion": "Para un sólido rígido no basta $\\sum\\vec{F} = \\vec{0}$ (equilibrio traslacional): también debe cumplirse $\\sum\\vec{\\tau}_O = \\vec{0}$ (equilibrio rotacional) respecto a cualquier punto $O$."
+        },
+        {
+          "titulo": "Brazo de palanca y cuplas (pares)",
+          "explicacion": "El módulo del momento respecto a un punto es $\\tau = F\\,r\\sin\\theta = F\\,b$ (donde $b$ es el brazo perpendicular). Una cupla (dos fuerzas iguales, paralelas y opuestas separadas una distancia $d$) tiene resultante nula y momento libre $\\tau = F d$ independiente del centro elegido."
+        },
+        {
+          "titulo": "Vínculos y elección estratégica del polo",
+          "explicacion": "Un apoyo móvil liso ejerce 1 normal; una articulación fija ejerce 2 reacciones ($R_x, R_y$) sin momento. Elegir la articulación como centro de momentos anula los brazos de $R_x$ y $R_y$ y permite despejar tensiones en un solo paso."
+        },
+        {
+          "titulo": "Estabilidad y vuelco",
+          "explicacion": "El equilibrio es **estable** si al perturbarlo sube el centro de gravedad (mínimo de $U$), **inestable** si baja el CG (máximo de $U$) e **indiferente** si no varía. Un cuerpo apoyado no vuelca mientras la vertical del CG caiga dentro de su base."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Confundir el ángulo entre la fuerza y la barra con el ángulo respecto a la horizontal/vertical al escribir $\\tau = r F\\sin\\theta$: conviene dibujar siempre el brazo perpendicular de palanca.",
+        "Olvidar incluir el propio peso de la viga o escalera actuando verticalmente hacia abajo en su centro de gravedad ($L/2$ si es uniforme).",
+        "Creer que la reacción de una articulación ($R_x, R_y$) siempre apunta a lo largo de la barra: su dirección es una incógnita que se halla con $\\sum F_x = 0$ y $\\sum F_y = 0$."
+      ],
+      "formulas": [
+        {
+          "nombre": "Ecuaciones cardinales de la estática plana",
+          "latex": "\\sum F_x = 0, \\qquad \\sum F_y = 0, \\qquad \\sum \\tau_O = 0",
+          "variables": "$O$: cualquier punto del plano (idealmente donde concurren más incógnitas); convención usual: antihorario $+$, horario $-$.",
+          "cuando_usar": "En todo problema de vigas, escaleras, grúas, carteles y barras articuladas en equilibrio."
+        },
+        {
+          "nombre": "Momento de una fuerza (torque)",
+          "latex": "\\vec{\\tau}_O = \\vec{r} \\times \\vec{F}, \\qquad |\\tau_O| = r F \\sin\\theta = F \\cdot b",
+          "variables": "$r$: distancia del polo $O$ al punto de aplicación ($\\text{m}$); $\\theta$: ángulo entre $\\vec{r}$ y $\\vec{F}$; $b$: brazo de palanca perpendicular ($\\text{m}$).",
+          "cuando_usar": "Para calcular el efecto de giro de cada fuerza alrededor del pivote elegido."
+        },
+        {
+          "nombre": "Momento de una cupla",
+          "latex": "\\tau_{\\text{cupla}} = F \\cdot d",
+          "variables": "$F$: módulo de cada una de las dos fuerzas opuestas ($\\text{N}$); $d$: distancia perpendicular entre sus rectas de acción ($\\text{m}$).",
+          "cuando_usar": "Pares de fuerzas que producen rotación pura con resultante traslacional nula."
+        },
+        {
+          "nombre": "Centro de gravedad (campo uniforme)",
+          "latex": "x_{CG} = \\frac{\\sum P_i x_i}{\\sum P_i}, \\qquad y_{CG} = \\frac{\\sum P_i y_i}{\\sum P_i}",
+          "variables": "$P_i = m_i g$: peso de cada parte ($\\text{N}$); coincide con el centro de masa si $\\vec{g}$ es uniforme.",
+          "cuando_usar": "Para ubicar el punto de aplicación del peso total de piezas compuestas."
+        }
+      ]
+    },
+    {
+      "unidad": 10,
+      "resumen_corto": "Ningún sólido real es infinitamente rígido: bajo cargas externas experimenta esfuerzos internos y deformaciones elásticas reversibles gobernadas por la Ley de Hooke generalizada hasta alcanzar el límite elástico.",
+      "conceptos_clave": [
+        {
+          "titulo": "Esfuerzo ($\\sigma, \\tau$) vs. Deformación unitaria ($\\varepsilon, \\gamma$)",
+          "explicacion": "El esfuerzo es la fuerza interna por unidad de área ($\\text{Pa} = \\text{N/m}^2$). La deformación unitaria es el cambio relativo adimensional ($\\Delta L/L$, $\\Delta x/h$ o $\\Delta V/V$). Los módulos elásticos ($Y, S, B$) dependen solo del material."
+        },
+        {
+          "titulo": "Régimen elástico, fluencia y rotura",
+          "explicacion": "Hasta el límite de proporcionalidad vale la Ley de Hooke ($\\sigma \\propto \\varepsilon$). Superado el límite elástico aparecen deformaciones plásticas permanentes (materiales dúctiles fluyen mucho antes de romper; los frágiles quiebran casi de inmediato)."
+        },
+        {
+          "titulo": "Efecto Poisson y compresibilidad",
+          "explicacion": "Un alargamiento axial viene acompañado de una contracción lateral caracterizada por el coeficiente de Poisson $\\nu$ ($0 < \\nu < 0{,}5$). El módulo volumétrico $B$ mide la resistencia a cambios de volumen ($k = 1/B$)."
+        },
+        {
+          "titulo": "Flexión plana y torsión",
+          "explicacion": "En una viga flexionada hacia abajo, las fibras superiores sufren compresión, las inferiores tracción y existe una fibra neutra sin deformación longitudinal. En torsión cilíndrica el esfuerzo cortante es nulo en el centro y máximo en la periferia."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Errar el pasaje de $\\text{cm}^2$ o $\\text{mm}^2$ a $\\text{m}^2$: recordar que $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$ y $1\\text{ mm}^2 = 10^{-6}\\text{ m}^2$.",
+        "Confundir diámetro con radio al calcular el área circular ($A = \\pi r^2 = \\frac{\\pi}{4}d^2$) o confundir $\\text{MPa}$ ($10^6\\text{ Pa}$) con $\\text{GPa}$ ($10^9\\text{ Pa}$).",
+        "Creer que el módulo de Young $Y$ cambia si se duplica el largo o la sección del cable: $Y$ es propiedad del material, lo que cambia es la rigidez $k = Y A / L$."
+      ],
+      "formulas": [
+        {
+          "nombre": "Esfuerzo normal, deformación y Módulo de Young",
+          "latex": "\\sigma = \\frac{F_{\\perp}}{A}, \\qquad \\varepsilon = \\frac{\\Delta L}{L_0}, \\qquad Y = \\frac{\\sigma}{\\varepsilon} = \\frac{F_{\\perp} L_0}{A\\,\\Delta L}",
+          "variables": "$\\sigma$: esfuerzo normal ($\\text{Pa}$); $A$: área transversal ($\\text{m}^2$); $Y$: módulo de Young ($\\text{Pa}$); $\\varepsilon$: adimensional.",
+          "cuando_usar": "Cables, barras y columnas sometidos a tracción o compresión uniaxial dentro del régimen elástico."
+        },
+        {
+          "nombre": "Coeficiente de Poisson",
+          "latex": "\\nu = -\\frac{\\Delta d / d_0}{\\Delta L / L_0}",
+          "variables": "$\\nu$: coeficiente de Poisson (adimensional); $\\Delta d/d_0$: deformación transversal; $\\Delta L/L_0$: longitudinal.",
+          "cuando_usar": "Para calcular cuánto se adelgaza un cable al estirarlo o cuánto se ensancha al comprimirlo."
+        },
+        {
+          "nombre": "Esfuerzo y Módulo de Corte (Cizalladura)",
+          "latex": "\\tau = \\frac{F_{\\parallel}}{A}, \\qquad S = \\frac{F_{\\parallel}/A}{\\Delta x / h} = \\frac{\\tau}{\\gamma}",
+          "variables": "$F_{\\parallel}$: fuerza tangencial a la cara; $\\Delta x$: corrimiento lateral; $h$: altura perpendicular; $S$: módulo de corte ($\\text{Pa}$).",
+          "cuando_usar": "Pernos, remaches, bloques sometidos a fuerzas paralelas a sus caras o torsión de ejes."
+        },
+        {
+          "nombre": "Módulo volumétrico y compresibilidad",
+          "latex": "B = -\\frac{\\Delta p}{\\Delta V / V_0}, \\qquad k = \\frac{1}{B}",
+          "variables": "$\\Delta p$: incremento uniforme de presión ($\\text{Pa}$); $B$: módulo volumétrico ($\\text{Pa}$); $k$: compresibilidad ($\\text{Pa}^{-1}$).",
+          "cuando_usar": "Sólidos o líquidos comprimidos por presión hidrostática uniforme desde todas las direcciones."
+        },
+        {
+          "nombre": "Densidad de energía elástica",
+          "latex": "u = \\frac{1}{2}\\sigma\\varepsilon = \\frac{\\sigma^2}{2Y} = \\frac{1}{2}Y\\varepsilon^2",
+          "variables": "$u$: energía potencial elástica almacenada por unidad de volumen ($\\text{J/m}^3$).",
+          "cuando_usar": "Corresponde al área bajo la recta en el diagrama $\\sigma$ vs. $\\varepsilon$."
+        }
+      ]
+    },
+    {
+      "unidad": 11,
+      "resumen_corto": "El movimiento armónico simple (MAS) es el prototipo de oscilación periódica bajo una fuerza restauradora proporcional al desplazamiento, extendiéndose a péndulos, superposición de oscilaciones, amortiguamiento y resonancia.",
+      "conceptos_clave": [
+        {
+          "titulo": "Cinemática y dinámica del MAS",
+          "explicacion": "Una fuerza restauradora lineal $F = -kx$ genera la ecuación $a_x = -\\omega^2 x$. La posición $x(t) = A\\cos(\\omega t + \\phi)$ equivale a la proyección de un MCU de radio $A$; la velocidad adelanta $\\pi/2$ a $x$ y la aceleración está en oposición de fase ($\\pi\\text{ rad}$)."
+        },
+        {
+          "titulo": "Energía e isocronismo",
+          "explicacion": "En un MAS ideal la energía mecánica $E = \\frac{1}{2}kA^2$ es constante y se intercambia continuamente entre cinética y potencial (se igualan en $x = \\pm A/\\sqrt{2}$). Tanto $T$ como $\\omega$ son independientes de la amplitud $A$."
+        },
+        {
+          "titulo": "Péndulos (simple, físico y de torsión)",
+          "explicacion": "El péndulo simple ($T = 2\\pi\\sqrt{L/g}$) y el péndulo físico ($T = 2\\pi\\sqrt{I/(Mgd)}$) son isócronos solo para pequeñas oscilaciones ($\\sin\\theta \\approx \\theta$). El péndulo de torsión ($\\tau = -\\kappa\\theta$) es exactamente lineal incluso para ángulos grandes."
+        },
+        {
+          "titulo": "Composición de MAS (batidos y figuras de Lissajous)",
+          "explicacion": "Sumar dos MAS colineales de frecuencias cercanas $f_1, f_2$ genera pulsaciones o batidos con frecuencia $f_{\\text{bat}} = |f_1 - f_2|$. Componer dos MAS perpendiculares de igual $\\omega$ traza rectas ($\\Delta\\phi = 0,\\pi$), circunferencias ($A_x = A_y, \\Delta\\phi = \\pi/2$) o elipses."
+        },
+        {
+          "titulo": "Oscilaciones amortiguadas, forzadas y resonancia",
+          "explicacion": "Con fricción viscosa $-bv$ hay tres regímenes: subamortiguado (oscila decayendo exponencialmente con $\\omega' < \\omega_0$), crítico ($b = 2\\sqrt{km}$, retorno más rápido sin oscilar) y sobreamortiguado. En oscilación forzada ocurre **resonancia** cuando $\\omega_{\\text{ext}} \\approx \\omega_0$."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Creer que el período de un resorte cambia si se lo cuelga verticalmente bajo gravedad: el peso solo corre la posición de equilibrio en $mg/k$, dejando $\\omega = \\sqrt{k/m}$ intacto.",
+        "Pensar que la aceleración vale cero en los extremos $x = \\pm A$: allí vale cero la **velocidad**, mientras que la aceleración alcanza su módulo máximo $\\omega^2 A$.",
+        "Confundir resortes en serie ($1/k_{\\text{eq}} = 1/k_1 + 1/k_2$) con resortes en paralelo ($k_{\\text{eq}} = k_1 + k_2$)."
+      ],
+      "formulas": [
+        {
+          "nombre": "Ecuaciones horarias del MAS",
+          "latex": "x(t) = A\\cos(\\omega t + \\phi), \\quad v(t) = -\\omega A\\sin(\\omega t + \\phi), \\quad a(t) = -\\omega^2 x(t)",
+          "variables": "$A$: amplitud ($\\text{m}$); $\\omega = 2\\pi f = 2\\pi/T$: pulsación angular ($\\text{rad/s}$); $\\phi$: fase inicial ($\\text{rad}$).",
+          "cuando_usar": "Para determinar elongación, velocidad ($v_{\\max} = \\omega A$) y aceleración ($a_{\\max} = \\omega^2 A$) en cualquier instante."
+        },
+        {
+          "nombre": "Energía mecánica del MAS",
+          "latex": "E = K + U = \\frac{1}{2}m v^2 + \\frac{1}{2}k x^2 = \\frac{1}{2}k A^2 = \\frac{1}{2}m\\omega^2 A^2",
+          "variables": "$k$: constante elástica ($\\text{N/m}$); $E$: energía mecánica total constante ($\\text{J}$).",
+          "cuando_usar": "Para hallar la rapidez en cualquier posición: $v = \\pm\\omega\\sqrt{A^2 - x^2}$."
+        },
+        {
+          "nombre": "Períodos del oscilador masa-resorte y péndulos",
+          "latex": "T_{\\text{res}} = 2\\pi\\sqrt{\\frac{m}{k}}, \\quad T_{\\text{simple}} = 2\\pi\\sqrt{\\frac{L}{g}}, \\quad T_{\\text{fís}} = 2\\pi\\sqrt{\\frac{I}{M g d}}, \\quad T_{\\text{tors}} = 2\\pi\\sqrt{\\frac{I}{\\kappa}}",
+          "variables": "$L$: longitud del hilo; $d$: distancia pivote–CM; $I$: momento de inercia respecto al pivote; $\\kappa$: constante de torsión.",
+          "cuando_usar": "Simple y físico requieren amplitudes pequeñas; masa-resorte y torsión valen en todo el rango lineal de Hooke."
+        },
+        {
+          "nombre": "Oscilador subamortiguado",
+          "latex": "x(t) = A_0 e^{-\\frac{b}{2m}t}\\cos(\\omega' t + \\phi), \\qquad \\omega' = \\sqrt{\\frac{k}{m} - \\frac{b^2}{4m^2}}",
+          "variables": "$b$: constante de amortiguamiento ($\\text{N}\\cdot\\text{s/m}$); $b_c = 2\\sqrt{km}$: amortiguamiento crítico.",
+          "cuando_usar": "Cuando el amortiguamiento es débil ($b < 2\\sqrt{km}$) y la amplitud decae exponencialmente con el tiempo."
+        },
+        {
+          "nombre": "Composición colineal y batidos",
+          "latex": "A_{\\text{res}} = \\sqrt{A_1^2 + A_2^2 + 2 A_1 A_2\\cos\\Delta\\phi}, \\qquad f_{\\text{bat}} = |f_1 - f_2|",
+          "variables": "$\\Delta\\phi$: desfase entre dos MAS de igual frecuencia; $f_{\\text{bat}}$: frecuencia de pulsaciones.",
+          "cuando_usar": "$A_{\\text{res}}$ para igual frecuencia; $f_{\\text{bat}}$ para frecuencias ligeramente distintas."
+        }
+      ]
+    },
+    {
+      "unidad": 12,
+      "resumen_corto": "Las ondas elásticas propagan energía y cantidad de movimiento sin transporte neto de materia. En acústica se analizan su rapidez en distintos medios, intensidad en decibeles, interferencia, ondas estacionarias y Efecto Doppler.",
+      "conceptos_clave": [
+        {
+          "titulo": "Ondas transversales vs. longitudinales",
+          "explicacion": "En ondas transversales (cuerdas) las partículas oscilan perpendicularmente al avance; en ondas longitudinales (sonido) oscilan paralelamente formando zonas de compresión y rarefacción. La velocidad $v$ depende solo del medio."
+        },
+        {
+          "titulo": "Ondas armónicas viajeras y su sentido",
+          "explicacion": "En $y(x,t) = A\\sin(kx \\mp \\omega t)$, el signo menos ($kx - \\omega t$) indica propagación en $+x$ y el signo más ($kx + \\omega t$) en $-x$, con rapidez de fase $v = \\omega/k = \\lambda f$."
+        },
+        {
+          "titulo": "Sonido: intensidad, dB y cualidades",
+          "explicacion": "La intensidad $I = P/(4\\pi r^2)$ sigue la ley del inverso del cuadrado. El nivel $\\beta$ en decibeles es logarítmico ($+3\\text{ dB} \\approx \\times 2$ en $I$; $+10\\text{ dB} = \\times 10$ en $I$). La altura depende de $f_1$, la sonoridad de $I$ y el timbre de los armónicos."
+        },
+        {
+          "titulo": "Ondas estacionarias y tubos sonoros",
+          "explicacion": "Dos ondas iguales opuestas crean nodos fijos cada $\\lambda/2$. Una cuerda fija o tubo abierto-abierto admite **todos** los armónicos ($n=1,2,3\\dots$); un tubo cerrado en un extremo solo admite armónicos **impares** ($n=1,3,5\\dots$)."
+        },
+        {
+          "titulo": "Efecto Doppler y ondas de choque",
+          "explicacion": "Cuando fuente u observador se mueven respecto del aire, la frecuencia percibida cambia (sube al acercarse, baja al alejarse). Si la fuente supera la velocidad del sonido ($v_F > v$), forma un cono de Mach ($\\sin\\alpha = v/v_F$)."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Creer que al duplicar la frecuencia del emisor aumenta la rapidez de la onda en el mismo medio: $v$ es propiedad del medio; al subir $f$ simplemente disminuye $\\lambda = v/f$.",
+        "Sumar decibeles aritméticamente ($70\\text{ dB} + 70\\text{ dB} \\neq 140\\text{ dB}$): para dos fuentes incoherentes iguales se duplica la intensidad $I$, lo que suma $\\approx 3\\text{ dB}$ ($73\\text{ dB}$).",
+        "Cambiar la frecuencia cuando una onda pasa de un medio a otro (ej. aire a agua): la frecuencia $f$ permanece constante; lo que cambia proporcionalmente a $v$ es $\\lambda$."
+      ],
+      "formulas": [
+        {
+          "nombre": "Función de onda armónica viajera",
+          "latex": "y(x,t) = A\\sin(kx \\mp \\omega t + \\phi_0), \\qquad k = \\frac{2\\pi}{\\lambda}, \\qquad v = \\lambda f = \\frac{\\omega}{k}",
+          "variables": "$k$: número de onda ($\\text{rad/m}$); $\\lambda$: longitud de onda ($\\text{m}$); signo $-$ avanza en $+x$, signo $+$ en $-x$.",
+          "cuando_usar": "Para leer $A, \\lambda, T, f$ y sentido de propagación desde la ecuación de onda."
+        },
+        {
+          "nombre": "Rapidez en cuerda tensa y sonido en fluidos/gases",
+          "latex": "v_{\\text{cuerda}} = \\sqrt{\\frac{T}{\\mu}}, \\qquad v_{\\text{fluido}} = \\sqrt{\\frac{B}{\\rho}}, \\qquad v_{\\text{gas ideal}} = \\sqrt{\\frac{\\gamma R T_{\\text{abs}}}{M}}",
+          "variables": "$T$: tensión ($\\text{N}$); $\\mu = m/L$: densidad lineal ($\\text{kg/m}$); $B$: módulo volumétrico ($\\text{Pa}$); $\\gamma$: coeficiente adiabático.",
+          "cuando_usar": "Rapidez de ondas transversales en cuerdas o longitudinales sonoras en gases y líquidos."
+        },
+        {
+          "nombre": "Intensidad sonora y nivel en decibeles",
+          "latex": "I = \\frac{P}{4\\pi r^2}, \\qquad \\beta = 10\\log_{10}\\left(\\frac{I}{I_0}\\right) \\quad (I_0 = 10^{-12}\\text{ W/m}^2)",
+          "variables": "$I$: intensidad ($\\text{W/m}^2$); $\\beta$: nivel sonoro ($\\text{dB}$); $I_0$: umbral de audición ($0\\text{ dB}$).",
+          "cuando_usar": "Cálculo de atenuación geométrica con la distancia y suma de fuentes en decibeles."
+        },
+        {
+          "nombre": "Armónicos en cuerdas y tubos sonoros",
+          "latex": "f_n = n\\frac{v}{2L}\\;(n=1,2,3\\dots\\text{ cuerda/abierto}), \\qquad f_n = n\\frac{v}{4L}\\;(n=1,3,5\\dots\\text{ cerrado-abierto})",
+          "variables": "$L$: longitud de la cuerda o tubo ($\\text{m}$); $n$: número de armónico.",
+          "cuando_usar": "Frecuencias resonantes y modos normales de vibración."
+        },
+        {
+          "nombre": "Efecto Doppler acústico",
+          "latex": "f' = f_0 \\left(\\frac{v \\pm v_O}{v \\mp v_F}\\right)",
+          "variables": "$v$: rapidez del sonido en el medio; $v_O, v_F$: rapideces del observador y fuente respecto al medio. Signos superiores ($+$ arriba, $-$ abajo) para acercamiento.",
+          "cuando_usar": "Sirenas, silbatos o detectores en movimiento relativo respecto del aire."
+        }
+      ]
+    },
+    {
+      "unidad": 13,
+      "resumen_corto": "La hidrostática analiza fluidos en equilibrio mecánico (incapaces de soportar esfuerzos cortantes), explicando la variación de presión con la profundidad, la prensa hidráulica de Pascal, el empuje de Arquímedes y los fenómenos capilares.",
+      "conceptos_clave": [
+        {
+          "titulo": "Presión hidrostática y paradoja hidrostática",
+          "explicacion": "La presión es un escalar isótropo que ejerce fuerza normal sobre toda superficie. En un líquido incompresible en reposo ($p = p_0 + \\rho g h$), depende solo de la profundidad vertical $h$, no de la forma ni volumen total del recipiente."
+        },
+        {
+          "titulo": "Principio de Pascal y manometría",
+          "explicacion": "Todo cambio de presión aplicado a un fluido incompresible confinado se transmite íntegramente a todos sus puntos y paredes. Los manómetros miden presión relativa ($p_{\\text{man}} = p_{\\text{abs}} - p_{\\text{atm}}$)."
+        },
+        {
+          "titulo": "Principio de Arquímedes y flotación",
+          "explicacion": "Todo cuerpo sumergido total o parcialmente recibe un empuje vertical hacia arriba igual al peso del fluido desalojado ($E = \\rho_f V_{\\text{sum}} g$). Si flota en equilibrio libre, $V_{\\text{sum}}/V = \\rho_c/\\rho_f$."
+        },
+        {
+          "titulo": "Tensión superficial y capilaridad",
+          "explicacion": "Por asimetría cohesiva en la superficie libre, la interfaz tiende a contraerse como membrana tensa ($\\gamma = F/L$). Cuando la adhesión líquido–pared supera la cohesión (menisco cóncavo), el líquido asciende por capilares finos (Ley de Jurin)."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Creer que el empuje aumenta al sumergir un objeto macizo a mayor profundidad: una vez completamente sumergido en un líquido incompresible, $V_{\\text{sum}} = V$ ya no cambia y $E$ es constante.",
+        "Pensar que una prensa hidráulica multiplica energía: multiplica la fuerza por $A_2/A_1$, pero divide el desplazamiento en el mismo factor ($W_1 = W_2$).",
+        "Olvidar el factor $2$ en burbujas respecto de gotas: una gota esférica tiene 1 superficie libre ($\\Delta p = 2\\gamma/R$), mientras que una burbuja de jabón tiene 2 películas ($\\Delta p = 4\\gamma/R$)."
+      ],
+      "formulas": [
+        {
+          "nombre": "Teorema fundamental de la hidrostática y manometría",
+          "latex": "p = p_0 + \\rho g h, \\qquad p_{\\text{man}} = p_{\\text{abs}} - p_{\\text{atm}}",
+          "variables": "$\\rho$: densidad del líquido ($\\text{kg/m}^3$); $h$: profundidad vertical ($\\text{m}$); $p_{\\text{atm}} \\approx 1{,}013\\times 10^5\\text{ Pa} = 760\\text{ mmHg}$.",
+          "cuando_usar": "Para calcular presiones en tanques, barómetros y tubos en U ($\\rho_1 h_1 = \\rho_2 h_2$ con líquidos inmiscibles)."
+        },
+        {
+          "nombre": "Principio de Pascal (Prensa hidráulica)",
+          "latex": "\\frac{F_1}{A_1} = \\frac{F_2}{A_2}, \\qquad A_1 d_1 = A_2 d_2",
+          "variables": "$F_1, F_2$: fuerzas sobre los émbolos de áreas $A_1, A_2$; $d_1, d_2$: desplazamientos.",
+          "cuando_usar": "Elevadores hidráulicos y frenos con fluido incompresible confinado."
+        },
+        {
+          "nombre": "Principio de Arquímedes y flotación",
+          "latex": "E = \\rho_f V_{\\text{sum}} g, \\qquad P_{\\text{ap}} = P - E, \\qquad \\frac{V_{\\text{sum}}}{V} = \\frac{\\rho_c}{\\rho_f}\\;(\\text{flotando})",
+          "variables": "$\\rho_f$: densidad del fluido; $V_{\\text{sum}}$: volumen sumergido ($\\text{m}^3$); $\\rho_c$: densidad media del cuerpo.",
+          "cuando_usar": "Empuje, peso aparente en dinamómetros y fracción emergida/sumergida de cuerpos flotantes."
+        },
+        {
+          "nombre": "Tensión superficial, Ley de Laplace y Ley de Jurin",
+          "latex": "\\gamma = \\frac{F}{L}, \\quad \\Delta p_{\\text{gota}} = \\frac{2\\gamma}{R}, \\quad \\Delta p_{\\text{burbuja}} = \\frac{4\\gamma}{R}, \\quad h = \\frac{2\\gamma\\cos\\theta}{\\rho g r}",
+          "variables": "$\\gamma$: tensión superficial ($\\text{N/m}$); $R$: radio de gota/burbuja; $r$: radio del capilar; $\\theta$: ángulo de contacto.",
+          "cuando_usar": "Sobrepresión dentro de gotas o burbujas y ascenso/descenso capilar."
+        }
+      ]
+    },
+    {
+      "unidad": 14,
+      "resumen_corto": "La dinámica de fluidos combina conservación de la masa (continuidad) y de la energía (Bernoulli) para fluidos ideales en régimen estacionario, incorporando luego viscosidad, perfil de Poiseuille y Número de Reynolds para fluidos reales.",
+      "conceptos_clave": [
+        {
+          "titulo": "Modelo de fluido ideal y líneas de corriente",
+          "explicacion": "Supone flujo estacionario (constante en cada punto), incompresible ($\\rho = \\text{cte}$), no viscoso e irrotacional. Las líneas de corriente son tangentes a $\\vec{v}$, coinciden con las trayectorias en flujo estacionario y nunca se cruzan."
+        },
+        {
+          "titulo": "Ecuación de Continuidad y conservación de masa",
+          "explicacion": "El caudal volumétrico $Q = A v$ es constante en un fluido incompresible: al estrecharse una tubería ($A_2 < A_1$) aumenta la rapidez ($v_2 > v_1$). Si el diámetro cae a la mitad, el área cae a $1/4$ y $v$ se cuadruplica."
+        },
+        {
+          "titulo": "Teorema de Bernoulli, Venturi, Pitot y Torricelli",
+          "explicacion": "Bernoulli expresa conservación de energía por unidad de volumen ($p + \\frac{1}{2}\\rho v^2 + \\rho g y = \\text{cte}$). Donde el fluido acelera a igual altura baja la presión estática (Venturi); la diferencia con estancamiento ($v=0$) da la presión dinámica (Pitot)."
+        },
+        {
+          "titulo": "Viscosidad, Ley de Poiseuille y Número de Reynolds",
+          "explicacion": "En fluidos reales viscosos hay fricción interna ($\\tau = \\eta\\,dv/dy$), perfil parabólico de velocidades y caída de presión en caños horizontales ($Q \\propto R^4\\Delta p$). El adimensional $Re$ separa régimen laminar ($Re < 2000$) de turbulento ($Re > 3000$)."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Creer que a mayor velocidad corresponde mayor presión estática: por Bernoulli (a igual altura), donde aumenta la rapidez $v$ **disminuye** la presión estática $p$.",
+        "Aplicar la ecuación de Bernoulli clásica a fluidos viscosos reales sin pérdidas o a flujo fuertemente compresible.",
+        "Subestimar el exponente de la Ley de Poiseuille: el caudal varía con $R^4$, no con el área $R^2$."
+      ],
+      "formulas": [
+        {
+          "nombre": "Caudal y Ecuación de Continuidad",
+          "latex": "Q = A v = \\frac{V}{t}, \\qquad A_1 v_1 = A_2 v_2",
+          "variables": "$Q$: caudal volumétrico ($\\text{m}^3/\\text{s}$); $A$: área transversal ($\\text{m}^2$); $v$: rapidez media ($\\text{m/s}$).",
+          "cuando_usar": "Flujo estacionario e incompresible en conductos de sección variable, boquillas o jeringas."
+        },
+        {
+          "nombre": "Ecuación de Bernoulli",
+          "latex": "p_1 + \\frac{1}{2}\\rho v_1^2 + \\rho g y_1 = p_2 + \\frac{1}{2}\\rho v_2^2 + \\rho g y_2",
+          "variables": "$p$: presión estática ($\\text{Pa}$); $\\frac{1}{2}\\rho v^2$: presión dinámica ($\\text{Pa}$); $\\rho g y$: término potencial ($\\text{Pa}$).",
+          "cuando_usar": "A lo largo de una misma línea de corriente en fluido ideal (Venturi, Pitot, sifones, cañerías)."
+        },
+        {
+          "nombre": "Teorema de Torricelli",
+          "latex": "v = \\sqrt{2 g h}",
+          "variables": "$h$: desnivel vertical desde la superficie libre hasta el orificio pequeño ($\\text{m}$).",
+          "cuando_usar": "Rapidez de salida por un orificio pequeño de un tanque ancho abierto (independiente de $\\rho$)."
+        },
+        {
+          "nombre": "Viscosidad y Ley de Poiseuille (flujo laminar)",
+          "latex": "\\tau = \\eta\\frac{dv}{dy}, \\qquad Q = \\frac{\\pi R^4 \\Delta p}{8\\,\\eta L}",
+          "variables": "$\\eta$: viscosidad dinámica ($\\text{Pa}\\cdot\\text{s} = 10\\text{ Poise}$); $R, L$: radio y largo del tubo; $\\Delta p = p_1 - p_2$: caída de presión.",
+          "cuando_usar": "Flujo laminar estacionario de fluidos newtonianos incompresibles en tubos cilíndricos."
+        },
+        {
+          "nombre": "Número de Reynolds y viscosidad cinemática",
+          "latex": "Re = \\frac{\\rho v D}{\\eta} = \\frac{v D}{\\nu}, \\qquad \\nu = \\frac{\\eta}{\\rho}",
+          "variables": "$D$: diámetro característico ($\\text{m}$); $\\nu$: viscosidad cinemática ($\\text{m}^2/\\text{s}$); $Re$ adimensional.",
+          "cuando_usar": "Para diagnosticar si el flujo en un conducto es laminar ($\\lesssim 2000$) o turbulento ($\\gtrsim 3000$)."
+        }
+      ]
+    },
+    {
+      "unidad": 15,
+      "resumen_corto": "El movimiento de sólidos inmersos en fluidos reales genera fuerzas de arrastre dependientes de la velocidad (lineal de Stokes a bajos $Re$ y cuadrática de Newton a altos $Re$), velocidad límite y sustentación por perfil o Efecto Magnus.",
+      "conceptos_clave": [
+        {
+          "titulo": "Arrastre lineal (Ley de Stokes) vs. cuadrático (Newton)",
+          "explicacion": "La fuerza de arrastre es siempre opuesta a $\\vec{v}_{\\text{rel}}$. En régimen laminar lento ($Re \\ll 1$) sobre esferas domina la fricción viscosa lineal ($F_v = 6\\pi\\eta r v$). A altas velocidades domina la resistencia inercial de presión ($F_D = \\frac{1}{2}C_D\\rho A v^2$)."
+        },
+        {
+          "titulo": "Velocidad límite o terminal ($v_L$)",
+          "explicacion": "Al caer un cuerpo desde el reposo, el arrastre crece con $v$ hasta equilibrar al peso efectivo ($P - E = F_{\\text{arrastre}}$), momento en que la aceleración se anula y $v$ tiende asintóticamente a $v_L$."
+        },
+        {
+          "titulo": "Capa límite y arrastre de forma",
+          "explicacion": "En la superficie del sólido el fluido cumple la condición de no deslizamiento ($v_{\\text{rel}} = 0$), variando en una delgada capa límite hasta la corriente exterior. En cuerpos romos la capa se separa dejando una estela turbulenta que dispara $C_D$."
+        },
+        {
+          "titulo": "Sustentación alar y Efecto Magnus",
+          "explicacion": "La sustentación es perpendicular al flujo incidente y nace tanto de asimetrías de presión (Bernoulli) como del desvío de aire hacia abajo (3ª Ley); al superar el ángulo crítico el ala entra en pérdida (*stall*). En cuerpos rotantes, el Efecto Magnus desvía hacia el lado que acompaña al flujo relativo (menor presión)."
+        }
+      ],
+      "trampas_frecuentes": [
+        "Confundir la dependencia de $v_L$ con el radio en Stokes ($v_L \\propto r^2$) frente a Newton ($v_L \\propto \\sqrt{m}$, o $\\propto \\sqrt{r}$ a densidad constante).",
+        "Creer que al abrir el paracaídas el paracaidista empieza a subir hacia arriba: su **aceleración** apunta hacia arriba (frenado porque $F_D > mg$), pero su velocidad sigue siendo descendente.",
+        "Invertir la dirección del Efecto Magnus: la pelota se desvía hacia el lado donde la superficie móvil gira **en el mismo sentido** que el aire relativo que viene de frente (allí el aire fluye más rápido y baja la presión)."
+      ],
+      "formulas": [
+        {
+          "nombre": "Ley de Stokes (régimen laminar lento)",
+          "latex": "F_v = 6\\pi\\,\\eta\\,r\\,v",
+          "variables": "$\\eta$: viscosidad dinámica del fluido ($\\text{Pa}\\cdot\\text{s}$); $r$: radio de la esfera ($\\text{m}$); $v$: rapidez ($\\text{m/s}$).",
+          "cuando_usar": "Esferas pequeñas moviéndose lentamente en fluidos viscosos ($Re \\ll 1$)."
+        },
+        {
+          "nombre": "Velocidad terminal en régimen de Stokes (con empuje)",
+          "latex": "v_L = \\frac{2\\,r^2 g\\,(\\rho_c - \\rho_f)}{9\\,\\eta}",
+          "variables": "$\\rho_c, \\rho_f$: densidades de la esfera y del fluido ($\\text{kg/m}^3$); si $\\rho_c < \\rho_f$, asciende.",
+          "cuando_usar": "Viscosímetro de caída de bola o sedimentación laminar ($v(t) = v_L(1 - e^{-t/\\tau})$ con $\\tau = m/(6\\pi\\eta r)$)."
+        },
+        {
+          "nombre": "Fórmula de Newton (arrastre cuadrático)",
+          "latex": "F_D = \\frac{1}{2}\\,C_D\\,\\rho\\,A\\,v^2",
+          "variables": "$C_D$: coeficiente de arrastre ligado a la forma (adimensional); $\\rho$: densidad del fluido; $A$: área frontal proyectada ($\\text{m}^2$).",
+          "cuando_usar": "Caída libre en aire, vehículos, proyectiles y cuerpos a altos números de Reynolds."
+        },
+        {
+          "nombre": "Velocidad límite y potencia aerodinámica (Newton)",
+          "latex": "v_L = \\sqrt{\\frac{2 m g}{C_D \\rho A}}, \\qquad P_{\\text{arr}} = F_D\\,v = \\frac{1}{2}C_D\\rho A\\,v^3",
+          "variables": "$P_{\\text{arr}}$: potencia necesaria para vencer el arrastre aerodinámico ($\\text{W}$).",
+          "cuando_usar": "Para evaluar cómo varía la velocidad terminal con masa/área o por qué la potencia consumida crece con $v^3$."
+        }
+      ]
+    }
+  ]
+}

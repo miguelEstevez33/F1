@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" role="img" aria-labelledby="title desc">
+  <title id="title">Varilla articulada en equilibrio</title>
+  <desc>Varilla uniforme AB de 5 m y 50 N articulada en A en una pared vertical formando 53 grados con ella, sostenida en B por una cuerda con ángulo de 37 grados sobre la horizontal, y una carga de 100 N a distancia x de A.</desc>
+  <rect x="3" y="3" width="494" height="314" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <rect x="68" y="18" width="22" height="284" fill="#CBD5E1" stroke="#2B2118" stroke-width="2.5" />
+
+  <!-- Rod AB: A=(90, 276), B=(266, 144) -->
+  <line x1="90" y1="276" x2="266" y2="144" stroke="#92400E" stroke-width="8" stroke-linecap="round" />
+  <circle cx="90" cy="276" r="6" fill="#2B2118" />
+
+  <!-- Rope from B=(266, 144) up-left to wall (90, 26) -->
+  <line x1="266" y1="144" x2="90" y2="26" stroke="#1D4ED8" stroke-width="3" />
+
+  <!-- Horizontal reference at B -->
+  <line x1="175" y1="144" x2="266" y2="144" stroke="#655343" stroke-width="1.5" stroke-dasharray="5 4" />
+
+  <!-- Weight of rod 50 N at midpoint (178, 210) -->
+  <g stroke="#2B2118" stroke-width="2.2">
+    <line x1="178" y1="210" x2="178" y2="255" />
+    <polyline points="173,247 178,257 183,247" fill="none" />
+  </g>
+
+  <!-- Hanging load 100 N at x -->
+  <line x1="146" y1="234" x2="146" y2="264" stroke="#2B2118" stroke-width="2" />
+  <polygon points="130,295 162,295 157,264 135,264" fill="#9CA3AF" stroke="#2B2118" stroke-width="2.2" />
+
+  <!-- Distance x indicator along rod -->
+  <line x1="98" y1="286" x2="152" y2="246" stroke="#B91C1C" stroke-width="2" />
+
+  <!-- Labels -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118">
+    <text x="54" y="280">A</text>
+    <text x="275" y="149">B</text>
+    <text x="97" y="232">53°</text>
+    <text x="200" y="138" fill="#1D4ED8">37°</text>
+    <text x="202" y="160">37°</text>
+    <text x="220" y="198">L = 5 m</text>
+    <text x="186" y="248">50 N</text>
+    <text x="168" y="286">100 N</text>
+    <text x="128" y="276" fill="#B91C1C">x</text>
+    <text x="315" y="70" fill="#1D4ED8">T máx = 50 N</text>
+  </g>
+</svg>

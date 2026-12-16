@@ -1,0 +1,17 @@
+# Material fuente pesado (libros, PDFs y fotos de finales — ~329 MB)
+Data/
+
+# Entornos y artefactos de Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Dependencias y build de frontend (se reconstruye en CI o localmente)
+web/node_modules/
+web/dist/
+
+# Archivos de sistema y logs
+.DS_Store
+Thumbs.db
+*.log

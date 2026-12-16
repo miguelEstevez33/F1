@@ -1,0 +1,382 @@
+[
+  {
+    "id": "u15-teo-01",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "¿En qué condiciones es válida la Ley de Stokes ($F_v = 6\\pi\\eta r v$) para la fuerza de arrastre sobre un cuerpo que se mueve dentro de un fluido?",
+    "opciones": [
+      "Para cualquier forma geométrica y a velocidades supersónicas en régimen turbulento.",
+      "Para una esfera lisa que se desplaza lentamente en un fluido viscoso en régimen laminar (bajo número de Reynolds).",
+      "Únicamente para fluidos ideales de viscosidad nula ($\\eta = 0$).",
+      "Cuando la fuerza de arrastre es proporcional al cuadrado de la velocidad ($v^2$)."
+    ],
+    "correcta": 1,
+    "pista": "Prestá atención al factor geométrico $6\\pi r$, la presencia de $\\eta$ y la dependencia lineal con $v$.",
+    "explicacion": "La Ley de Stokes ($F_v = 6\\pi\\eta r v$) modela el arrastre puramente viscoso sobre una esfera lisa moviéndose a bajas velocidades en régimen laminar ($Re \\ll 1$), siendo proporcional a la viscosidad $\\eta$, al radio $r$ y a la primera potencia de la rapidez $v$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.6); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-02",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "Una pequeña esfera de acero cae verticalmente dentro de glicerina siguiendo la Ley de Stokes hasta alcanzar su velocidad límite (terminal) $v_L$. Si se repite la experiencia con otra esfera del mismo material pero de **doble radio** ($2r$), ¿qué ocurre con su velocidad límite?",
+    "opciones": [
+      "Se reduce a la mitad.",
+      "Se duplica.",
+      "Se cuadruplica ($v_L \\propto r^2$).",
+      "Permanece igual porque tiene la misma densidad."
+    ],
+    "correcta": 2,
+    "pista": "Igualá el peso neto (peso menos empuje, $\\propto r^3$) con la fuerza de Stokes ($6\\pi\\eta r v_L \\propto r v_L$).",
+    "explicacion": "En la velocidad terminal la aceleración es nula: $(\\rho_c - \\rho_f)\\frac{4}{3}\\pi r^3 g = 6\\pi\\eta r v_L$. Al despejar, resulta $v_L = \\frac{2 r^2 g (\\rho_c - \\rho_f)}{9\\eta}$, proporcional a $r^2$. Por lo tanto, al duplicar el radio, $v_L$ aumenta $2^2 = 4$ veces.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 (Sec. 5.3) y Cap. 14 (Sec. 14.6); Programa UTN-FRC U15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-03",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "¿De qué variables depende la fuerza de resistencia fluidodinámica en la Fórmula de Newton ($F_D = \\frac{1}{2}C_D\\rho A v^2$), válida a altos números de Reynolds?",
+    "opciones": [
+      "Es proporcional a la viscosidad $\\eta$ y lineal con la rapidez $v$.",
+      "Es proporcional a la densidad $\\rho$ del fluido, al área frontal proyectada $A$ y al cuadrado de la rapidez $v^2$.",
+      "Es independiente de la forma del cuerpo y del área transversal.",
+      "Solo depende de la masa del objeto y de la gravedad."
+    ],
+    "correcta": 1,
+    "pista": "A altas velocidades predomina el arrastre de presión/inercial por transferencia de cantidad de movimiento al fluido.",
+    "explicacion": "En la Fórmula de Newton ($F_D = \\frac{1}{2}C_D\\rho A v^2$), característica de flujos rápidos o turbulentos (altos $Re$), la resistencia crece cuadráticamente con la rapidez ($v^2$), linealmente con la densidad del fluido $\\rho$, con el área transversal $A$ y con el coeficiente de arrastre $C_D$ ligado a la forma.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 (Sec. 5.3); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-04",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "¿Cuál es la diferencia esencial en la dependencia con la rapidez $v$ entre la Ley de Stokes y la Fórmula de Newton?",
+    "opciones": [
+      "Stokes es proporcional a $v^2$ (bajas rapideces) y Newton a $v$ (altas rapideces).",
+      "Stokes es proporcional a $v$ (régimen laminar lento) y Newton es proporcional a $v^2$ (régimen rápido / turbulento).",
+      "Ambas dependen linealmente de $v$, diferenciándose solo en las unidades.",
+      "Ninguna depende de la rapidez sino solo de la presión atmosférica."
+    ],
+    "correcta": 1,
+    "pista": "Compará $6\\pi\\eta r v$ con $\\frac{1}{2}C_D\\rho A v^2$.",
+    "explicacion": "A bajas velocidades (números de Reynolds bajos, flujo laminar), domina la fricción viscosa lineal de Stokes ($F \\propto v$). A velocidades elevadas (altos $Re$), domina la resistencia inercial/turbulenta modelada por Newton ($F \\propto v^2$).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 (Sec. 5.3); Serway 7ª ed., Cap. 6 (Sec. 6.4)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-05",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "Se deja caer un paracaidista desde el reposo en el aire. Mientras desciende hasta alcanzar su velocidad terminal $v_L$, ¿cómo evoluciona el módulo de su aceleración?",
+    "opciones": [
+      "Permanece constante e igual a $g$ durante toda la caída.",
+      "Es máximo al instante inicial, disminuye progresivamente al aumentar la resistencia del aire y tiende a cero cuando $v \\to v_L$.",
+      "Aumenta con el tiempo hasta alcanzar su máximo en $v_L$.",
+      "Cambia de signo en la mitad de la caída provocando que suba."
+    ],
+    "correcta": 1,
+    "pista": "Observá la ecuación $m a = mg - F_{\\text{arrastre}}(v)$ desde $v = 0$ hasta que $F_{\\text{arrastre}} = mg$.",
+    "explicacion": "Al soltarse ($v = 0$), el arrastre es nulo y la aceleración es máxima ($a \\approx g$, o $g(1 - \\rho_f/\\rho_c)$ con empuje). Al crecer la velocidad, crece la fuerza resistente opuesta, reduciendo la fuerza neta y la aceleración hasta anularla ($a = 0$) en la velocidad terminal constante.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 (Sec. 5.3); Serway 7ª ed., Cap. 6",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-06",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "Una pelota de fútbol pateada con efecto (rotación sobre su eje mientras avanza en el aire) describe una trayectoria curva lateralmente debido al **Efecto Magnus**. ¿Cuál es la explicación física principal de esta fuerza lateral?",
+    "opciones": [
+      "La gravedad actúa de costado sobre la pelota cuando gira rápido.",
+      "La rotación arrastra aire asimétricamente: del lado donde el giro acompaña al flujo relativo aumenta la rapidez y baja la presión, y del lado opuesto disminuye la rapidez y sube la presión.",
+      "La fuerza centrífuga del giro empuja al aire hacia atrás.",
+      "La Ley de Stokes anula la presión delante de la pelota."
+    ],
+    "correcta": 1,
+    "pista": "Relacioná la capa límite arrastrada por la superficie rugosa giratoria con el Principio de Bernoulli.",
+    "explicacion": "Al girar mientras traslada, la pelota arrastra por viscosidad una fina capa de aire. En el lado donde la superficie móvil acompaña al flujo relativo, la rapidez resultante es mayor y la presión menor (Bernoulli); en el lado opuesto ocurre lo contrario, generando una fuerza neta lateral hacia la zona de menor presión.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-07",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "Si una pelota avanza hacia adelante ($+x$) mientras gira con su cara superior moviéndose hacia atrás (en el mismo sentido que el aire relativo, *backspin*), ¿hacia dónde apunta la fuerza de sustentación por Efecto Magnus?",
+    "opciones": [
+      "Hacia abajo, haciéndola caer más rápido.",
+      "Hacia arriba, perpendicular tanto a la velocidad de traslación como al eje de giro.",
+      "Hacia adelante, acelerando la pelota en $+x$.",
+      "No aparece fuerza de Magnus cuando el giro es *backspin*."
+    ],
+    "correcta": 1,
+    "pista": "La fuerza de Magnus desvía la pelota hacia el lado donde la superficie acompaña al flujo relativo (mayor rapidez, menor presión).",
+    "explicacion": "Con *backspin*, la cara superior de la pelota acompaña al flujo de aire que viene de frente: arriba el aire fluye más rápido (menor presión) y abajo más lento (mayor presión). Por lo tanto, la fuerza de Magnus apunta perpendicularmente hacia arriba, prolongando el vuelo.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-08",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "¿Cómo se define la fuerza de **sustentación** sobre el ala de un avión en vuelo y a qué se debe físicamente?",
+    "opciones": [
+      "Es paralela al flujo de aire y se debe exclusivamente al empuje de Arquímedes.",
+      "Es perpendicular al flujo de aire relativo y surge de la diferencia de presiones entre la parte superior (mayor rapidez, menor presión) e inferior del ala junto con el desvío del aire hacia abajo.",
+      "Es la fuerza horizontal producida por los motores hacia adelante.",
+      "Existe únicamente cuando el fluido carece por completo de viscosidad y ángulo de ataque."
+    ],
+    "correcta": 1,
+    "pista": "Distinguí sustentación (perpendicular al flujo relativo) de arrastre (paralelo al flujo relativo).",
+    "explicacion": "Por convención aerodinámica, el arrastre es paralelo al flujo incidente y la sustentación es perpendicular a él. El perfil asimétrico y el ángulo de ataque aceleran el flujo sobre el extradós (menor presión por Bernoulli) y desvían aire hacia abajo (reacción por 3ª Ley de Newton), generando la sustentación hacia arriba.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-09",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "Para una misma área transversal frontal $A$ y misma rapidez $v$ en el aire, ¿por qué un cuerpo con perfil aerodinámico en forma de gota experimenta mucho menor arrastre que una esfera o un disco plano?",
+    "opciones": [
+      "Porque tiene menor densidad de masa.",
+      "Porque reduce drásticamente el coeficiente de arrastre $C_D$ al retrasar la separación del flujo y achicar la estela turbulenta de baja presión.",
+      "Porque anula completamente la viscosidad del aire alrededor.",
+      "Porque aumenta la velocidad terminal en proporción a $C_D$."
+    ],
+    "correcta": 1,
+    "pista": "Pensá en la estela turbulenta detrás de un disco plano frente a un fuselaje ahusado en la cola.",
+    "explicacion": "A altos números de Reynolds la mayor parte del arrastre proviene de la diferencia de presiones entre el frente y la estela turbulenta trasera. Un perfil fuselado guía suavemente las líneas de corriente, reduce la estela y disminuye el coeficiente $C_D$ en un orden de magnitud.",
+    "fuente": "Serway 7ª ed., Cap. 6 (Sec. 6.4); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-10",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "En un laboratorio se suelta una pequeña esfera de radio y densidad conocidos dentro de un tubo vertical lleno de un aceite desconocido, y se mide su velocidad límite constante $v_L$ en régimen laminar. ¿Qué propiedad del aceite permite calcular directamente la Ley de Stokes?",
+    "opciones": [
+      "Su módulo volumétrico $B$.",
+      "Su viscosidad dinámica $\\eta$.",
+      "Su tensión superficial $\\gamma$.",
+      "Su calor específico."
+    ],
+    "correcta": 1,
+    "pista": "Es el principio del viscosímetro de caída de bola.",
+    "explicacion": "Despejando $\\eta$ de la condición de velocidad terminal de Stokes, $\\eta = \\frac{2 r^2 g (\\rho_e - \\rho_f)}{9 v_L}$, se obtiene experimentalmente la viscosidad dinámica del fluido conociendo los radios, las densidades y midiendo $v_L$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.6); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-11",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "Dos pelotas del mismo tamaño exterior y misma textura superficial (igual área frontal $A$ y coeficiente $C_D$), pero una rellena de plomo (masa $4m$) y otra hueca (masa $m$), caen en el aire bajo el régimen cuadrático de Newton ($F_D = \\frac{1}{2}C_D\\rho A v^2$). ¿Cómo se comparan sus velocidades límite $v_L$?",
+    "opciones": [
+      "Llegan a la misma velocidad límite porque tienen el mismo tamaño.",
+      "La pelota de masa $4m$ alcanza una velocidad límite doble ($v_L \\propto \\sqrt{m}$).",
+      "La pelota de masa $4m$ alcanza una velocidad límite cuatro veces mayor.",
+      "La pelota más liviana tiene mayor velocidad límite."
+    ],
+    "correcta": 1,
+    "pista": "Igualá el peso $mg$ con la resistencia cuadrática $\\frac{1}{2}C_D\\rho A v_L^2$ y despejá $v_L$.",
+    "explicacion": "En caída con resistencia cuadrática (despreciando el empuje del aire), el equilibrio en velocidad límite da $mg = \\frac{1}{2}C_D\\rho A v_L^2 \\implies v_L = \\sqrt{\\frac{2mg}{C_D\\rho A}}$. A igual $A$ y $C_D$, cuadruplicar la masa multiplica $v_L$ por $\\sqrt{4} = 2$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 (Sec. 5.3); Serway 7ª ed., Cap. 6",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-12",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "Un paracaidista desciende a su velocidad límite de caída libre ($\\sim 200\\text{ km/h}$) y en ese instante abre el paracaídas, aumentando bruscamente $A$ y $C_D$. Justo después de abrirlo, ¿hacia dónde apuntan su velocidad y su aceleración?",
+    "opciones": [
+      "Tanto la velocidad como la aceleración apuntan hacia arriba (comienza a subir).",
+      "La velocidad sigue apuntando hacia abajo, pero como ahora $F_D > mg$, la aceleración apunta hacia arriba reduciendo la rapidez hasta una nueva y menor velocidad límite.",
+      "La aceleración sigue valiendo cero porque ya estaba en velocidad límite.",
+      "La fuerza de arrastre disminuye inmediatamente a cero."
+    ],
+    "correcta": 1,
+    "pista": "Al multiplicarse repentinamente $F_D$ a la misma rapidez previa, la fuerza hacia arriba supera al peso hacia abajo.",
+    "explicacion": "Al desplegar el paracaídas a alta rapidez, la fuerza de resistencia aerodinámica hacia arriba supera ampliamente al peso ($F_D > mg$), generando una fuerte aceleración hacia arriba (opuesta a la velocidad descendente) que frena la caída hasta alcanzar una nueva velocidad límite segura donde nuevamente $F_D = mg$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 (Sec. 5.3); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-13",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "Cuando una burbuja de aire o una bolita menos densa que el líquido ($\\rho_c < \\rho_f$) se libera dentro de un líquido viscoso, ¿qué sucede con las fuerzas y con su movimiento estacionario?",
+    "opciones": [
+      "El empuje es mayor que el peso, por lo que asciende acelerando hasta que la fuerza viscosa descendente iguala al empuje neto ($E - P = F_v$), alcanzando una velocidad límite ascendente.",
+      "Permanece en equilibrio estático donde se soltó sin velocidad límite.",
+      "Se hunde siguiendo la Ley de Stokes con velocidad positiva hacia abajo.",
+      "Acelera indefinidamente hacia la superficie porque el líquido no ejerce arrastre hacia abajo."
+    ],
+    "correcta": 0,
+    "pista": "Al moverse hacia arriba, la fuerza de arrastre viscoso apunta en sentido contrario al movimiento (hacia abajo).",
+    "explicacion": "Si $\\rho_c < \\rho_f$, el empuje $E$ supera al peso $P$, impulsando el cuerpo hacia arriba. Al crecer su rapidez ascendente, crece la fuerza viscosa de Stokes dirigida hacia abajo hasta equilibrar la fuerza neta ($E - P - 6\\pi\\eta r v_L = 0$), estabilizándose en una velocidad terminal ascendente.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.3 y 14.6); Programa UTN-FRC U15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-14",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "Un automóvil viaja por ruta a alta velocidad, donde predomina el arrastre aerodinámico de Newton ($F_D = \\frac{1}{2}C_D\\rho A v^2$). Si el conductor duplica la rapidez de marcha ($2v$), ¿en qué factor aumenta la potencia mecánica necesaria para vencer únicamente la resistencia del aire?",
+    "opciones": [
+      "Se duplica ($\\times 2$).",
+      "Se cuadruplica ($\\times 4$).",
+      "Se multiplica por ocho ($\\times 8$, ya que $P = F_D v \\propto v^3$).",
+      "Se multiplica por dieciséis ($\\times 16$)."
+    ],
+    "correcta": 2,
+    "pista": "Combiná $P = F_D \\cdot v$ con la dependencia cuadrática $F_D \\propto v^2$.",
+    "explicacion": "La potencia necesaria para mantener rapidez constante contra el arrastre aerodinámico es $P = F_D v = \\frac{1}{2}C_D\\rho A v^3$. Al ser proporcional al cubo de la rapidez, duplicar $v$ requiere $2^3 = 8$ veces más potencia aerodinámica.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 y 6; Serway 7ª ed., Cap. 6 (Sec. 6.4)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-15",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "¿Cuál es siempre la dirección y el sentido de la fuerza de arrastre fluidodinámico (tanto en régimen de Stokes como de Newton) respecto del movimiento del cuerpo en el fluido?",
+    "opciones": [
+      "Perpendicular a la velocidad relativa del cuerpo respecto al fluido.",
+      "Paralela y en el mismo sentido que la velocidad del cuerpo.",
+      "Colineal y de sentido opuesto a la velocidad relativa del cuerpo respecto del fluido.",
+      "Siempre vertical hacia arriba, igual que el empuje hidrostático."
+    ],
+    "correcta": 2,
+    "pista": "Distinguí entre fuerza de empuje (siempre vertical hacia arriba), sustentación (perpendicular al flujo) y arrastre (opuesto al desplazamiento).",
+    "explicacion": "La fuerza de arrastre es una fuerza disipativa que se opone al movimiento relativo entre el sólido y el fluido circundante: $\\vec{F}_D$ apunta siempre en la dirección de $-\\vec{v}_{\\text{rel}}$ (realizando trabajo negativo que transforma energía mecánica en calor/turbulencia).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 (Sec. 5.3); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-16",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "Una pequeña partícula cae desde el reposo en un medio viscoso sometida únicamente a un peso efectivo constante y a una fuerza de arrastre lineal $F_v = b v$. ¿Qué función matemática describe la evolución de su rapidez $v(t)$ hacia la velocidad límite $v_L$?",
+    "opciones": [
+      "Un crecimiento lineal ilimitado $v(t) = g t$.",
+      "Una aproximación asintótica exponencial $v(t) = v_L\\left(1 - e^{-t/\\tau}\\right)$, con constante de tiempo $\\tau = m/b$.",
+      "Una función parabólica $v(t) = v_L (t/\\tau)^2$ hasta detenerse.",
+      "Una función sinusoidal amortiguada alrededor de $v_L$."
+    ],
+    "correcta": 1,
+    "pista": "Integrá la ecuación diferencial de primer orden $m\\frac{dv}{dt} = F_{\\text{neta},0} - b v$ con $v(0) = 0$.",
+    "explicacion": "La solución de $m\\frac{dv}{dt} = m g' - b v$ partiendo de $v(0) = 0$ es $v(t) = v_L(1 - e^{-(b/m)t})$, donde $v_L = mg'/b$. La velocidad crece rápidamente al principio y se acerca asintóticamente a $v_L$ con escala temporal $\\tau = m/b$.",
+    "fuente": "Serway 7ª ed., Cap. 6 (Sec. 6.4); Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 (Sec. 5.3)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-17",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "Cuando un fluido real viscoso fluye alrededor de un cuerpo sólido, ¿qué es la **capa límite** y qué condición se cumple exactamente sobre la superficie del sólido?",
+    "opciones": [
+      "Es la región alejada donde el fluido desliza libremente sin fricción; sobre la superficie la velocidad es máxima.",
+      "Es la delgada región adyacente al cuerpo donde la velocidad del fluido varía rápidamente desde cero en la pared (condición de no deslizamiento) hasta el valor de la corriente libre exterior.",
+      "Es la zona interna hueca dentro del sólido donde no entra líquido.",
+      "Existe únicamente cuando la viscosidad $\\eta = 0$."
+    ],
+    "correcta": 1,
+    "pista": "Recordá el fenómeno de adherencia molecular del fluido en contacto con paredes sólidas.",
+    "explicacion": "Por la condición de no deslizamiento, la capa molecular en contacto directo con la superficie sólida permanece en reposo respecto a ella ($v_{\\text{rel}} = 0$). La transición desde cero hasta la velocidad exterior ocurre en una fina zona cercana a la pared llamada capa límite, donde se concentran los efectos viscosos.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5-14.6); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-18",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "¿Qué ocurre aerodinámicamente sobre el ala de un avión cuando supera un ángulo de ataque crítico y entra en **pérdida** (*stall*)?",
+    "opciones": [
+      "La sustentación aumenta exponencialmente hasta el infinito.",
+      "La capa límite se separa de la cara superior del ala formando una gran estela turbulenta, lo que provoca una caída brusca de la sustentación y un fuerte aumento del arrastre.",
+      "El aire deja de ser viscoso y desaparece por completo la fuerza de arrastre.",
+      "La presión en la parte superior cae a cero produciendo empuje hacia adelante."
+    ],
+    "correcta": 1,
+    "pista": "A inclinaciones excesivas, el flujo sobre el extradós ya no logra seguir la curvatura del perfil alar y se desprende.",
+    "explicacion": "Al aumentar moderadamente el ángulo de ataque crece la sustentación, pero pasado cierto ángulo crítico el flujo no puede sortear el gradiente adverso de presión sobre la cara superior: la capa límite se desprende creando turbulencia masiva, derrumbando la sustentación (entrada en pérdida) y disparando el arrastre.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-19",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "En tenis o ping-pong, un jugador golpea la pelota con **topspin** (la pelota avanza hacia adelante en $+x$ mientras su parte superior gira hacia adelante, oponiéndose al aire relativo arriba y acompañándolo por debajo). ¿Hacia dónde desvía la fuerza de Magnus a la pelota?",
+    "opciones": [
+      "Hacia arriba, haciéndola flotar más lejos.",
+      "Hacia abajo, haciéndola caer bruscamente dentro del campo rival.",
+      "Hacia adelante, aumentando su rapidez horizontal.",
+      "No genera fuerza vertical, solo torque lateral."
+    ],
+    "correcta": 1,
+    "pista": "Con *topspin*, la cara inferior de la pelota acompaña el aire relativo que viene de frente: abajo el aire va más rápido (menor presión).",
+    "explicacion": "Cuando la pelota avanza hacia adelante, el aire relativo fluye hacia atrás. Con *topspin*, la cara inferior acompaña al aire hacia atrás acelerándolo (menor presión debajo), mientras la cara superior se opone frenándolo (mayor presión arriba). La diferencia de presión empuja la pelota hacia abajo.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5); Programa Analítico UTN-FRC Unidad 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u15-teo-20",
+    "unidad": 15,
+    "tema": "Movimiento en un fluido viscoso",
+    "tipo": "teorica",
+    "enunciado": "La fuerza total de resistencia sobre un objeto sumergido en una corriente se suele descomponer en **arrastre de fricción superficial** y **arrastre de forma (o de presión)**. ¿Cuándo predomina el arrastre de forma?",
+    "opciones": [
+      "Exclusivamente en esferas muy pequeñas a números de Reynolds extremadamente bajos ($Re \\ll 1$).",
+      "En cuerpos romos o poco aerodinámicos (como un disco plano perpendicular al flujo) a altos números de Reynolds, debido a la amplia estela turbulenta de baja presión detrás del cuerpo.",
+      "Únicamente cuando el fluido tiene viscosidad infinita.",
+      "En agujas muy delgadas alineadas paralelamente a la corriente."
+    ],
+    "correcta": 1,
+    "pista": "Compará un perfil delgado alineado (donde casi todo es rozamiento tangencial en la capa límite) con una placa plana enfrentada al viento.",
+    "explicacion": "A bajos $Re$ domina la fricción viscosa tangencial en toda la superficie (arrastre de fricción, base de la Ley de Stokes). A altos $Re$ alrededor de objetos romos, la separación del flujo crea una estela de baja presión detrás del cuerpo frente a la alta presión frontal (arrastre de forma o presión).",
+    "fuente": "Programa Analítico UTN-FRC Unidad 15; Serway 7ª ed., Cap. 6 (Sec. 6.4)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  }
+]

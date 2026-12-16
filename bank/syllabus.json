@@ -1,0 +1,196 @@
+[
+  {
+    "unidad": 1,
+    "codigo": "u01",
+    "nombre": "Mediciones y errores",
+    "carga_horaria": 10,
+    "color": "#5B4B8A",
+    "contenidos": [
+      "La física como ciencia fáctica y el método científico",
+      "Mediciones y errores: error absoluto y error relativo",
+      "Propagación de errores",
+      "Cifras significativas y redondeo"
+    ]
+  },
+  {
+    "unidad": 2,
+    "codigo": "u02",
+    "nombre": "Óptica geométrica",
+    "carga_horaria": 20,
+    "color": "#0F766E",
+    "contenidos": [
+      "Naturaleza y propagación de la luz",
+      "Leyes de reflexión y refracción; reflexión total",
+      "Espejos planos y esféricos",
+      "Prismas, lentes delgadas e instrumentos ópticos"
+    ]
+  },
+  {
+    "unidad": 3,
+    "codigo": "u03",
+    "nombre": "Cinemática del punto material",
+    "carga_horaria": 10,
+    "color": "#1D4ED8",
+    "contenidos": [
+      "Sistemas de referencia, vector posición, velocidad y aceleración",
+      "Movimiento rectilíneo (MRU, MRUV, caída libre) y gráficos",
+      "Movimiento curvilíneo, aceleración normal y tangencial; hodógrafa",
+      "Tiro oblicuo, movimiento circular y movimiento relativo"
+    ]
+  },
+  {
+    "unidad": 4,
+    "codigo": "u04",
+    "nombre": "Fundamentos de la dinámica",
+    "carga_horaria": 10,
+    "color": "#B45309",
+    "contenidos": [
+      "Leyes de Newton, masa y fuerza",
+      "Sistemas de unidades",
+      "Fuerzas de interacción, reactivas e inerciales",
+      "Gravitación universal, campo gravitatorio, masa inercial y gravitatoria"
+    ]
+  },
+  {
+    "unidad": 5,
+    "codigo": "u05",
+    "nombre": "Dinámica del punto material",
+    "carga_horaria": 10,
+    "color": "#BE123C",
+    "contenidos": [
+      "Trabajo, potencia y unidades",
+      "Energía cinética y teorema de las fuerzas vivas",
+      "Energía potencial; campos y fuerzas conservativas",
+      "Conservación de la energía mecánica y fuerzas no conservativas"
+    ]
+  },
+  {
+    "unidad": 6,
+    "codigo": "u06",
+    "nombre": "Dinámica de los sistemas de puntos materiales",
+    "carga_horaria": 10,
+    "color": "#7C2D12",
+    "contenidos": [
+      "Centro de masa, centro de gravedad y movimiento del centro de masa",
+      "Cantidad de movimiento e impulso",
+      "Conservación de la cantidad de movimiento de un sistema",
+      "Choque en una y dos dimensiones; coeficiente de restitución"
+    ]
+  },
+  {
+    "unidad": 7,
+    "codigo": "u07",
+    "nombre": "Cinemática del sólido",
+    "carga_horaria": 10,
+    "color": "#0369A1",
+    "contenidos": [
+      "Definición de sólido rígido",
+      "Movimiento del rígido: traslaciones y rotaciones",
+      "Movimiento con un punto fijo y con un eje fijo",
+      "Movimiento de un sólido sobre otro: deslizamiento, rodadura y pivoteo"
+    ]
+  },
+  {
+    "unidad": 8,
+    "codigo": "u08",
+    "nombre": "Dinámica del sólido",
+    "carga_horaria": 10,
+    "color": "#4338CA",
+    "contenidos": [
+      "Momentos y productos de inercia; teorema de Steiner y radio de giro",
+      "Momento cinético y energía cinética en rotación alrededor de un eje fijo",
+      "Rotación alrededor de un eje principal de inercia",
+      "Sólido con un punto fijo y movimiento giroscópico"
+    ]
+  },
+  {
+    "unidad": 9,
+    "codigo": "u09",
+    "nombre": "Estática",
+    "carga_horaria": 10,
+    "color": "#4D7C0F",
+    "contenidos": [
+      "Sistemas de fuerzas, resultante y momento resultante",
+      "Cuplas, momento de una cupla (torque) y sistemas equivalentes",
+      "Condición de equilibrio de un cuerpo puntual",
+      "Equilibrio de un sólido rígido y de un sistema deformable de cuerpos"
+    ]
+  },
+  {
+    "unidad": 10,
+    "codigo": "u10",
+    "nombre": "Elasticidad",
+    "carga_horaria": 10,
+    "color": "#9333EA",
+    "contenidos": [
+      "Esfuerzos interiores, tensión y deformaciones elásticas y no elásticas",
+      "Ley de Hooke, módulo de Young y coeficiente de Poisson",
+      "Módulo de corte, ángulo de corte y flexión plana (momento flector)",
+      "Módulo volumétrico y compresibilidad"
+    ]
+  },
+  {
+    "unidad": 11,
+    "codigo": "u11",
+    "nombre": "Movimiento oscilatorio",
+    "carga_horaria": 10,
+    "color": "#C2410C",
+    "contenidos": [
+      "Cinemática y dinámica del movimiento oscilatorio armónico simple",
+      "Composición de movimientos armónicos (misma dirección y perpendiculares)",
+      "Oscilaciones libres amortiguadas, forzadas y resonancia",
+      "Análisis de la energía mecánica de un oscilador"
+    ]
+  },
+  {
+    "unidad": 12,
+    "codigo": "u12",
+    "nombre": "Ondas elásticas",
+    "carga_horaria": 10,
+    "color": "#0284C7",
+    "contenidos": [
+      "Propagación de perturbaciones, tipos de ondas y ondas armónicas",
+      "Ondas sonoras: velocidad, presión sonora, intensidad y decibeles",
+      "Umbrales auditivos, sonoridad, altura y timbre",
+      "Efecto Doppler, interferencia y ondas estacionarias"
+    ]
+  },
+  {
+    "unidad": 13,
+    "codigo": "u13",
+    "nombre": "Fluidos en equilibrio",
+    "carga_horaria": 10,
+    "color": "#0E7490",
+    "contenidos": [
+      "Presión, densidad y presión en un líquido en equilibrio",
+      "Principio de Pascal e instrumentos de medición de presiones",
+      "Equilibrio de cuerpos sumergidos, principio de Arquímedes y flotación",
+      "Tensión superficial y capilaridad"
+    ]
+  },
+  {
+    "unidad": 14,
+    "codigo": "u14",
+    "nombre": "Dinámica de fluidos",
+    "carga_horaria": 10,
+    "color": "#2563EB",
+    "contenidos": [
+      "Flujo de un fluido ideal, campo de velocidades y caudal",
+      "Ecuación de continuidad",
+      "Teorema de Bernoulli, teorema de Torricelli y tubo de Venturi",
+      "Viscosidad y número de Reynolds"
+    ]
+  },
+  {
+    "unidad": 15,
+    "codigo": "u15",
+    "nombre": "Movimiento en un fluido viscoso",
+    "carga_horaria": 10,
+    "color": "#6D28D9",
+    "contenidos": [
+      "Ley de Stokes",
+      "Fórmula de Newton para resistencia fluidodinámica",
+      "Efecto Magnus y sustentación"
+    ]
+  }
+]

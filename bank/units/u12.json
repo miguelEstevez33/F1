@@ -1,0 +1,382 @@
+[
+  {
+    "id": "u12-teo-01",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "¿Cuál es la diferencia fundamental entre una onda elástica longitudinal (como el sonido en el aire) y una onda transversal (como una onda en una cuerda tensa)?",
+    "opciones": [
+      "En las longitudinales el medio oscila paralelamente a la dirección de propagación; en las transversales, perpendicularmente.",
+      "Las longitudinales transportan materia neta y las transversales solo energía.",
+      "Las longitudinales no tienen longitud de onda definida.",
+      "En el aire solo pueden propagarse ondas transversales."
+    ],
+    "correcta": 0,
+    "pista": "Compará la dirección en que vibran las moléculas de aire respecto de la dirección en que viaja el sonido.",
+    "explicacion": "En una onda longitudinal (como las ondas sonoras en un fluido), el desplazamiento de las partículas del medio ocurre en la misma dirección de propagación de la onda (compresiones y rarefacciones). En una onda transversal, las partículas vibran perpendicularmente a la dirección de avance.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 15 (Sec. 15.1) y Cap. 16; Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-02",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Una onda armónica unidimensional está descrita por $y(x,t) = A\\sin(kx + \\omega t)$, con $k > 0$ y $\\omega > 0$. ¿En qué sentido se propaga esta onda?",
+    "opciones": [
+      "En el sentido positivo del eje $x$ ($+x$).",
+      "En el sentido negativo del eje $x$ ($-x$).",
+      "Es una onda estacionaria que no se propaga.",
+      "En dirección perpendicular al eje $x$ con rapidez $\\omega k$."
+    ],
+    "correcta": 1,
+    "pista": "Si mantenés constante la fase $kx + \\omega t = \\text{cte}$ cuando $t$ aumenta, fijate si $x$ crece o decrece.",
+    "explicacion": "Para seguir un punto de fase constante cuando $t$ crece, $kx + \\omega t = \\text{cte} \\implies x(t) = \\text{cte}/k - (\\omega/k)t$, por lo que $x$ disminuye al avanzar el tiempo: la onda viaja en el sentido $-x$ con rapidez $v = \\omega/k$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 15 (Sec. 15.3); Nueva Guía de Física I-2024, Unidad 12, Ej. 1",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-03",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Una alarma sonora produce en cierto punto un nivel de intensidad $\\beta_1 = 70\\text{ dB}$. Si se enciende una segunda alarma idéntica (fuentes incoherentes) de modo que la intensidad sonora total $I$ se duplica, ¿qué ocurre aproximadamente con el nivel en decibeles?",
+    "opciones": [
+      "Se duplica a $140\\text{ dB}$.",
+      "Aumenta en unos $3\\text{ dB}$ (pasa a $\\approx 73\\text{ dB}$).",
+      "Aumenta en $10\\text{ dB}$ (pasa a $80\\text{ dB}$).",
+      "Permanece exactamente en $70\\text{ dB}$."
+    ],
+    "correcta": 1,
+    "pista": "La escala en decibeles es logarítmica: $\\Delta\\beta = 10\\log_{10}(I_2/I_1)$.",
+    "explicacion": "Como $\\beta = 10\\log_{10}(I/I_0)$, al duplicar la intensidad ($I_2 = 2I_1$) el aumento es $\\Delta\\beta = 10\\log_{10}(2) \\approx 3{,}01\\text{ dB}$, pasando de $70\\text{ dB}$ a $\\approx 73\\text{ dB}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.3); Serway 7ª ed., Cap. 17",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-04",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Una fuente sonora emite una frecuencia constante $f_0$ mientras se acerca hacia un observador en reposo respecto del aire. ¿Qué percibe el observador?",
+    "opciones": [
+      "Mayor frecuencia ($f' > f_0$) porque los frentes de onda se comprimen delante de la fuente, reduciendo $\\lambda$.",
+      "Igual frecuencia, pero mayor rapidez del sonido en el aire.",
+      "Menor frecuencia ($f' < f_0$) debido al rozamiento del aire.",
+      "Mayor longitud de onda y menor frecuencia."
+    ],
+    "correcta": 0,
+    "pista": "La rapidez del sonido depende solo del medio (aire), pero la fuente persigue sus propios frentes de onda.",
+    "explicacion": "Por el Efecto Doppler, la rapidez del sonido $v$ respecto al aire no cambia, pero al moverse la fuente hacia el observador la distancia entre crestas sucesivas se acorta ($\\lambda' < \\lambda_0$) y la frecuencia percibida aumenta ($f' = f_0 \\frac{v}{v - v_F} > f_0$).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.8); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-05",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "En una onda estacionaria sobre una cuerda de longitud $L$ con longitud de onda $\\lambda$, ¿qué distancia separa a dos nodos consecutivos?",
+    "opciones": [
+      "Una longitud de onda completa ($\\lambda$).",
+      "Media longitud de onda ($\\lambda / 2$).",
+      "Un cuarto de longitud de onda ($\\lambda / 4$).",
+      "Dos longitudes de onda ($2\\lambda$)."
+    ],
+    "correcta": 1,
+    "pista": "En el modo fundamental (1 solo huso entre los dos extremos fijos), la cuerda mide $L = \\lambda/2$.",
+    "explicacion": "Una onda estacionaria resulta de la interferencia de dos ondas armónicas idénticas que viajan en sentidos opuestos. Los nodos (puntos de amplitud nula) aparecen cada $\\Delta x = \\frac{\\lambda}{2}$, y entre un nodo y el antinodo adyacente hay $\\frac{\\lambda}{4}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 15 (Sec. 15.7); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-06",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Al escuchar una misma nota musical tocada por un violín y por una flauta con igual intensidad, el oído humano distingue claramente ambos instrumentos gracias al **timbre**. ¿A qué propiedad física de la onda sonora corresponde principalmente el timbre?",
+    "opciones": [
+      "Exclusivamente a la frecuencia fundamental $f_1$.",
+      "A la mezcla y amplitudes relativas de los armónicos superiores superpuestos (forma de onda).",
+      "Únicamente a la rapidez de propagación del sonido en el aire.",
+      "Al nivel de intensidad sonora medido en decibeles."
+    ],
+    "correcta": 1,
+    "pista": "Diferenciá los tres aspectos perceptuales: altura ($f_1$), sonoridad (intensidad) y timbre (espectro armónico).",
+    "explicacion": "La altura percibida depende principalmente de la frecuencia fundamental, la sonoridad del nivel de intensidad sonora, y el timbre de la composición espectral (cantidad e intensidades relativas de los armónicos que conforman la onda compleja).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.3-16.4); Programa Analítico UTN-FRC Unidad 12",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-07",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "En una cuerda tensa fija, se duplica la frecuencia $f$ con la que vibra el extremo sin alterar la tensión ni la densidad lineal $\\mu$ de la cuerda. ¿Qué sucede con la rapidez de propagación $v$ y la longitud de onda $\\lambda$?",
+    "opciones": [
+      "La rapidez $v$ se duplica y $\\lambda$ no cambia.",
+      "La rapidez $v$ permanece constante (depende solo del medio) y $\\lambda$ se reduce a la mitad.",
+      "Tanto $v$ como $\\lambda$ se duplican.",
+      "La rapidez $v$ se reduce a la mitad y $\\lambda$ se duplica."
+    ],
+    "correcta": 1,
+    "pista": "Recordá $v = \\sqrt{T/\\mu}$ y $v = \\lambda f$.",
+    "explicacion": "La velocidad de una onda mecánica depende exclusivamente de las propiedades elásticas e inerciales del medio ($v = \\sqrt{T/\\mu}$), no de la frecuencia de la fuente. Como $v = \\lambda f$ es constante, al duplicar $f$ la longitud de onda $\\lambda = v/f$ cae a la mitad.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 15 (Sec. 15.4) y Cap. 16 (Sec. 16.2)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-08",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Respecto a los umbrales auditivos del ser humano promedio, ¿cuál es aproximadamente el rango de frecuencias audibles y el nivel de intensidad correspondiente al umbral de audición $I_0 = 10^{-12}\\text{ W/m}^2$?",
+    "opciones": [
+      "De $20\\text{ Hz}$ a $20\\text{ kHz}$, con umbral de audición en $0\\text{ dB}$ (y umbral de dolor cerca de $120\\text{ dB}$).",
+      "De $0\\text{ Hz}$ a $2000\\text{ Hz}$, con umbral de audición en $10\\text{ dB}$.",
+      "De $200\\text{ Hz}$ a $200\\text{ kHz}$, con umbral de audición en $20\\text{ dB}$.",
+      "De $20\\text{ Hz}$ a $20\\text{ kHz}$, con umbral de audición en $120\\text{ dB}$."
+    ],
+    "correcta": 0,
+    "pista": "Evaluá $\\beta = 10\\log_{10}(I_0 / I_0)$ para el umbral de referencia.",
+    "explicacion": "El oído humano joven es sensible aproximadamente entre $20\\text{ Hz}$ y $20000\\text{ Hz}$ ($20\\text{ kHz}$). La referencia $I_0 = 10^{-12}\\text{ W/m}^2$ define los $0\\text{ dB}$ ($10\\log_{10} 1 = 0$), mientras que el umbral de dolor ronda $1\\text{ W/m}^2$ ($120\\text{ dB}$).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.3); Programa Analítico UTN-FRC Unidad 12",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-09",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Dos altavoces coherentes emiten en fase ondas sonoras idénticas de longitud de onda $\\lambda$. ¿Qué condición sobre la diferencia de distancias $\\Delta r = |r_2 - r_1|$ produce **interferencia totalmente destructiva** en el punto donde está el oyente?",
+    "opciones": [
+      "$\\Delta r = m\\lambda$ (múltiplo entero de $\\lambda$, con $m = 0, 1, 2,\\dots$).",
+      "$\\Delta r = \\left(m + \\frac{1}{2}\\right)\\lambda$ (múltiplo impar de media longitud de onda).",
+      "$\\Delta r = \\frac{\\lambda}{4}$ para cualquier entero.",
+      "Solo cuando $r_1 = r_2$ exactamente."
+    ],
+    "correcta": 1,
+    "pista": "Para que una cresta coincida con un valle, las ondas deben llegar desfasadas medio ciclo ($\\pi\\text{ rad}$).",
+    "explicacion": "Si las fuentes están en fase, la diferencia de fase en el punto de escucha es $\\Delta\\phi = \\frac{2\\pi}{\\lambda}\\Delta r$. Para cancelarse destructivamente se requiere $\\Delta\\phi = (2m + 1)\\pi$, lo que equivale a $\\Delta r = \\left(m + \\frac{1}{2}\\right)\\lambda$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.6); Serway 7ª ed., Cap. 18",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-10",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Comparando las frecuencias resonantes de un tubo sonoro **abierto en ambos extremos** frente a uno **cerrado en un extremo y abierto en el otro**, ¿qué armónicos admite cada uno?",
+    "opciones": [
+      "El abierto admite solo armónicos pares y el cerrado solo impares.",
+      "El abierto admite todos los armónicos enteros ($n = 1, 2, 3,\\dots$), mientras que el cerrado en un extremo solo admite armónicos impares ($n = 1, 3, 5,\\dots$).",
+      "Ambos admiten exactamente los mismos armónicos enteros.",
+      "El cerrado en un extremo admite todos los armónicos y el abierto solo los impares."
+    ],
+    "correcta": 1,
+    "pista": "En el tubo cerrado-abierto un extremo debe ser nodo de desplazamiento y el otro antinodo, exigiendo $L = n\\frac{\\lambda}{4}$ con $n$ impar.",
+    "explicacion": "En un tubo abierto-abierto ambos extremos son antinodos de desplazamiento ($L = n\\lambda/2$, para todo $n = 1, 2, 3,\\dots$). En un tubo cerrado-abierto un extremo es nodo y el otro antinodo, condición que solo se satisface para múltiplos impares de $\\lambda/4$ ($f_n = n\\frac{v}{4L}$ con $n = 1, 3, 5,\\dots$).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.5); Serway 7ª ed., Cap. 18",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-11",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Cuando una onda mecánica viajera (como una onda sonora o una perturbación en una cuerda) se propaga a través de un medio material continuo, ¿qué transporta de un lugar a otro?",
+    "opciones": [
+      "Transporta las partículas del medio en un flujo neto continuo.",
+      "Transporta energía y cantidad de movimiento sin que exista transporte neto de materia del medio.",
+      "Transporta únicamente masa sin transferir energía.",
+      "No transporta ni energía ni cantidad de movimiento."
+    ],
+    "correcta": 1,
+    "pista": "Pensá en una ola en el mar o un corcho flotando: el corcho oscila en su sitio mientras la onda avanza.",
+    "explicacion": "En toda onda mecánica cada elemento del medio oscila alrededor de su posición de equilibrio sin desplazarse netamente con el frente de onda. Lo que se propaga a través de las interacciones elásticas vecinas es la perturbación junto con energía y cantidad de movimiento.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 15 (Sec. 15.1); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-12",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Al comparar la rapidez de propagación del sonido en distintos estados de agregación (por ejemplo, en el aire, en el agua y en una barra de acero), ¿en cuál viaja más rápido y por qué?",
+    "opciones": [
+      "En el aire, porque los gases ofrecen menor resistencia al movimiento.",
+      "En el acero (sólido), seguido del agua (líquido) y luego el aire (gas), debido a la rigidez elástica mucho mayor frente al cambio de densidad.",
+      "Viaja a exactamente $340\\text{ m/s}$ en todos los medios materiales.",
+      "En el agua, porque es incompresible y su densidad es máxima."
+    ],
+    "correcta": 1,
+    "pista": "Observá la estructura general $v = \\sqrt{\\frac{\\text{módulo elástico}}{\\text{densidad}}}$ (Young $Y$ o volumétrico $B$ sobre $\\rho$).",
+    "explicacion": "La rapidez de las ondas elásticas longitudinales es $v = \\sqrt{B/\\rho}$ en fluidos y $v = \\sqrt{Y/\\rho}$ en varillas sólidas. Aunque los sólidos son más densos que los gases, sus módulos elásticos ($Y, B$) son órdenes de magnitud superiores, haciendo que $v_{\\text{acero}} \\approx 5000\\text{ m/s} > v_{\\text{agua}} \\approx 1480\\text{ m/s} > v_{\\text{aire}} \\approx 343\\text{ m/s}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.2); Serway 7ª ed., Cap. 17",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-13",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "¿Cómo depende la rapidez del sonido en un gas ideal (como el aire en condiciones ambientales) respecto de su temperatura absoluta $T$?",
+    "opciones": [
+      "Es independiente de la temperatura porque solo depende de la presión atmosférica.",
+      "Es proporcional a la raíz cuadrada de la temperatura absoluta ($v = \\sqrt{\\gamma R T / M} \\propto \\sqrt{T}$).",
+      "Disminuye inversamente con la temperatura ($v \\propto 1/T$).",
+      "Es proporcional al cuadrado de la frecuencia de emisión."
+    ],
+    "correcta": 1,
+    "pista": "En un gas ideal $B = \\gamma p$ y $p/\\rho = RT/M$, de modo que al sustituir en $v = \\sqrt{B/\\rho}$ desaparece $p$.",
+    "explicacion": "A partir de $v = \\sqrt{\\gamma p / \\rho}$ y la ecuación de estado $p/\\rho = RT/M$, se obtiene $v = \\sqrt{\\gamma R T / M}$. Así, la rapidez del sonido en un gas ideal aumenta con $\\sqrt{T}$ (y no varía con la presión si $T$ permanece constante).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.2); Programa Analítico UTN-FRC Unidad 12",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-14",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Una fuente puntual emite ondas sonoras con potencia constante $P$ de manera isótropa al aire libre (sin reflexión ni absorción). Si un oyente se aleja duplicando su distancia a la fuente ($r_2 = 2 r_1$), ¿qué ocurre con la intensidad sonora $I$ y con el nivel en decibeles $\\beta$?",
+    "opciones": [
+      "La intensidad $I$ se reduce a la mitad y $\\beta$ baja $3\\text{ dB}$.",
+      "La intensidad $I$ se reduce a la cuarta parte ($I_2 = I_1 / 4$) y el nivel $\\beta$ baja aproximadamente $6\\text{ dB}$.",
+      "La intensidad permanece constante por conservación de la energía.",
+      "La intensidad cae a $1/8$ del valor inicial."
+    ],
+    "correcta": 1,
+    "pista": "La potencia $P$ se reparte sobre la superficie esférica $4\\pi r^2$: $I = \\frac{P}{4\\pi r^2}$.",
+    "explicacion": "Por la ley del inverso del cuadrado ($I = \\frac{P}{4\\pi r^2}$), al duplicar la distancia el área del frente esférico se cuadruplica y la intensidad cae a $1/4$. En escala logarítmica, $\\Delta\\beta = 10\\log_{10}(1/4) \\approx -6{,}02\\text{ dB}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.3); Serway 7ª ed., Cap. 17",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-15",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "En una onda sonora armónica que se propaga en un tubo de aire, ¿cuál es la relación de fase entre la onda de desplazamiento longitudinal $y(x,t)$ y la fluctuación de presión sonora $\\Delta p(x,t)$?",
+    "opciones": [
+      "Están exactamente en fase: los máximos de desplazamiento coinciden con los máximos de sobrepresión.",
+      "Están desfasadas $\\pi/2\\text{ rad}$ ($90^\\circ$): donde el desplazamiento es nulo (nodo de desplazamiento), la amplitud de variación de presión es máxima (antinodo de presión).",
+      "La presión sonora es nula en toda onda longitudinal.",
+      "Están desfasadas $\\pi\\text{ rad}$ ($180^\\circ$)."
+    ],
+    "correcta": 1,
+    "pista": "Recordá $\\Delta p = -B\\,\\frac{\\partial y}{\\partial x}$: la derivada de un coseno es un seno.",
+    "explicacion": "La sobrepresión acústica es proporcional a la deformación volumétrica $\\Delta p = -B\\frac{\\partial y}{\\partial x}$. Si $y(x,t) = A\\cos(kx - \\omega t)$, entonces $\\Delta p(x,t) = B k A\\sin(kx - \\omega t)$, desfasadas $\\pi/2$. Por eso un extremo cerrado es nodo de desplazamiento y antinodo de presión.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.1 y 16.5); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-16",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Un pulso transversal viaja hacia la derecha por una cuerda tensa cuyo extremo derecho está atado firmemente a una pared rígida (**extremo fijo**). ¿Cómo regresa el pulso reflejado?",
+    "opciones": [
+      "Regresa con la misma polaridad (sin invertirse).",
+      "Regresa invertido respecto de la línea de equilibrio (desfasado $\\pi\\text{ rad}$).",
+      "Desaparece por completo sin reflejarse.",
+      "Se refleja con amplitud duplicada."
+    ],
+    "correcta": 1,
+    "pista": "Al tirar hacia arriba de la pared fija, la pared ejerce por Tercera Ley de Newton una fuerza reactiva hacia abajo sobre la cuerda.",
+    "explicacion": "Cuando una onda incide sobre un extremo fijo, el punto de sujeción debe permanecer inmóvil ($y = 0$). La reacción del vínculo genera un pulso reflejado invertido (cambio de fase de $\\pi\\text{ rad}$). En cambio, un extremo libre refleja el pulso sin inversión.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 15 (Sec. 15.6); Serway 7ª ed., Cap. 16",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-17",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Una onda sonora pasa desde el aire ($v_1 \\approx 340\\text{ m/s}$) hacia el interior de una piscina con agua ($v_2 \\approx 1480\\text{ m/s}$). Al cruzar la interfaz, ¿qué ocurre con su frecuencia $f$ y su longitud de onda $\\lambda$?",
+    "opciones": [
+      "La frecuencia $f$ aumenta proporcionalmente y la longitud de onda $\\lambda$ permanece constante.",
+      "La frecuencia $f$ permanece invariable y la longitud de onda $\\lambda$ aumenta proporcionalmente a la rapidez en el agua.",
+      "Tanto $f$ como $\\lambda$ disminuyen al entrar en un medio más denso.",
+      "La longitud de onda $\\lambda$ se acorta en el agua porque aumenta la densidad."
+    ],
+    "correcta": 1,
+    "pista": "En la frontera las oscilaciones de ambos medios deben mantenerse sincronizadas al mismo ritmo temporal.",
+    "explicacion": "La frecuencia $f$ queda fijada por la fuente y no cambia al atravesar la frontera entre dos medios (continuidad temporal). Como la rapidez en el agua es mayor y vale $\\lambda = v/f$, la longitud de onda aumenta en el nuevo medio.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 15 (Sec. 15.6) y Cap. 16; Serway 7ª ed., Cap. 16",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-18",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "En una onda mecánica armónica unidimensional que se propaga sin atenuación, si se **triplica** la amplitud $A$ manteniendo constante la frecuencia $f$ y el medio, ¿en qué factor cambia la potencia media transportada por la onda?",
+    "opciones": [
+      "Se triplica ($\\times 3$).",
+      "Aumenta nueve veces ($\\times 9$, ya que $P_{\\text{med}} \\propto A^2$).",
+      "Aumenta veintisiete veces ($\\times 27$).",
+      "No cambia porque la potencia solo depende de la frecuencia."
+    ],
+    "correcta": 1,
+    "pista": "Recordá la fórmula $P_{\\text{med}} = \\frac{1}{2}\\sqrt{\\mu T}\\,\\omega^2 A^2$ (o $I = \\frac{1}{2}\\rho v \\omega^2 A^2$).",
+    "explicacion": "La potencia media y la intensidad de toda onda armónica son proporcionales al cuadrado de la amplitud y al cuadrado de la frecuencia angular ($P_{\\text{med}} \\propto \\omega^2 A^2$). Al triplicar $A$, la potencia crece $3^2 = 9$ veces.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 15 (Sec. 15.5) y Cap. 16 (Sec. 16.3)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-19",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "¿Qué condición cinemática origina una **onda de choque** (cono de Mach o estampido sónico) alrededor de un avión que vuela en el aire?",
+    "opciones": [
+      "Que el avión vuele exactamente a la mitad de la rapidez del sonido.",
+      "Que la rapidez de la fuente supere a la rapidez del sonido en el medio ($v_F > v$), superponiéndose constructivamente los frentes esféricos en una envolvente cónica.",
+      "Que el avión vuele en el vacío absoluto fuera de la atmósfera.",
+      "Que la frecuencia emitida supere los $20\\text{ kHz}$."
+    ],
+    "correcta": 1,
+    "pista": "Relacionalo con el ángulo del cono de Mach: $\\sin\\alpha = v / v_F$ (que solo existe real si $v_F \\ge v$).",
+    "explicacion": "Cuando una fuente viaja más rápido que las ondas que emite ($v_F > v$, número de Mach $> 1$), los sucesivos frentes esféricos quedan rezagados e interfieren constructivamente a lo largo de una superficie cónica tangente de semiángulo $\\alpha = \\arcsin(v/v_F)$, generando un salto brusco de presión.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.9); Serway 7ª ed., Cap. 17",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-20",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Dos pulsos sonoros viajan en sentidos opuestos por un mismo medio elástico lineal y se cruzan en una región del espacio. De acuerdo con el **principio de superposición**, ¿qué sucede durante y después del cruce?",
+    "opciones": [
+      "Rebotan entre sí invirtiendo sus velocidades al chocar.",
+      "En la zona de superposición el desplazamiento resultante es la suma algebraica de ambos, y luego cada pulso continúa con su forma y velocidad originales sin haberse alterado.",
+      "El pulso de mayor amplitud absorbe al menor y continúa solo.",
+      "Se anulan permanentemente si tienen la misma amplitud y signos opuestos."
+    ],
+    "correcta": 1,
+    "pista": "La ecuación de onda es lineal: las soluciones pueden sumarse punto a punto sin perturbar su propagación posterior.",
+    "explicacion": "En todo medio elástico lineal rige el principio de superposición: en cada instante y posición, la perturbación neta es la suma vectorial de las perturbaciones individuales ($y = y_1 + y_2$). Una vez que se atraviesan, cada onda prosigue su camino intacta como si la otra no hubiera existido.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 15 (Sec. 15.6); Serway 7ª ed., Cap. 18",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  }
+]

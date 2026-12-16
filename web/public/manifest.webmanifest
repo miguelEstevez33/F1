@@ -1,0 +1,19 @@
+{
+  "name": "Física I — Duelo 1v1",
+  "short_name": "Física I",
+  "description": "Juego 1v1, Resumen Teórico y Fórmulas de Física I (UTN-FRC)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#352013",
+  "background_color": "#1b1009",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

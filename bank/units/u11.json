@@ -1,0 +1,382 @@
+[
+  {
+    "id": "u11-teo-01",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "En un movimiento armónico simple (MAS) descrito por $x(t) = A\\cos(\\omega t + \\phi)$, ¿en qué posición es MÁXIMO el módulo de la aceleración y dónde se anula?",
+    "opciones": [
+      "Es máxima en el equilibrio ($x = 0$) y nula en los extremos ($x = \\pm A$).",
+      "Es máxima en los extremos ($x = \\pm A$) y nula al pasar por la posición de equilibrio ($x = 0$).",
+      "Es constante en módulo durante todo el ciclo.",
+      "Se anula en los extremos porque allí la velocidad es cero."
+    ],
+    "correcta": 1,
+    "pista": "Observá la relación dinámica fundamental del MAS: $a_x = -\\omega^2 x$.",
+    "explicacion": "Como $a_x = -\\omega^2 x$, la aceleración es directamente proporcional al desplazamiento respecto del equilibrio. En $x = 0$ (donde la rapidez es máxima) vale $a_x = 0$, mientras que en los puntos de retorno $x = \\pm A$ (donde $v = 0$) alcanza su valor máximo $|a|_{\\max} = \\omega^2 A$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.2); Apunte Lancioni Unidades 10 y 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-02",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Un bloque de masa $m$ unido a un resorte ideal de constante $k$ oscila con MAS horizontal de amplitud $A$. Si se duplica la amplitud a $2A$ manteniendo la misma masa y resorte, ¿qué ocurre con el período $T$ y la energía mecánica total $E$?",
+    "opciones": [
+      "El período $T$ se duplica y la energía $E$ se duplica.",
+      "El período $T$ no cambia y la energía $E$ se cuadruplica.",
+      "El período $T$ se reduce a la mitad y la energía $E$ se cuadruplica.",
+      "Tanto $T$ como $E$ permanecen invariables."
+    ],
+    "correcta": 1,
+    "pista": "Revisá $T = 2\\pi\\sqrt{m/k}$ y $E = \\frac{1}{2}kA^2$.",
+    "explicacion": "El período de un MAS ideal ($T = 2\\pi\\sqrt{m/k}$) es isócrono, es decir, independiente de la amplitud $A$. En cambio, la energía mecánica total $E = \\frac{1}{2}kA^2$ crece con el cuadrado de la amplitud, por lo que al duplicar $A$ se multiplica por $4$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.2-13.3); Serway 7ª ed., Cap. 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-03",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "En un oscilador armónico simple sin rozamiento de amplitud $A$, ¿en qué posición la energía cinética $K$ y la energía potencial elástica $U$ son exactamente iguales ($K = U = E/2$)?",
+    "opciones": [
+      "En $x = A/2$.",
+      "En $x = \\pm A/\\sqrt{2}$.",
+      "En $x = 0$.",
+      "En $x = \\pm A/4$."
+    ],
+    "correcta": 1,
+    "pista": "Igualá $U = \\frac{1}{2}kx^2$ con la mitad de la energía total $\\frac{1}{2}\\left(\\frac{1}{2}kA^2\\right)$.",
+    "explicacion": "De $\\frac{1}{2}kx^2 = \\frac{1}{2}\\left(\\frac{1}{2}kA^2\\right)$ resulta $x^2 = \\frac{A^2}{2}$, es decir $x = \\pm\\frac{A}{\\sqrt{2}} \\approx \\pm 0{,}707 A$. En $x = A/2$ solo un $25\\%$ de la energía es potencial y un $75\\%$ es cinética.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.3); Apunte Lancioni Unidades 10 y 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-04",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Un sistema oscilatorio débilmente amortiguado recibe una fuerza periódica externa de amplitud constante y frecuencia angular $\\omega_{\\text{ext}}$. ¿Cuándo se produce el fenómeno de resonancia?",
+    "opciones": [
+      "Cuando la frecuencia externa $\\omega_{\\text{ext}}$ tiende a cero.",
+      "Cuando $\\omega_{\\text{ext}}$ coincide con la frecuencia angular natural $\\omega_0$ del oscilador, maximizando la amplitud en estado estacionario.",
+      "Únicamente cuando el amortiguamiento es crítico o sobreamortiguado.",
+      "Cuando la fuerza impulsora es exactamente perpendicular al movimiento."
+    ],
+    "correcta": 1,
+    "pista": "Pensá qué sucede cuando el ritmo del empuje externo coincide con la frecuencia propia de oscilación.",
+    "explicacion": "La resonancia ocurre cuando la frecuencia de excitación externa iguala (o se aproxima) a la frecuencia natural del sistema ($\\omega_{\\text{ext}} \\approx \\omega_0$). Allí la transferencia de energía al oscilador es máxima y la amplitud alcanza un pico pronunciado, limitado solo por el amortiguamiento.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.8); Serway 7ª ed., Cap. 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-05",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Una partícula participa simultáneamente de dos movimientos armónicos simples perpendiculares de igual frecuencia angular $\\omega$ e igual amplitud $A$: $x(t) = A\\cos(\\omega t)$ e $y(t) = A\\cos(\\omega t - \\pi/2)$. ¿Qué trayectoria describe en el plano $xy$?",
+    "opciones": [
+      "Una recta diagonal de pendiente $1$.",
+      "Una circunferencia de radio $A$.",
+      "Una parábola abierta hacia el eje $+y$.",
+      "Una elipse de semiejes $A$ y $2A$."
+    ],
+    "correcta": 1,
+    "pista": "Usá $\\cos(\\omega t - \\pi/2) = \\sin(\\omega t)$ y sumá $x^2 + y^2$.",
+    "explicacion": "Como $\\cos(\\omega t - \\pi/2) = \\sin(\\omega t)$, resulta $x^2 + y^2 = A^2(\\cos^2\\omega t + \\sin^2\\omega t) = A^2$, que corresponde a una circunferencia de radio $A$ (caso particular de figura de Lissajous con igual frecuencia, igual amplitud y desfase de $\\pi/2$).",
+    "fuente": "Apunte Lancioni Unidades 10 y 11; Programa Analítico UTN-FRC Unidad 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-06",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Para un péndulo simple ideal de longitud $L$ que oscila con pequeñas amplitudes angulares, ¿de qué magnitudes depende su período $T$?",
+    "opciones": [
+      "De la masa de la lenteja y de la amplitud angular.",
+      "Únicamente de la longitud $L$ y de la aceleración de la gravedad $g$ ($T = 2\\pi\\sqrt{L/g}$).",
+      "Exclusivamente de la masa de la lenteja y la gravedad $g$.",
+      "De la longitud $L$, la masa y la energía mecánica total."
+    ],
+    "correcta": 1,
+    "pista": "Recordá la ley del isocronismo del péndulo simple para ángulos pequeños.",
+    "explicacion": "En el límite de pequeñas oscilaciones ($\\sin\\theta \\approx \\theta$), la fuerza restauradora tangencial es proporcional a $m$, por lo que la masa se cancela en la Segunda Ley de Newton y resulta $T = 2\\pi\\sqrt{L/g}$, independiente tanto de la masa como de la amplitud.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.5); Serway 7ª ed., Cap. 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-07",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Un sistema masa-resorte con amortiguamiento viscoso se aparta del equilibrio y se suelta sin velocidad inicial. ¿Qué caracteriza al régimen de **amortiguamiento crítico**?",
+    "opciones": [
+      "El sistema oscila indefinidamente con amplitud constante.",
+      "Retorna a la posición de equilibrio en el menor tiempo posible sin llegar a oscilar.",
+      "La amplitud crece exponencialmente con el tiempo.",
+      "Oscila varias veces alrededor del equilibrio con amplitud decreciente."
+    ],
+    "correcta": 1,
+    "pista": "Comparalo con el subamortiguado (oscila decayendo) y el sobreamortiguado (retorna más lento sin oscilar).",
+    "explicacion": "En el amortiguamiento crítico ($b = 2\\sqrt{km}$), la disipación es justa para impedir que el sistema cruce el equilibrio y oscile, logrando el retorno más rápido posible al reposo (ideal en amortiguadores de vehículos).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.7); Programa Analítico UTN-FRC Unidad 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-08",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Al componer dos movimientos armónicos simples colineales de igual frecuencia $\\omega$ y amplitudes $A_1$ y $A_2$, ¿cuál es la amplitud resultante cuando ambos están en oposición de fase ($\\Delta\\phi = \\pi\\text{ rad}$)?",
+    "opciones": [
+      "$A_1 + A_2$",
+      "$|A_1 - A_2|$",
+      "$\\sqrt{A_1^2 + A_2^2}$",
+      "Deja de ser un movimiento armónico simple."
+    ],
+    "correcta": 1,
+    "pista": "Aplicá $A = \\sqrt{A_1^2 + A_2^2 + 2 A_1 A_2 \\cos(\\Delta\\phi)}$ para $\\Delta\\phi = \\pi$.",
+    "explicacion": "La superposición de dos MAS colineales de igual frecuencia da otro MAS de la misma frecuencia con amplitud $A = \\sqrt{A_1^2 + A_2^2 + 2A_1 A_2\\cos\\Delta\\phi}$. Para $\\Delta\\phi = \\pi$, $\\cos\\pi = -1$ y resulta $A = \\sqrt{(A_1 - A_2)^2} = |A_1 - A_2|$ (interferencia destructiva mínima).",
+    "fuente": "Programa Analítico UTN-FRC Unidad 11; Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 y 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-09",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Cuando se superponen dos movimientos armónicos simples colineales de frecuencias ligeramente distintas $f_1$ y $f_2$, se observan pulsaciones o batidos periódicos en la amplitud. ¿Cómo se calcula la frecuencia de batido?",
+    "opciones": [
+      "$f_{\\text{bat}} = \\frac{f_1 + f_2}{2}$",
+      "$f_{\\text{bat}} = |f_1 - f_2|$",
+      "$f_{\\text{bat}} = f_1 \\cdot f_2$",
+      "$f_{\\text{bat}} = 2(f_1 + f_2)$"
+    ],
+    "correcta": 1,
+    "pista": "Cada vez que el desfase relativo cambia en $2\\pi$, los movimientos pasan de refuerzo máximo a otro refuerzo máximo.",
+    "explicacion": "La suma de dos oscilaciones de igual amplitud y frecuencias cercanas $f_1, f_2$ modula la amplitud con una envolvente cuya frecuencia de máximos de intensidad (pulsación o batido) es $f_{\\text{bat}} = |f_1 - f_2|$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.7); Programa Analítico UTN-FRC Unidad 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-10",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "En un movimiento armónico simple $x(t) = A\\cos(\\omega t)$, ¿cuál es el desfase entre la aceleración $a(t)$ y el desplazamiento $x(t)$?",
+    "opciones": [
+      "Están en fase ($0\\text{ rad}$).",
+      "Están desfasados $\\pi/2\\text{ rad}$ ($90^\\circ$).",
+      "Están en oposición de fase, desfasados $\\pi\\text{ rad}$ ($180^\\circ$).",
+      "Están desfasados $\\pi/4\\text{ rad}$ ($45^\\circ$)."
+    ],
+    "correcta": 2,
+    "pista": "Derivá dos veces $x(t)$ o usá $\\cos(\\omega t + \\pi) = -\\cos(\\omega t)$.",
+    "explicacion": "Al derivar dos veces queda $a(t) = -\\omega^2 A\\cos(\\omega t) = \\omega^2 A\\cos(\\omega t + \\pi)$. Es decir, la velocidad adelanta $\\pi/2$ a la posición y la aceleración está adelantada $\\pi\\text{ rad}$ (oposición de fase) respecto a $x(t)$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.2); Serway 7ª ed., Cap. 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-11",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Un sólido rígido de masa $M$ oscila con pequeñas amplitudes como un **péndulo físico** alrededor de un eje horizontal fijo que pasa a distancia $d$ de su centro de masa (con momento de inercia $I$ respecto a ese eje). ¿De qué magnitudes depende su período $T$ y qué ocurre si el eje pasara exactamente por el centro de masa ($d = 0$)?",
+    "opciones": [
+      "Depende solo de $d$ y $g$, igual que un péndulo simple.",
+      "Depende de $I$, $M$, $g$ y $d$ según $T = 2\\pi\\sqrt{\\frac{I}{M g d}}$; si $d = 0$, el torque restaurador es nulo y no oscila ($T \\to \\infty$).",
+      "Aumenta proporcionalmente con $d$, por lo que para $d = 0$ el período es cero.",
+      "Es independiente de la distribución de masa del sólido."
+    ],
+    "correcta": 1,
+    "pista": "Analizá la ecuación $\\tau = -M g d \\sin\\theta \\approx -M g d\\,\\theta = I\\alpha$.",
+    "explicacion": "Para pequeñas oscilaciones de un péndulo físico, la frecuencia angular es $\\omega = \\sqrt{\\frac{M g d}{I}}$ y su período resulta $T = 2\\pi\\sqrt{\\frac{I}{M g d}}$. Si el eje pasa por el centro de masa ($d = 0$), el peso no ejerce torque respecto del pivote y el cuerpo queda en equilibrio indiferente sin oscilar.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.6); Serway 7ª ed., Cap. 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-12",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "¿Por qué un **péndulo de torsión** ($T = 2\\pi\\sqrt{I/\\kappa}$) mantiene un período rigurosamente isócrono incluso para amplitudes angulares grandes (dentro del límite elástico de la fibra), a diferencia del péndulo simple gravitatorio?",
+    "opciones": [
+      "Porque en el péndulo de torsión el momento de inercia $I$ aumenta con la amplitud.",
+      "Porque el torque restaurador de la fibra sigue la Ley de Hooke rotacional ($\\tau = -\\kappa\\theta$) de forma exactamente lineal, sin requerir la aproximación $\\sin\\theta \\approx \\theta$.",
+      "Porque la aceleración de la gravedad $g$ multiplica al ángulo $\\theta$.",
+      "Porque el rozamiento interno de la fibra compensa la no linealidad."
+    ],
+    "correcta": 1,
+    "pista": "Compará $\\tau = -\\kappa\\theta$ frente a $\\tau = -mgL\\sin\\theta$.",
+    "explicacion": "Mientras la deformación de la varilla o alambre permanezca dentro del régimen elástico lineal, el momento restaurador es estrictamente proporcional al ángulo ($\\tau = -\\kappa\\theta$), dando un MAS exacto para cualquier amplitud angular sin depender de $g$ ni aproximar $\\sin\\theta$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.4); Serway 7ª ed., Cap. 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-13",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Un mismo bloque de masa $m$ unido a un resorte ideal de constante $k$ oscila primero horizontalmente sin fricción y luego se cuelga verticalmente bajo la acción de la gravedad $g$. ¿Cómo cambian la posición de equilibrio y el período de oscilación $T$ al pasarlo a posición vertical?",
+    "opciones": [
+      "El punto de equilibrio desciende $\\Delta y = mg/k$ y el período $T = 2\\pi\\sqrt{m/k}$ permanece exactamente igual.",
+      "El punto de equilibrio desciende $\\Delta y = mg/k$ y el período aumenta por efecto de $g$.",
+      "Tanto el punto de equilibrio como el período permanecen invariables.",
+      "El movimiento vertical deja de ser armónico simple porque el peso es constante."
+    ],
+    "correcta": 0,
+    "pista": "Una fuerza constante ($mg$) solo traslada el origen de la fuerza restauradora lineal $F_{\\text{neta}} = -k(y - y_{\\text{eq}})$.",
+    "explicacion": "Al colgar el bloque, el resorte se estira $\\Delta y = mg/k$ hasta equilibrar el peso. Midiendo el desplazamiento $u = y - y_{\\text{eq}}$ desde esa nueva posición de equilibrio, la fuerza neta sigue siendo $F_{\\text{neta}} = -ku$, por lo que la frecuencia angular $\\omega = \\sqrt{k/m}$ y el período $T$ no cambian.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.2); Serway 7ª ed., Cap. 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-14",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "¿Cómo se relaciona geométricamente el movimiento armónico simple (MAS) con el movimiento circular uniforme (MCU)?",
+    "opciones": [
+      "Un MAS es un MCU con aceleración tangencial constante no nula.",
+      "El MAS coincide con la proyección sobre un diámetro (o eje coordenado) de un punto que describe un MCU de radio igual a la amplitud $A$ y velocidad angular igual a $\\omega$.",
+      "El MCU es la derivada temporal de un MAS unidimensional.",
+      "No guardan relación porque en el MCU la velocidad es constante en dirección."
+    ],
+    "correcta": 1,
+    "pista": "Recordá el concepto de fasor o circunferencia de referencia de radio $A$ girando a $\\omega$.",
+    "explicacion": "La coordenada $x(t) = A\\cos(\\omega t + \\phi)$ y su derivada $v_x(t) = -\\omega A\\sin(\\omega t + \\phi)$ coinciden exactamente con las proyecciones sobre el eje $x$ del vector posición y del vector velocidad de una partícula en MCU sobre una circunferencia de referencia de radio $A$ con rapidez angular $\\omega$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.2); Apunte Lancioni Unidades 10 y 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-15",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Un cuerpo oscila con MAS de amplitud $A$ y frecuencia angular $\\omega$. ¿En qué punto de su recorrido alcanza su **rapidez máxima** $v_{\\max}$ y cuál es su expresión?",
+    "opciones": [
+      "En los extremos ($x = \\pm A$), con $v_{\\max} = \\omega^2 A$.",
+      "Al pasar por la posición de equilibrio ($x = 0$), con $v_{\\max} = \\omega A$.",
+      "En $x = \\pm A/2$, con $v_{\\max} = \\frac{1}{2}\\omega A$.",
+      "En cualquier punto porque la rapidez en un MAS es constante."
+    ],
+    "correcta": 1,
+    "pista": "Usá $v(x) = \\pm\\omega\\sqrt{A^2 - x^2}$ o considerá dónde toda la energía mecánica es cinética.",
+    "explicacion": "Por conservación de la energía, $\\frac{1}{2}mv^2 + \\frac{1}{2}kx^2 = \\frac{1}{2}kA^2$, de donde $v = \\pm\\omega\\sqrt{A^2 - x^2}$. Cuando $x = 0$ (equilibrio), la energía potencial es nula y la rapidez alcanza su valor máximo $v_{\\max} = \\omega A$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.2-13.3); Serway 7ª ed., Cap. 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-16",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Se dispone de un bloque de masa $m$ y dos resortes idénticos de constante elástica $k$. Comparando la oscilación cuando ambos resortes se conectan en **paralelo** ($k_{\\text{eq}} = 2k$) frente a cuando se conectan en **serie** ($k_{\\text{eq}} = k/2$), ¿qué relación cumplen sus frecuencias angulares $\\omega_{\\text{par}} / \\omega_{\\text{ser}}$?",
+    "opciones": [
+      "Son iguales ($\\omega_{\\text{par}} = \\omega_{\\text{ser}}$).",
+      "La frecuencia en paralelo es el doble que en serie ($\\omega_{\\text{par}} = 2\\,\\omega_{\\text{ser}}$).",
+      "La frecuencia en paralelo es cuatro veces mayor que en serie.",
+      "La frecuencia en serie es el doble que en paralelo."
+    ],
+    "correcta": 1,
+    "pista": "Calculá el cociente $\\sqrt{k_{\\text{par}}/m} \\,/\\, \\sqrt{k_{\\text{ser}}/m}$ sabiendo que $k_{\\text{par}} / k_{\\text{ser}} = 4$.",
+    "explicacion": "En paralelo, ambos resortes sufren el mismo desplazamiento y suman sus fuerzas ($k_{\\text{par}} = 2k$). En serie, soportan la misma tensión y suman sus estiramientos ($k_{\\text{ser}} = k/2$). Como $\\omega = \\sqrt{k_{\\text{eq}}/m}$, resulta $\\frac{\\omega_{\\text{par}}}{\\omega_{\\text{ser}}} = \\sqrt{\\frac{2k}{k/2}} = \\sqrt{4} = 2$.",
+    "fuente": "Serway 7ª ed., Cap. 15; Nueva Guía de Física I-2024, Unidad 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-17",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "En un oscilador **subamortiguado** con fuerza viscosa lineal $F_v = -b v$ (con $b < 2\\sqrt{km}$), ¿cómo evolucionan su amplitud y su frecuencia angular $\\omega'$ comparada con la frecuencia natural sin amortiguamiento $\\omega_0 = \\sqrt{k/m}$?",
+    "opciones": [
+      "La amplitud decrece linealmente con el tiempo y $\\omega' > \\omega_0$.",
+      "La amplitud decae exponencialmente como $A_0 e^{-(b/2m)t}$ y la frecuencia es ligeramente menor: $\\omega' = \\sqrt{\\omega_0^2 - (b/2m)^2} < \\omega_0$.",
+      "La amplitud permanece constante y la frecuencia cae exponencialmente.",
+      "La amplitud decae exponencialmente pero la frecuencia $\\omega'$ sigue siendo exactamente igual a $\\omega_0$."
+    ],
+    "correcta": 1,
+    "pista": "La fricción frena el movimiento, haciendo que tarde un poco más en completar cada ciclo (mayor período, menor $\\omega'$).",
+    "explicacion": "La solución de $m\\ddot{x} + b\\dot{x} + kx = 0$ en régimen subamortiguado es $x(t) = A_0 e^{-(b/2m)t}\\cos(\\omega' t + \\phi)$, con envolvente decreciente exponencial y frecuencia angular $\\omega' = \\sqrt{\\frac{k}{m} - \\frac{b^2}{4m^2}} < \\omega_0$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.7); Apunte Lancioni Unidades 10 y 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-18",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "¿Qué diferencia física existe entre un sistema con **amortiguamiento crítico** ($b = 2\\sqrt{km}$) y uno **sobreamortiguado** ($b > 2\\sqrt{km}$) al soltarlos desde una posición desplazada del equilibrio?",
+    "opciones": [
+      "El críticamente amortiguado oscila una vez y el sobreamortiguado oscila indefinidamente.",
+      "Ninguno de los dos oscila, pero el críticamente amortiguado vuelve al equilibrio más rápido que el sobreamortiguado.",
+      "El sobreamortiguado retorna al equilibrio más rápido que el críticamente amortiguado.",
+      "El sobreamortiguado conserva la energía mecánica mientras que el crítico la disipa."
+    ],
+    "correcta": 1,
+    "pista": "Un exceso de viscosidad ($b$ muy grande) frena tanto al cuerpo que retarda su regreso hacia $x = 0$.",
+    "explicacion": "Ni el amortiguamiento crítico ni el sobreamortiguado oscilan alrededor de $x = 0$. Sin embargo, en el régimen sobreamortiguado la fuerza viscosa es tan elevada que frena en exceso el desplazamiento hacia el origen, haciendo el retorno exponencial más lento que en el caso crítico.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.7); Serway 7ª ed., Cap. 15",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-19",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Una partícula está sometida simultáneamente a dos MAS perpendiculares de igual frecuencia angular $\\omega$ y en fase ($\\Delta\\phi = 0$): $x(t) = A_x\\cos(\\omega t)$ e $y(t) = A_y\\cos(\\omega t)$. ¿Qué figura de Lissajous describe su trayectoria?",
+    "opciones": [
+      "Una elipse cuyos ejes coinciden con los ejes coordenados $x$ e $y$.",
+      "Una circunferencia de radio $\\sqrt{A_x^2 + A_y^2}$.",
+      "Un segmento de recta inclinado que pasa por el origen con pendiente $A_y / A_x$.",
+      "Una figura en forma de ocho."
+    ],
+    "correcta": 2,
+    "pista": "Eliminá $\\cos(\\omega t)$ dividiendo $y(t)$ entre $x(t)$.",
+    "explicacion": "Como ambos movimientos oscilan exactamente en fase, $\\frac{y(t)}{x(t)} = \\frac{A_y}{A_x} = \\text{cte}$, lo que define la recta $y = \\frac{A_y}{A_x}x$ restringida al intervalo $[-A_x, A_x]$ y $[-A_y, A_y]$.",
+    "fuente": "Programa Analítico UTN-FRC Unidad 11; Apunte Lancioni Unidades 10 y 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u11-teo-20",
+    "unidad": 11,
+    "tema": "Movimiento oscilatorio",
+    "tipo": "teorica",
+    "enunciado": "Un oscilador amortiguado recibe una fuerza impulsora sinusoidal continua hasta alcanzar el **estado estacionario** con amplitud constante. Desde el punto de vista energético, ¿qué ocurre durante cada ciclo completo?",
+    "opciones": [
+      "La fuerza externa realiza trabajo neto positivo haciendo crecer indefinidamente la energía mecánica.",
+      "El trabajo medio entregado por la fuerza impulsora en cada ciclo es exactamente igual a la energía disipada por la fuerza de amortiguamiento.",
+      "La fuerza de amortiguamiento deja de disipar energía en estado estacionario.",
+      "La energía cinética media y la energía potencial media valen siempre cero."
+    ],
+    "correcta": 1,
+    "pista": "Si la amplitud en estado estacionario ya no cambia, la variación neta de energía por período debe ser nula.",
+    "explicacion": "En régimen estacionario la oscilación se repite periódicamente con amplitud constante ($\\Delta E_{\\text{ciclo}} = 0$). Esto exige un equilibrio dinámico en el cual la potencia media inyectada por el agente externo compensa exactamente la potencia media disipada en calor por el amortiguamiento.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.8); Programa Analítico UTN-FRC Unidad 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  }
+]

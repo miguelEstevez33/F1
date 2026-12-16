@@ -1,0 +1,382 @@
+[
+  {
+    "id": "u14-teo-01",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "¿Cuáles son las hipótesis fundamentales del modelo de **fluido ideal** utilizado para deducir la ecuación clásica de Bernoulli?",
+    "opciones": [
+      "Flujo turbulento, compresible, viscoso y rotacional.",
+      "Flujo estacionario (permanente), incompresible, no viscoso e irrotacional.",
+      "Flujo no estacionario, viscoso e incompresible.",
+      "Únicamente flujo laminar de gases ideales a baja presión."
+    ],
+    "correcta": 1,
+    "pista": "Son las 4 condiciones clásicas que garantizan conservación de la energía mecánica a lo largo de una línea de corriente.",
+    "explicacion": "El modelo de fluido ideal supone flujo estacionario (la velocidad en cada punto no varía en el tiempo), incompresible (densidad constante), no viscoso (sin disipación por fricción interna) e irrotacional (sin torbellinos netos en los elementos de fluido).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.4); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-02",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "¿Qué ley física fundamental expresa la ecuación de continuidad ($A_1 v_1 = A_2 v_2$) para un fluido incompresible en régimen estacionario?",
+    "opciones": [
+      "La conservación de la cantidad de movimiento angular.",
+      "La conservación de la masa (el caudal volumétrico $Q = A v$ permanece constante).",
+      "La conservación de la energía cinética por unidad de masa.",
+      "El Principio de Pascal en movimiento."
+    ],
+    "correcta": 1,
+    "pista": "La masa de fluido que entra por la sección $A_1$ en un $\\Delta t$ debe igualar a la que sale por $A_2$.",
+    "explicacion": "La ecuación de continuidad surge de aplicar la conservación de la masa a un tubo de corriente sin fuentes ni sumideros: $\\rho_1 A_1 v_1 = \\rho_2 A_2 v_2$. Si el fluido es incompresible ($\\rho = \\text{cte}$), se simplifica a $A_1 v_1 = A_2 v_2 = Q$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.4); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-03",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "A lo largo de una línea de corriente de un fluido ideal, el Teorema de Bernoulli establece que $p + \\frac{1}{2}\\rho v^2 + \\rho g y = \\text{cte}$. ¿Qué principio físico representa esta ecuación?",
+    "opciones": [
+      "La Segunda Ley de Newton aplicada únicamente a fuerzas viscosas.",
+      "La conservación de la energía mecánica (trabajo de fuerzas de presión igual a variación de energía cinética y potencial por unidad de volumen).",
+      "La conservación de la masa en régimen turbulento.",
+      "El equilibrio hidrostático cuando $v$ tiende a infinito."
+    ],
+    "correcta": 1,
+    "pista": "Observá las dimensiones de cada término ($\\frac{1}{2}\\rho v^2$ y $\\rho g y$): son energía por unidad de volumen ($\\text{J/m}^3$).",
+    "explicacion": "La ecuación de Bernoulli se deduce aplicando el teorema trabajo-energía ($W_{\\text{presión}} = \\Delta K + \\Delta U_g$) a un elemento de fluido ideal sin disipación viscosa; cada término tiene unidades de energía por unidad de volumen ($\\text{J/m}^3 = \\text{Pa}$).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-04",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "Un líquido ideal fluye de manera estacionaria por un tubo de Venturi horizontal que presenta un estrechamiento en su parte central ($A_2 < A_1$). ¿Cómo son la rapidez y la presión estática en la garganta angosta comparadas con la zona ancha?",
+    "opciones": [
+      "La rapidez es menor y la presión es mayor en el estrechamiento.",
+      "La rapidez es mayor y la presión estática es menor en el estrechamiento.",
+      "La rapidez es mayor y la presión también es mayor en el estrechamiento.",
+      "La presión no cambia si el tubo es horizontal."
+    ],
+    "correcta": 1,
+    "pista": "Combiná continuidad ($A_1 v_1 = A_2 v_2$) con Bernoulli ($p_1 + \\frac{1}{2}\\rho v_1^2 = p_2 + \\frac{1}{2}\\rho v_2^2$).",
+    "explicacion": "Por continuidad, al reducirse la sección ($A_2 < A_1$) el fluido se acelera ($v_2 > v_1$). Como el tubo es horizontal ($y_1 = y_2$), por Bernoulli el aumento de $\\frac{1}{2}\\rho v^2$ exige una disminución de la presión estática ($p_2 < p_1$).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-05",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "Según el Teorema de Torricelli, un líquido ideal sale por un pequeño orificio lateral situado a profundidad $h$ bajo la superficie libre de un tanque ancho abierto a la atmósfera. Si se reemplaza el agua por un líquido ideal el doble de denso a la misma altura $h$, ¿cómo cambia la rapidez de salida?",
+    "opciones": [
+      "Se duplica porque hay mayor presión hidrostática.",
+      "Permanece exactamente igual ($v = \\sqrt{2gh}$), independiente de la densidad.",
+      "Se reduce en un factor $\\sqrt{2}$.",
+      "Se cuadruplica."
+    ],
+    "correcta": 1,
+    "pista": "En $p_{\\text{atm}} + \\rho g h = p_{\\text{atm}} + \\frac{1}{2}\\rho v^2$, fijate qué pasa con $\\rho$.",
+    "explicacion": "Aplicando Bernoulli entre la superficie libre ($v_1 \\approx 0$, $p = p_{\\text{atm}}$) y el chorro a la salida ($p = p_{\\text{atm}}$), la densidad $\\rho$ se cancela y resulta $v = \\sqrt{2gh}$, igual que en la caída libre desde altura $h$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-06",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "En un flujo estacionario (permanente), ¿por qué dos líneas de corriente nunca pueden cruzarse?",
+    "opciones": [
+      "Porque el fluido tendría que ser compresible en el cruce.",
+      "Porque en el punto de intersección una partícula tendría simultáneamente dos direcciones de velocidad distintas, lo cual es imposible en flujo estacionario.",
+      "Porque la presión se volvería negativa en todo el conducto.",
+      "Solo pueden cruzarse cuando el fluido es ideal y no viscoso."
+    ],
+    "correcta": 1,
+    "pista": "Recordá que en todo punto el vector velocidad es tangente a la línea de corriente.",
+    "explicacion": "En flujo estacionario el campo de velocidades $\\vec{v}(\\vec{r})$ es único y constante en el tiempo en cada punto del espacio. Si dos líneas de corriente se cruzaran, el vector velocidad en ese punto tendría dos tangentes distintas al mismo tiempo (salvo en un punto de estancamiento donde $\\vec{v} = \\vec{0}$).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.4); Serway 7ª ed., Cap. 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-07",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "¿Qué representa físicamente la viscosidad dinámica $\\eta$ de un fluido real y cómo suele variar con la temperatura en los líquidos?",
+    "opciones": [
+      "Mide la compresibilidad del fluido y siempre aumenta al calentar un líquido.",
+      "Mide la resistencia interna al deslizamiento entre capas adyacentes (esfuerzo cortante frente al gradiente de velocidad), y en los líquidos disminuye al aumentar la temperatura.",
+      "Mide la densidad por unidad de presión y es independiente de la temperatura.",
+      "Es una propiedad exclusiva de los fluidos ideales."
+    ],
+    "correcta": 1,
+    "pista": "Pensá qué pasa con la fluidez de la miel o del aceite de motor cuando se los calienta.",
+    "explicacion": "La viscosidad caracteriza la fricción interna entre láminas de fluido que se mueven a distinta velocidad ($\\tau = \\eta\\,\\frac{dv}{dy}$). Al aumentar la temperatura en un líquido, las fuerzas cohesivas intermoleculares se debilitan y la viscosidad disminuye notablemente (en cambio en gases aumenta).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.6); Apunte Lancioni Unidad 14 (pág. 11)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-08",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "Cuando un fluido viscoso circula en régimen laminar estacionario por un tubo cilíndrico recto, ¿cómo es la distribución de velocidades a través de la sección transversal (perfil de Poiseuille)?",
+    "opciones": [
+      "Uniforme en toda la sección transversal.",
+      "Parabólica: nula en las paredes del tubo (condición de no deslizamiento) y máxima en el eje central.",
+      "Máxima en las paredes y nula en el eje central.",
+      "Lineal desde cero en una pared hasta el máximo en la pared opuesta."
+    ],
+    "correcta": 1,
+    "pista": "Las moléculas en contacto directo con la pared sólida quedan adheridas ($v = 0$).",
+    "explicacion": "En flujo laminar de un fluido viscoso (Ley de Poiseuille), la capa adherida a la pared tiene velocidad nula y las capas interiores se deslizan más rápido hacia el centro, formando un perfil parabólico $v(r) = v_{\\max}(1 - r^2/R^2)$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.6); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-09",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "¿Qué es el Número de Reynolds ($Re = \\frac{\\rho v D}{\\eta}$) y para qué se utiliza en dinámica de fluidos?",
+    "opciones": [
+      "Tiene unidades de $\\text{Pa}\\cdot\\text{s}$ y mide la presión máxima en un tubo de Venturi.",
+      "Es un parámetro adimensional que compara fuerzas inerciales con fuerzas viscosas para predecir si el flujo será laminar o turbulento.",
+      "Mide exclusivamente el caudal volumétrico en un fluido ideal.",
+      "Es válido solo para fluidos con viscosidad nula ($\\eta = 0$)."
+    ],
+    "correcta": 1,
+    "pista": "En tuberías cilíndricas, valores bajos ($Re < 2000$) corresponden a flujo ordenado y valores altos ($Re > 3000$) a turbulencia.",
+    "explicacion": "El Número de Reynolds es adimensional y expresa el cociente entre fuerzas de inercia y fuerzas viscosas. Si $Re$ es bajo ($\\lesssim 2000$ en conductos circulares), dominan las fuerzas viscosas estabilizadoras y el flujo es laminar; si supera valores críticos ($\\gtrsim 3000\\text{-}4000$), se vuelve turbulento.",
+    "fuente": "Apunte Lancioni Unidad 14 (pág. 12); Programa Analítico UTN-FRC Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-10",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "Por una tubería horizontal larga de diámetro constante circula agua con flujo estacionario. En el caso de un fluido real **viscoso** (a diferencia de uno ideal), ¿cómo varía la presión estática en el sentido de la corriente?",
+    "opciones": [
+      "Permanece constante porque el diámetro y la altura no cambian.",
+      "Disminuye progresivamente en el sentido del flujo (caída de presión) para vencer la fricción viscosa.",
+      "Aumenta en el sentido del flujo por acumulación de energía cinética.",
+      "Oscila periódicamente siguiendo el Número de Reynolds."
+    ],
+    "correcta": 1,
+    "pista": "Pensá por qué hace falta una bomba para mantener el caudal constante en una cañería horizontal real.",
+    "explicacion": "Para un fluido ideal en un tubo horizontal de sección uniforme, $v$ es constante y Bernoulli da $p_1 = p_2$. En un fluido real viscoso, parte de la energía mecánica se disipa en calor por fricción interna, por lo que se requiere una diferencia de presión ($p_1 > p_2$) para sostener el flujo (Ley de Poiseuille).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.6); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-11",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "¿Qué rasgos distinguen cinemática y energéticamente a un **flujo laminar** frente a un **flujo turbulento** en una conducción?",
+    "opciones": [
+      "En el flujo laminar hay remolinos caóticos y en el turbulento las capas deslizan ordenadamente.",
+      "En el flujo laminar el fluido se mueve en láminas o capas paralelas bien ordenadas sin mezcla transversal macroscópica; en el turbulento aparecen fluctuaciones aleatorias, torbellinos y mucha mayor disipación de energía.",
+      "El flujo laminar solo existe en fluidos de viscosidad nula ($\\eta = 0$).",
+      "En el flujo turbulento la ecuación de continuidad deja de cumplirse globalmente."
+    ],
+    "correcta": 1,
+    "pista": "Recordá el clásico experimento de Reynolds inyectando un hilo de tinta en un tubo con agua a distintos caudales.",
+    "explicacion": "A bajas velocidades (bajo número de Reynolds), la tinta inyectada traza un filamento recto y estable (flujo laminar en capas concéntricas). Al superar el régimen crítico, la tinta se dispersa rápidamente en vórtices tridimensionales irregulares que disipan energía mecánica (flujo turbulento).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.4 y 14.6); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-12",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "Un **tubo de Pitot** (utilizado en aeronaves y conductos para medir la rapidez del flujo) compara la presión total en su orificio frontal de estancamiento ($p_{\\text{estanc}}$, donde $v = 0$) con la presión estática lateral $p$. Según Bernoulli en un fluido ideal de densidad $\\rho$, ¿a qué es igual la diferencia $p_{\\text{estanc}} - p$?",
+    "opciones": [
+      "A la presión hidrostática $\\rho g h$.",
+      "A la presión dinámica $\\frac{1}{2}\\rho v^2$, permitiendo despejar $v = \\sqrt{\\frac{2(p_{\\text{estanc}} - p)}{\\rho}}$.",
+      "A cero en todo flujo estacionario.",
+      "Al producto de la viscosidad por el caudal."
+    ],
+    "correcta": 1,
+    "pista": "Aplicá Bernoulli entre un punto de la corriente libre ($p, v$) y el punto de estancamiento en la nariz del tubo ($p_{\\text{estanc}}, v = 0$) a la misma altura.",
+    "explicacion": "Igualando $p + \\frac{1}{2}\\rho v^2 = p_{\\text{estanc}} + 0$ a igual cota resulta $p_{\\text{estanc}} - p = \\frac{1}{2}\\rho v^2$ (presión dinámica). De esa diferencia de presión medida con un manómetro se obtiene directamente la rapidez de la corriente.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5); Programa Analítico UTN-FRC Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-13",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "De acuerdo con la **Ley de Poiseuille** para un fluido viscoso en régimen laminar dentro de un tubo cilíndrico ($Q = \\frac{\\pi R^4 \\Delta p}{8 \\eta L}$), si una arteria o cañería reduce su radio interior a la mitad ($R' = R/2$) manteniendo constante $\\Delta p$, $L$ y $\\eta$, ¿qué ocurre con el caudal volumétrico $Q$?",
+    "opciones": [
+      "Se reduce a la mitad ($Q/2$).",
+      "Se reduce a la cuarta parte ($Q/4$).",
+      "Se reduce a la dieciseisava parte ($Q/16$, por la dependencia con $R^4$).",
+      "Permanece constante por la ecuación de continuidad."
+    ],
+    "correcta": 2,
+    "pista": "Calculá $(1/2)^4$ en la fórmula del caudal de Poiseuille.",
+    "explicacion": "La Ley de Poiseuille muestra una enorme sensibilidad al radio interior ($Q \\propto R^4$). Si el radio disminuye a la mitad, $(1/2)^4 = 1/16$, por lo que el caudal cae a $1/16$ del original (o exige una diferencia de presión $16$ veces mayor para sostener el mismo flujo).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.6); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-14",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "Un fluido incompresible circula de manera estacionaria por un caño circular que reduce su diámetro a la mitad ($D_2 = D_1/2$). ¿Cómo cambia la rapidez media del fluido al pasar a la sección más angosta?",
+    "opciones": [
+      "Se duplica ($v_2 = 2 v_1$).",
+      "Se cuadruplica ($v_2 = 4 v_1$).",
+      "Se reduce a la cuarta parte ($v_2 = v_1/4$).",
+      "Permanece constante."
+    ],
+    "correcta": 1,
+    "pista": "El área circular es $A = \\frac{\\pi}{4}D^2$: reducirse el diámetro a la mitad reduce el área a $1/4$.",
+    "explicacion": "Por la ecuación de continuidad $A_1 v_1 = A_2 v_2$, como el área es proporcional al cuadrado del diámetro ($A_2 = A_1 / 4$), la rapidez del fluido debe multiplicarse por $4$ ($v_2 = 4 v_1$) para mantener constante el caudal.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.4); Serway 7ª ed., Cap. 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-15",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "¿Qué define a un **fluido newtoniano** (como el agua o el aire) en contraste con un fluido no newtoniano?",
+    "opciones": [
+      "Su viscosidad es estrictamente igual a cero en cualquier régimen.",
+      "El esfuerzo cortante es directamente proporcional al gradiente de velocidad ($\\tau = \\eta\\,\\frac{dv}{dy}$), con viscosidad $\\eta$ constante e independiente de la tasa de deformación.",
+      "Su densidad varía linealmente con la rapidez del flujo.",
+      "Solo puede fluir en régimen turbulento."
+    ],
+    "correcta": 1,
+    "pista": "Pensá en la relación lineal entre esfuerzo tangencial $\\tau$ y tasa de corte $dv/dy$ (a $T$ y $p$ fijas).",
+    "explicacion": "En un fluido newtoniano la viscosidad dinámica $\\eta$ depende de la temperatura (y débilmente de la presión), pero no del gradiente de velocidad $dv/dy$: el gráfico $\\tau$ vs. $dv/dy$ es una recta que pasa por el origen. En fluidos no newtonianos (sangre, pinturas, maicena con agua) la viscosidad aparente cambia al agitarlos.",
+    "fuente": "Apunte Lancioni Unidad 14 (pág. 10-11); Programa Analítico UTN-FRC Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-16",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "En un diagrama bidimensional de líneas de corriente de un fluido ideal incompresible que fluye horizontalmente en régimen estacionario, se observa una región donde las líneas de corriente se acercan mucho entre sí. ¿Qué indica esto?",
+    "opciones": [
+      "Que en esa región el fluido se frena y la presión estática aumenta.",
+      "Que en esa región la rapidez del fluido aumenta y la presión estática disminuye.",
+      "Que el flujo se ha vuelto turbulento y no estacionario.",
+      "Que la densidad del fluido aumentó drásticamente."
+    ],
+    "correcta": 1,
+    "pista": "El espacio entre dos líneas de corriente vecinas funciona como un tubo de flujo cuya sección se estrecha.",
+    "explicacion": "Al estrecharse un tubo de corriente (líneas más juntas), la ecuación de continuidad indica que la rapidez $v$ debe crecer. Si no cambia la cota vertical, la ecuación de Bernoulli implica que la presión estática $p$ disminuye en esa región.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.4-14.5); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-17",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "¿Cuál es la relación entre una **línea de corriente** (curva tangente al vector velocidad en un instante dado) y la **trayectoria** real seguida por una partícula de fluido?",
+    "opciones": [
+      "Nunca coinciden en ningún tipo de flujo.",
+      "Coinciden exactamente cuando el flujo es estacionario (permanente), pero pueden ser distintas cuando el flujo es no estacionario.",
+      "Coinciden únicamente en flujos turbulentos.",
+      "Las líneas de corriente son siempre perpendiculares a las trayectorias."
+    ],
+    "correcta": 1,
+    "pista": "Si el campo $\\vec{v}(\\vec{r})$ no cambia con el tiempo, una partícula que entra en un punto siempre seguirá la misma guía fija.",
+    "explicacion": "Una línea de corriente es una fotografía instantánea tangente al campo de velocidades, mientras que la trayectoria sigue a una misma partícula a lo largo del tiempo. En flujo estacionario el patrón de velocidades no cambia en el tiempo y ambas curvas coinciden; en flujo transitorio divergen.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.4); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-18",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "¿Cuál es la unidad de la **viscosidad dinámica** $\\eta$ en el Sistema Internacional (SI) y cómo se define la viscosidad cinemática $\\nu$?",
+    "opciones": [
+      "$\\eta$ se mide en $\\text{N/m}$ y $\\nu = \\eta\\cdot\\rho$.",
+      "$\\eta$ se mide en $\\text{Pa}\\cdot\\text{s}$ ($\\text{kg}/(\\text{m}\\cdot\\text{s})$) y la viscosidad cinemática es $\\nu = \\eta / \\rho$ (en $\\text{m}^2/\\text{s}$).",
+      "$\\eta$ es adimensional y $\\nu$ se mide en $\\text{Pa}$.",
+      "$\\eta$ se mide en $\\text{J/m}^3$ y $\\nu = \\rho / \\eta$."
+    ],
+    "correcta": 1,
+    "pista": "Despejá las unidades de $\\eta = \\frac{\\tau}{dv/dy}$ y recordá que $\\nu$ aparece en el Número de Reynolds $Re = v D / \\nu$.",
+    "explicacion": "De $\\tau = \\eta\\,\\frac{dv}{dy}$, las unidades de $\\eta$ son $\\frac{\\text{Pa}}{(\\text{m/s})/\\text{m}} = \\text{Pa}\\cdot\\text{s} = \\text{N}\\cdot\\text{s}/\\text{m}^2$ ($1\\text{ Pa}\\cdot\\text{s} = 10\\text{ Poise}$). Dividiendo por la densidad se define la viscosidad cinemática $\\nu = \\eta/\\rho$, expresada en $\\text{m}^2/\\text{s}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.6); Apunte Lancioni Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-19",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "Un líquido ideal incompresible fluye hacia arriba de forma estacionaria por una tubería vertical de **sección transversal uniforme** que sube una altura $\\Delta y$. ¿Qué ocurre con su rapidez $v$ y con la presión estática $p$ entre la entrada inferior y la salida superior?",
+    "opciones": [
+      "La rapidez disminuye al subir y la presión permanece constante.",
+      "Por continuidad la rapidez $v$ permanece constante, y por Bernoulli la presión disminuye en $\\Delta p = -\\rho g \\Delta y$.",
+      "La presión aumenta con la altura porque el flujo la empuja hacia arriba.",
+      "Tanto la rapidez como la presión aumentan al subir."
+    ],
+    "correcta": 1,
+    "pista": "Como $A_1 = A_2$, vale $v_1 = v_2$; cancelá $\\frac{1}{2}\\rho v^2$ en ambos miembros de la ecuación de Bernoulli.",
+    "explicacion": "Al ser uniforme la sección ($A_1 = A_2$) y el fluido incompresible, $v_1 = v_2$. Sustituyendo en Bernoulli, los términos cinéticos $\\frac{1}{2}\\rho v^2$ se cancelan y queda $p_2 = p_1 - \\rho g \\Delta y$, igual que en el equilibrio hidrostático.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5); Nueva Guía de Física I-2024, Unidad 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u14-teo-20",
+    "unidad": 14,
+    "tema": "Dinámica de fluidos",
+    "tipo": "teorica",
+    "enunciado": "Si se sostienen dos hojas de papel paralelas verticalmente y se sopla aire con fuerza exactamente por el espacio entre ellas, ¿qué se observa y cuál es la explicación física?",
+    "opciones": [
+      "Las hojas se separan hacia afuera porque el chorro de aire las empuja.",
+      "Las hojas se acercan entre sí, porque al acelerar el aire entre ellas disminuye la presión estática interior respecto de la presión atmosférica exterior (efecto Bernoulli).",
+      "No se mueven porque el aire es un fluido compresible.",
+      "Se acercan debido únicamente a fuerzas electrostáticas por fricción del aire."
+    ],
+    "correcta": 1,
+    "pista": "Compará la presión del aire en movimiento rápido entre las hojas frente al aire quieto del exterior.",
+    "explicacion": "En el espacio intermedio el aire adquiere rapidez $v > 0$, por lo que su presión estática cae por debajo de la presión atmosférica circundante ($p_{\\text{int}} < p_{\\text{atm}}$). En las caras exteriores el aire está quieto a $p_{\\text{atm}}$, generando una fuerza neta hacia adentro que junta las hojas.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.5); Serway 7ª ed., Cap. 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "id": "u13-teo-01",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "Tres recipientes de formas muy distintas (uno cilíndrico, un cono ensanchado hacia arriba y un tubo angosto) contienen agua hasta exactamente la misma altura $h$. ¿Cómo es la presión hidrostática en el fondo de los tres recipientes?",
+    "opciones": [
+      "Es mayor en el recipiente que contiene mayor volumen total de agua.",
+      "Es exactamente la misma en los tres fondos, porque depende solo de $p_0 + \\rho g h$ (paradoja hidrostática).",
+      "Es mayor en el tubo angosto porque el agua está más confinada.",
+      "Es proporcional al área de la base de cada recipiente."
+    ],
+    "correcta": 1,
+    "pista": "Recordá el teorema fundamental de la hidrostática: $p = p_0 + \\rho g h$.",
+    "explicacion": "La presión en el seno de un fluido incompresible en equilibrio depende únicamente de la presión superficial $p_0$, la densidad $\\rho$, la gravedad $g$ y la profundidad vertical $h$, siendo completamente independiente de la forma del recipiente o del peso total del líquido contenido (paradoja hidrostática).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.2); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-02",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "En una prensa hidráulica ideal (Principio de Pascal), el émbolo grande tiene un área $10$ veces mayor que el émbolo chico ($A_2 = 10 A_1$). Al aplicar una fuerza $F_1$ en el émbolo chico, ¿qué ocurre con la fuerza y el trabajo en el émbolo grande?",
+    "opciones": [
+      "La fuerza se multiplica por $10$ y el trabajo también se multiplica por $10$.",
+      "La fuerza se multiplica por $10$, pero el desplazamiento se reduce a la décima parte, conservándose el trabajo ($W_1 = W_2$).",
+      "La presión en el émbolo grande es $10$ veces mayor que en el chico.",
+      "El desplazamiento en el émbolo grande es $10$ veces mayor que en el chico."
+    ],
+    "correcta": 1,
+    "pista": "La prensa hidráulica es una máquina simple: multiplica fuerza, pero nunca puede crear energía.",
+    "explicacion": "Por el Principio de Pascal, $\\Delta p = F_1/A_1 = F_2/A_2 \\implies F_2 = 10 F_1$. Sin embargo, al ser el líquido incompresible, el volumen desplazado es igual en ambos cilindros ($A_1 d_1 = A_2 d_2 \\implies d_2 = d_1/10$), de modo que $W_2 = F_2 d_2 = F_1 d_1 = W_1$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.2); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-03",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "¿Cuál es la relación correcta entre la presión absoluta $p_{\\text{abs}}$, la presión manométrica $p_{\\text{man}}$ y la presión atmosférica $p_{\\text{atm}}$?",
+    "opciones": [
+      "$p_{\\text{man}} = p_{\\text{abs}} + p_{\\text{atm}}$, y la presión manométrica nunca puede ser negativa.",
+      "$p_{\\text{man}} = p_{\\text{abs}} - p_{\\text{atm}}$, por lo que la presión manométrica es negativa cuando hay vacío parcial.",
+      "$p_{\\text{abs}} = p_{\\text{man}} - p_{\\text{atm}}$.",
+      "Son exactamente iguales en cualquier punto bajo el nivel del mar."
+    ],
+    "correcta": 1,
+    "pista": "Los manómetros convencionales miden cuánto excede (o falta) la presión del sistema respecto a la atmósfera ambiente.",
+    "explicacion": "La presión absoluta es la presión total medida respecto del vacío perfecto ($p_{\\text{abs}} > 0$), mientras que la manométrica es la diferencia respecto de la atmosférica: $p_{\\text{man}} = p_{\\text{abs}} - p_{\\text{atm}}$. Cuando $p_{\\text{abs}} < p_{\\text{atm}}$ (succión o vacío parcial), $p_{\\text{man}}$ resulta negativa.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.2); Serway 7ª ed., Cap. 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-04",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "Un bloque macizo de hierro está completamente sumergido en agua (fluido incompresible) y se lo hace descender desde $2\\text{ m}$ hasta $10\\text{ m}$ de profundidad. ¿Cómo cambia el empuje hidrostático sobre el bloque?",
+    "opciones": [
+      "Aumenta cinco veces porque aumenta la presión con la profundidad.",
+      "Permanece constante, porque el volumen y peso del fluido desalojado no cambian.",
+      "Disminuye al aumentar la presión sobre las caras laterales.",
+      "Se anula a mayor profundidad cuando la presión supera el peso."
+    ],
+    "correcta": 1,
+    "pista": "Revisá la expresión del Principio de Arquímedes: $E = \\rho_f V_{\\text{sum}} g$.",
+    "explicacion": "Aunque la presión hidrostática crece con la profundidad tanto arriba como abajo del bloque, la diferencia de presión entre la cara inferior y la superior se mantiene igual. El empuje vale siempre $E = \\rho_f V_{\\text{sum}} g$, que es constante una vez que el cuerpo está totalmente sumergido.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.3); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-05",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "Un bloque homogéneo de madera de densidad $\\rho_c = 600\\text{ kg/m}^3$ flota en equilibrio en agua dulce ($\\rho_f = 1000\\text{ kg/m}^3$). ¿Qué fracción de su volumen total queda sumergida?",
+    "opciones": [
+      "El $40\\%$, porque flota la parte más densa.",
+      "El $60\\%$, dado que en equilibrio $\\frac{V_{\\text{sum}}}{V} = \\frac{\\rho_c}{\\rho_f}$.",
+      "El $100\\%$, con su cara superior al ras del agua.",
+      "Depende de la forma geométrica del bloque (cubo o esfera)."
+    ],
+    "correcta": 1,
+    "pista": "Igualá el peso $\\rho_c V g$ con el empuje $\\rho_f V_{\\text{sum}} g$.",
+    "explicacion": "En flotación libre en equilibrio, Peso = Empuje: $\\rho_c V g = \\rho_f V_{\\text{sum}} g \\implies \\frac{V_{\\text{sum}}}{V} = \\frac{\\rho_c}{\\rho_f} = \\frac{600}{1000} = 0{,}60$ ($60\\%$).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.3); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-06",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "Un cubo de hielo puro flota libremente en un vaso lleno de agua dulce. Cuando el hielo se derrite por completo (manteniendo la temperatura cercana a $0^\\circ\\text{C}$), ¿qué ocurre con el nivel del agua en el vaso?",
+    "opciones": [
+      "El agua rebalsa porque el hielo tenía una parte emergida.",
+      "El nivel del agua desciende porque el hielo ocupa más volumen que el agua líquida.",
+      "El nivel del agua permanece exactamente igual.",
+      "El nivel sube o baja según el tamaño inicial del cubo."
+    ],
+    "correcta": 2,
+    "pista": "Compará el volumen de agua desplazado por el hielo al flotar ($V_{\\text{sum}} = m_{\\text{hielo}}/\\rho_{\\text{agua}}$) con el volumen de agua líquida obtenido al fundirse.",
+    "explicacion": "Mientras flota, el hielo desplaza un volumen de agua cuyo peso iguala al peso del hielo ($V_{\\text{sum}} = \\frac{m_{\\text{hielo}}}{\\rho_{\\text{agua}}}$). Al derretirse, su masa no cambia y se convierte en un volumen de agua líquida $V_{\\text{fundido}} = \\frac{m_{\\text{hielo}}}{\\rho_{\\text{agua}}} = V_{\\text{sum}}$, ocupando exactamente el hueco desplazado.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.3); Serway 7ª ed., Cap. 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-07",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "¿Cuál es el origen físico de la tensión superficial en un líquido y en qué unidades del SI se mide?",
+    "opciones": [
+      "Se debe al empuje de Arquímedes en la superficie y se mide en $\\text{Pa}$.",
+      "Se debe a la asimetría de fuerzas de cohesión intermoleculares en la superficie libre, tendiendo a minimizar el área; se mide en $\\text{N/m}$ (o $\\text{J/m}^2$).",
+      "Se debe al rozamiento con el aire y se mide en $\\text{N}\\cdot\\text{s}$.",
+      "Se debe a la viscosidad cinemática y es adimensional."
+    ],
+    "correcta": 1,
+    "pista": "Pensá en la fuerza neta hacia el interior sobre una molécula ubicada justo en la superficie libre del líquido.",
+    "explicacion": "Una molécula en el interior está rodeada simétricamente por vecinas, pero en la superficie carece de vecinas arriba y experimenta una resultante cohesiva hacia el interior. Esto hace que la interfaz se comporte como una membrana tensa que tiende a minimizar su área libre, con coeficiente $\\gamma = F/L = \\Delta E/\\Delta A$ en $\\text{N/m}$ (o $\\text{J/m}^2$).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.3); Programa Analítico UTN-FRC Unidad 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-08",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "Al introducir un tubo capilar de vidrio limpio en agua, el líquido asciende formando un menisco cóncavo; en cambio, al introducirlo en mercurio, el nivel desciende formando un menisco convexo. ¿A qué se debe esta diferencia?",
+    "opciones": [
+      "En el agua predominan las fuerzas de adhesión (agua-vidrio) sobre las de cohesión; en el mercurio predominan las de cohesión sobre las de adhesión.",
+      "El mercurio tiene menor densidad que el agua.",
+      "El agua tiene mayor tensión superficial que el mercurio.",
+      "En el mercurio la presión atmosférica no actúa sobre la cubeta."
+    ],
+    "correcta": 0,
+    "pista": "Compará las fuerzas entre moléculas del líquido (cohesión) frente a las fuerzas entre líquido y pared sólida (adhesión).",
+    "explicacion": "Cuando la adhesión sólido-líquido supera a la cohesión interna (como agua en vidrio), el líquido moja las paredes, el ángulo de contacto es agudo (menisco cóncavo) y la tensión superficial tira de la columna hacia arriba (ascenso capilar, inversamente proporcional al radio). Con mercurio ocurre lo opuesto.",
+    "fuente": "Programa Analítico UTN-FRC Unidad 13; Sears-Zemansky 12ª ed., Vol. 1, Cap. 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-09",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "¿Cuál de las siguientes propiedades describe correctamente a la presión hidrostática en un punto interior de un fluido en equilibrio?",
+    "opciones": [
+      "Es un vector que apunta siempre verticalmente hacia abajo.",
+      "Es una magnitud escalar isótropa: actúa con igual intensidad en todas las direcciones y ejerce fuerza perpendicular a cualquier superficie.",
+      "Solo actúa sobre superficies horizontales sumergidas.",
+      "Depende de la orientación de la placa sumergida en ese punto."
+    ],
+    "correcta": 1,
+    "pista": "Recordá por qué un fluido en reposo no soporta esfuerzos cortantes tangenciales.",
+    "explicacion": "Un fluido en equilibrio estático no puede sostener fuerzas tangenciales, por lo que la fuerza que ejerce sobre cualquier elemento de área $dA$ es siempre normal a la superficie ($dF = p\\,dA$) y el valor de $p$ en un punto es el mismo cualquiera sea la orientación del plano considerado.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.2); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-10",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "En un barómetro de Torricelli con mercurio que marca $760\\text{ mm}$ de columna vertical, ¿qué ocurre con la altura vertical de la columna si se utiliza un tubo de vidrio de doble diámetro (manteniendo vacío en la parte superior)?",
+    "opciones": [
+      "La altura vertical se reduce a la mitad ($380\\text{ mm}$).",
+      "La altura vertical permanece exactamente igual ($760\\text{ mm}$).",
+      "La altura vertical se duplica.",
+      "El mercurio desciende por completo a la cubeta."
+    ],
+    "correcta": 1,
+    "pista": "La columna se equilibra por $p_{\\text{atm}} = \\rho_{\\text{Hg}} g h$, donde no aparece el área transversal del tubo.",
+    "explicacion": "La altura de equilibrio hidrostático $h = \\frac{p_{\\text{atm}}}{\\rho_{\\text{Hg}} g}$ depende únicamente de la presión atmosférica, la densidad del líquido y $g$; es independiente de la sección transversal del tubo (salvo efectos capilares en tubos muy finos).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.2); Serway 7ª ed., Cap. 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-11",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "Se conecta un manómetro de tubo en U abierto a la atmósfera (con mercurio de densidad $\\rho$ en su interior) a un tanque de gas, observándose un desnivel vertical $h$ mayor en la rama abierta. ¿Qué mide directamente el producto $\\rho g h$?",
+    "opciones": [
+      "La presión absoluta total del gas dentro del tanque.",
+      "La presión manométrica del gas ($p_{\\text{abs}} - p_{\\text{atm}}$), independientemente del diámetro del tubo.",
+      "Únicamente la presión atmosférica ambiente.",
+      "La fuerza total ejercida sobre las paredes del tanque."
+    ],
+    "correcta": 1,
+    "pista": "Igualá las presiones a la altura del menisco más bajo en ambas ramas del mismo líquido continuo.",
+    "explicacion": "Al mismo nivel horizontal en el seno de un líquido continuo en equilibrio, la presión es idéntica en ambas ramas: $p_{\\text{gas}} = p_{\\text{atm}} + \\rho g h$. Por lo tanto, $\\rho g h = p_{\\text{gas}} - p_{\\text{atm}}$ es exactamente la presión manométrica.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.2); Programa Analítico UTN-FRC Unidad 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-12",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "Un cuerpo sólido homogéneo de densidad $\\rho_c$ se suelta totalmente sumergido en el seno de un líquido de densidad $\\rho_f$. ¿Qué condición determina si asciende hacia la superficie, permanece en equilibrio a cualquier profundidad o se hunde hasta el fondo?",
+    "opciones": [
+      "Depende de su masa total: los cuerpos livianos flotan y los pesados se hunden sin importar su densidad.",
+      "Asciende si $\\rho_c < \\rho_f$, queda en equilibrio indiferente sumergido si $\\rho_c = \\rho_f$, y se hunde si $\\rho_c > \\rho_f$.",
+      "Solo puede flotar si tiene forma plana con gran área de apoyo.",
+      "Se hunde siempre que $\\rho_c < \\rho_f$ por el aumento de presión con la profundidad."
+    ],
+    "correcta": 1,
+    "pista": "Compará el peso $P = \\rho_c V g$ con el empuje máximo al estar totalmente sumergido $E = \\rho_f V g$.",
+    "explicacion": "Estando totalmente sumergido, el volumen desplazado iguala al volumen del cuerpo ($V$). La fuerza neta vertical es $E - P = (\\rho_f - \\rho_c)V g$: si $\\rho_c < \\rho_f$ sube a flotar; si $\\rho_c = \\rho_f$ el peso iguala al empuje; si $\\rho_c > \\rho_f$ desciende al fondo.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.3); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-13",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "Una piedra de peso real $P$ en el aire (despreciando el empuje del aire) se cuelga de un dinamómetro y se sumerge completamente dentro de un recipiente con agua sin tocar el fondo. ¿Qué marca el dinamómetro?",
+    "opciones": [
+      "Marca el peso real $P$ aumentado en el empuje ($P + E$).",
+      "Marca el peso aparente disminuido en el empuje: $P_{\\text{ap}} = P - E$.",
+      "Marca siempre cero porque la piedra está rodeada de agua.",
+      "Marca únicamente el empuje $E$."
+    ],
+    "correcta": 1,
+    "pista": "Hacé el diagrama de cuerpo libre de la piedra sumergida: la tensión $T$ del dinamómetro y el empuje $E$ apuntan hacia arriba equilibrando a $P$.",
+    "explicacion": "En equilibrio estático sobre la piedra sumergida actúan hacia arriba la tensión $T$ del dinamómetro y el empuje $E$, y hacia abajo el peso $P$. Así, $T + E = P \\implies P_{\\text{ap}} = T = P - E$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.3); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-14",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "Un vaso con agua descansa sobre una balanza de platillo que indica $5{,}0\\text{ N}$. A continuación se introduce en el agua un bloque metálico colgado de un hilo externo (sin que el bloque toque las paredes ni el fondo del vaso), recibiendo un empuje hacia arriba $E = 1{,}2\\text{ N}$. ¿Qué lectura muestra ahora la balanza?",
+    "opciones": [
+      "Sigue marcando $5{,}0\\text{ N}$ porque el bloque está sostenido por el hilo externo.",
+      "Marca $6{,}2\\text{ N}$ (aumenta exactamente en el valor del empuje $E$), por la Tercera Ley de Newton.",
+      "Marca $3{,}8\\text{ N}$ ($5{,}0 - 1{,}2$).",
+      "Aumenta en el peso total del bloque metálico aunque no toque el fondo."
+    ],
+    "correcta": 1,
+    "pista": "Si el agua ejerce una fuerza $E$ hacia arriba sobre el bloque, ¿qué fuerza ejerce el bloque sobre el agua por acción y reacción?",
+    "explicacion": "Por la Tercera Ley de Newton, la reacción al empuje $E$ hacia arriba que el líquido aplica al bloque es una fuerza de igual módulo $E$ dirigida hacia abajo que el bloque transmite al agua (equivalente al aumento de presión en el fondo al subir levemente el nivel). La balanza lee $5{,}0 + 1{,}2 = 6{,}2\\text{ N}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.3); Serway 7ª ed., Cap. 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-15",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "¿En qué punto del cuerpo actúa la fuerza resultante de empuje (centro de carena) y qué condición garantiza la **estabilidad rotacional** de un submarino totalmente sumergido?",
+    "opciones": [
+      "Actúa siempre en el centro de gravedad del sólido; el submarino es estable si su centro de gravedad está por encima del centro de carena.",
+      "Actúa en el centro de gravedad del volumen de fluido desplazado; el submarino es estable cuando el centro de carena queda verticalmente por encima de su centro de gravedad.",
+      "Actúa en el punto más bajo de la quilla; es estable solo si ambos puntos coinciden.",
+      "Actúa sobre la superficie libre del mar, independiente de la distribución interna de masas."
+    ],
+    "correcta": 1,
+    "pista": "Dibujá un submarino levemente inclinado: para que $E$ (hacia arriba) y $P$ (hacia abajo) formen una cupla adrizante, el punto de aplicación de $E$ debe estar arriba.",
+    "explicacion": "El empuje sustituye al peso del fluido desalojado, por lo que su línea de acción pasa por el centro geométrico de dicho volumen (centro de carena o flotación). Para un cuerpo totalmente sumergido cuyo centro de carena no se mueve respecto al casco al inclinarse, el equilibrio es estable si el centro de carena está por encima del CG.",
+    "fuente": "Apunte Lancioni Unidades 12 y 13; Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.3)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-16",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "De acuerdo con la Ley de Jurin ($h = \\frac{2\\gamma\\cos\\theta}{\\rho g r}$), se sumergen verticalmente en agua dos tubos capilares limpios del mismo vidrio: uno de radio $r$ y otro de radio $r/2$. ¿Cómo resulta la altura capilar en el tubo más angosto?",
+    "opciones": [
+      "Es la mitad de la altura alcanzada en el tubo de radio $r$.",
+      "Es el doble de la altura alcanzada en el tubo de radio $r$.",
+      "Es cuatro veces mayor que en el tubo de radio $r$.",
+      "Es exactamente la misma porque la presión atmosférica es igual."
+    ],
+    "correcta": 1,
+    "pista": "La fuerza capilar crece con el perímetro $2\\pi r$, mientras que el peso de la columna crece con el área $\\pi r^2$.",
+    "explicacion": "En el equilibrio capilar, la componente vertical de la tensión superficial ($2\\pi r\\gamma\\cos\\theta$) sostiene el peso de la columna cilíndrica ($\\rho\\pi r^2 h g$), resultando $h \\propto 1/r$. Al reducir el radio a la mitad, la altura de ascenso se duplica.",
+    "fuente": "Programa Analítico UTN-FRC Unidad 13; Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-17",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "Por efecto de la tensión superficial $\\gamma$, la presión interior de una burbuja de jabón en aire es mayor que la presión atmosférica exterior ($\\Delta p = 4\\gamma/R$), mientras que en una gota líquida esférica del mismo radio vale $\\Delta p = 2\\gamma/R$. ¿A qué se debe ese factor $2$ adicional en la burbuja de jabón?",
+    "opciones": [
+      "A que el jabón duplica exactamente la densidad del agua.",
+      "A que la película esférica de una burbuja de jabón posee **dos interfaces líquido-aire** (una interior y otra exterior), en lugar de una sola superficie como en la gota.",
+      "A que en la burbuja actúa el principio de Arquímedes hacia adentro.",
+      "A que la gota tiene diámetro doble que su radio."
+    ],
+    "correcta": 1,
+    "pista": "Cortá imaginariamente una burbuja por su ecuador: la tensión superficial actúa tanto en el borde interno como en el externo de la película.",
+    "explicacion": "Según la Ley de Laplace para una esfera, cada superficie curva líquido-gas aporta una diferencia de presión $2\\gamma/R$. Una gota maciza tiene una única superficie exterior ($\\Delta p = 2\\gamma/R$), mientras que una burbuja hueca de jabón tiene dos caras esféricas casi del mismo radio ($\\Delta p = 4\\gamma/R$).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.3); Programa Analítico UTN-FRC Unidad 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-18",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "¿Cómo modifican los agentes tensioactivos (como el jabón o detergente) la tensión superficial $\\gamma$ del agua y qué efecto físico produce esto?",
+    "opciones": [
+      "Aumentan notablemente $\\gamma$, permitiendo que las gotas formen esferas más rígidas.",
+      "Disminuyen la tensión superficial $\\gamma$ al interponerse en la interfaz y debilitar las fuerzas cohesivas entre moléculas de agua, facilitando que el agua moje mejor.",
+      "No alteran $\\gamma$, únicamente incrementan la densidad del agua.",
+      "Transforman el ángulo de contacto del agua en vidrio en $180^\\circ$."
+    ],
+    "correcta": 1,
+    "pista": "Pensá por qué es posible hacer pompas grandes con agua jabonosa o lavar grasa más fácilmente que con agua pura.",
+    "explicacion": "Las moléculas anfifílicas de los tensioactivos se concentran en la superficie libre reduciendo la atracción cohesiva neta entre las moléculas de agua. Esto disminuye el coeficiente $\\gamma$, reduce la presión de Laplace y permite mojar y penetrar poros más fácilmente.",
+    "fuente": "Programa Analítico UTN-FRC Unidad 13; Sears-Zemansky 12ª ed., Vol. 1, Cap. 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-19",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "En un tubo en U abierto a la atmósfera se vierten dos líquidos inmiscibles en equilibrio (por ejemplo, agua de densidad $\\rho_1$ y aceite de densidad $\\rho_2 < \\rho_1$). Midiendo las alturas verticales $h_1$ y $h_2$ de cada columna por encima de la superficie de separación común, ¿qué relación cumplen?",
+    "opciones": [
+      "Ambas columnas alcanzan siempre la misma altura ($h_1 = h_2$).",
+      "Las alturas son inversamente proporcionales a las densidades ($\\rho_1 h_1 = \\rho_2 h_2$), quedando más alta la columna del líquido menos denso.",
+      "La columna del líquido más denso queda más alta que la del menos denso.",
+      "La relación depende del diámetro de cada rama del tubo en U."
+    ],
+    "correcta": 1,
+    "pista": "Igualá la presión en ambos brazos a la cota exacta de la interfaz común: $p_{\\text{atm}} + \\rho_1 g h_1 = p_{\\text{atm}} + \\rho_2 g h_2$.",
+    "explicacion": "Al nivel horizontal de la interfaz entre los dos líquidos inmiscibles la presión es igual en ambas ramas (mismo fluido debajo de esa cota). Cancelando $p_{\\text{atm}}$ y $g$ queda $\\rho_1 h_1 = \\rho_2 h_2 \\implies \\frac{h_2}{h_1} = \\frac{\\rho_1}{\\rho_2} > 1$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.2); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-teo-20",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "teorica",
+    "enunciado": "¿Por qué la fórmula hidrostática lineal $p = p_0 - \\rho g y$ es muy precisa para una piscina con agua, pero solo sirve para pequeñas variaciones de altura en la atmósfera terrestre?",
+    "opciones": [
+      "Porque en los gases no se cumple la ley fundamental $\\frac{dp}{dy} = -\\rho g$.",
+      "Porque el agua es prácticamente incompresible ($\\rho \\approx \\text{cte}$), mientras que el aire es un gas compresible cuya densidad disminuye con la altura, dando una caída de presión aproximadamente exponencial.",
+      "Porque la presión atmosférica aumenta con la altitud por radiación solar.",
+      "Porque el aire carece de peso por unidad de volumen."
+    ],
+    "correcta": 1,
+    "pista": "Integrá $dp = -\\rho(p)\\,g\\,dy$ usando la ley del gas ideal $\\rho = \\frac{p M}{R T}$.",
+    "explicacion": "La ecuación diferencial hidrostática $dp/dy = -\\rho g$ vale para todo fluido en reposo, pero en un líquido incompresible $\\rho$ es constante e integra linealmente ($\\Delta p = -\\rho g\\Delta y$). En la atmósfera la densidad del aire es proporcional a la presión, resultando una ley barométrica aproximadamente exponencial.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.2); Apunte Lancioni Unidades 12 y 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  }
+]

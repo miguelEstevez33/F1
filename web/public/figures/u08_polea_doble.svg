@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" role="img" aria-labelledby="title desc">
+  <title id="title">Polea doble concéntrica</title>
+  <desc>Polea escalonada de momento de inercia 1,5 kg·m² con radio exterior R1 = 50 cm sosteniendo un bloque de 2 kg a la izquierda y radio interior R2 = 20 cm sosteniendo un bloque de 1,5 kg a la derecha.</desc>
+  <rect x="3" y="3" width="454" height="314" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+
+  <!-- Outer and inner pulley discs centered at (230, 115) -->
+  <circle cx="230" cy="115" r="82" fill="#E2E8F0" stroke="#2B2118" stroke-width="3" />
+  <circle cx="230" cy="115" r="34" fill="#CBD5E1" stroke="#2B2118" stroke-width="2.5" />
+  <circle cx="230" cy="115" r="5" fill="#2B2118" />
+
+  <!-- Radius vectors R1 and R2 -->
+  <g stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round">
+    <line x1="230" y1="115" x2="176" y2="54" />
+    <line x1="230" y1="115" x2="254" y2="91" stroke="#B91C1C" />
+  </g>
+
+  <!-- Left rope (tangent to R1 at x = 230 - 82 = 148) -->
+  <line x1="148" y1="115" x2="148" y2="215" stroke="#2B2118" stroke-width="2.5" />
+  <rect x="116" y="215" width="64" height="46" rx="6" fill="#93C5FD" stroke="#2B2118" stroke-width="2.5" />
+
+  <!-- Right rope (tangent to R2 at x = 230 + 34 = 264) -->
+  <line x1="264" y1="115" x2="264" y2="225" stroke="#2B2118" stroke-width="2.5" />
+  <rect x="234" y="225" width="60" height="42" rx="6" fill="#FDE68A" stroke="#2B2118" stroke-width="2.5" />
+
+  <!-- Labels -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118">
+    <text x="180" y="76" fill="#1D4ED8">R₁ = 50 cm</text>
+    <text x="262" y="96" fill="#B91C1C" font-size="13">R₂ = 20 cm</text>
+    <text x="330" y="72" font-size="13">I = 1,5 kg·m²</text>
+    <text x="148" y="244" text-anchor="middle">2,0 kg</text>
+    <text x="264" y="252" text-anchor="middle">1,5 kg</text>
+  </g>
+</svg>
