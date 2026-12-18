@@ -52,7 +52,7 @@ export const App: React.FC = () => {
 
   React.useEffect(() => {
     let active = true;
-    fetch('./bank.json')
+    fetch('./bank.json', { cache: 'no-cache' })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status} al cargar bank.json`);
         return res.json() as Promise<BankData>;
@@ -76,7 +76,7 @@ export const App: React.FC = () => {
         setError(err instanceof Error ? err.message : 'Error cargando el banco de preguntas.');
       });
 
-    fetch('./study_guide.json')
+    fetch('./study_guide.json', { cache: 'no-cache' })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status} al cargar study_guide.json`);
         return res.json() as Promise<StudyGuideData>;

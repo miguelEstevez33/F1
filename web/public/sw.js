@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fisica1-duelo-v2';
+const CACHE_NAME = 'fisica1-duelo-v3';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -10,7 +10,16 @@ const PRECACHE_URLS = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_URLS))
+    caches.open(CACHE_NAME).then((cache) =>
+      Promise.all(
+        PRECACHE_URLS.map(async (url) => {
+          const response = await fetch(new Request(url, { cache: 'reload' }));
+          if (response.ok) {
+            await cache.put(url, response);
+          }
+        })
+      )
+    )
   );
   self.skipWaiting();
 });
@@ -37,17 +46,24 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  const isDynamicJson =
+    url.pathname.endsWith('/bank.json') || url.pathname.endsWith('/study_guide.json');
+  const networkRequest =
+    request.mode === 'navigate' || isDynamicJson
+      ? new Request(request.url, { cache: 'no-cache' })
+      : request;
+
   event.respondWith(
-    fetch(request)
+    fetch(networkRequest)
       .then((response) => {
         if (response && response.ok) {
           const clone = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          caches.open(CACHE_NAME).then((cache) => cache.put(request.url, clone));
         }
         return response;
       })
       .catch(async () => {
-        const cached = await caches.match(request);
+        const cached = await caches.match(request.url);
         if (cached) return cached;
         if (request.mode === 'navigate') {
           const fallback = await caches.match('./index.html');
