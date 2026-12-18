@@ -513,7 +513,8 @@
     "explicacion": "Con $n = 2$: $f_2 = 2\\frac{260}{2(0{,}65)} = \\frac{260}{0{,}65} = 400\\text{ Hz}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 15 (Sec. 15.8)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u12_ondas_estacionarias_tubos.svg"
   },
   {
     "id": "u12-prac-09",
@@ -530,7 +531,8 @@
     "explicacion": "Para un tubo cerrado en un extremo, $f_1 = \\frac{v}{4L} = \\frac{340}{4 \\times 0{,}85} = \\frac{340}{3{,}40} = 100\\text{ Hz}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.5)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u12_ondas_estacionarias_tubos.svg"
   },
   {
     "id": "u12-prac-10",
@@ -546,6 +548,78 @@
     "pista": "Cuando la fuente se acerca a un receptor en reposo, el denominador disminuye: $f' = f_0\\frac{v}{v - v_f}$.",
     "explicacion": "$f' = f_0\\frac{v}{v - v_f} = 600\\frac{340}{340 - 34} = 600\\frac{340}{306} \\approx 666{,}67\\text{ Hz}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.8); Serway 7ª ed., Cap. 17",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-21",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "De acuerdo con las **curvas isofónicas** (de igual sonoridad, medidas en **fon**) del oído humano promedio, ¿qué ocurre con la sensación de sonoridad al escuchar tonos puros de distinto tono (frecuencia) con el mismo nivel en $\\text{dB}$?",
+    "opciones": [
+      "La sonoridad percibida depende fuertemente de la frecuencia: el oído humano es mucho más sensible entre $2\\text{ kHz}$ y $4\\text{ kHz}$ que en frecuencias muy graves o muy agudas.",
+      "Dos sonidos con igual nivel en $\\text{dB}$ siempre suenan exactamente igual de fuertes a cualquier frecuencia.",
+      "El umbral de audición es constante en $0\\text{ dB}$ para todas las frecuencias de $20\\text{ Hz}$ a $20\\text{ kHz}$.",
+      "La unidad fon mide la velocidad de propagación del sonido en función del timbre."
+    ],
+    "correcta": 0,
+    "pista": "Recordá que el umbral de $0\\text{ dB}$ ($I_0 = 10^{-12}\\text{ W/m}^2$) se define a $1000\\text{ Hz}$, pero a $50\\text{ Hz}$ necesitamos muchos más dB para oírlo.",
+    "explicacion": "Una curva isofónica une puntos de igual sonoridad subjetiva (en **fon**, igualados al nivel en $\\text{dB}$ de un tono de $1000\\text{ Hz}$). Muestra que el oído requiere mayor intensidad en graves/extremos agudos y alcanza su máxima sensibilidad cerca de $2$–$4\\text{ kHz}$.",
+    "fuente": "Apunte Lancioni Unidad 12; Programa Analítico UTN-FRC Unidad 12",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-teo-22",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "teorica",
+    "enunciado": "Cuando se superponen dos ondas sonoras de igual amplitud y frecuencias ligeramente diferentes $f_1$ y $f_2$, el oído percibe variaciones periódicas de intensidad llamadas **batidos** o **pulsaciones**. ¿Cuál es la frecuencia de batido?",
+    "opciones": [
+      "El promedio $(f_1 + f_2)/2$.",
+      "La suma $f_1 + f_2$.",
+      "El valor absoluto de la diferencia: $f_{\\text{bat}} = |f_1 - f_2|$.",
+      "El producto $\\sqrt{f_1 f_2}$."
+    ],
+    "correcta": 2,
+    "pista": "Al sumar $\\cos(2\\pi f_1 t) + \\cos(2\\pi f_2 t)$, la envolvente varía con frecuencia $|f_1 - f_2|/2$ pero su módulo tiene dos máximos por ciclo.",
+    "explicacion": "Al superponer ambas ondas resulta una onda portadora de frecuencia media $(f_1+f_2)/2$ modulada por una envolvente cuya amplitud alcanza un máximo $|f_1 - f_2|$ veces por segundo, es decir, $f_{\\text{bat}} = |f_1 - f_2|$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.7); Serway 7ª ed., Cap. 18",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-prac-11",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "practica",
+    "enunciado": "Dos diapasones emiten simultáneamente ondas sonoras de frecuencias $f_1 = 440\\text{ Hz}$ y $f_2 = 446\\text{ Hz}$. Calcule la **frecuencia de batido** (pulsaciones por segundo) percibida por un oyente.",
+    "respuesta": 6,
+    "unidad_medida": "Hz",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "Abs(446 - 440)",
+    "pista": "Restá las dos frecuencias: $f_{\\text{bat}} = |f_1 - f_2|$.",
+    "explicacion": "La frecuencia de batido es $f_{\\text{bat}} = |f_1 - f_2| = |446 - 440| = 6\\text{ Hz}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.7)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u12-prac-12",
+    "unidad": 12,
+    "tema": "Ondas elásticas",
+    "tipo": "practica",
+    "enunciado": "Una onda sonora presenta una amplitud eficaz de **presión sonora** $p_{\\text{rms}} = 0{,}20\\text{ Pa}$. Tomando como presión de referencia $p_0 = 2{,}0\\times 10^{-5}\\text{ Pa}$, calcule el **nivel de presión sonora** (SPL) $L_p = 20\\log_{10}(p_{\\text{rms}}/p_0)$ en decibeles ($\\text{dB}$).",
+    "respuesta": 80,
+    "unidad_medida": "dB",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "20 * log(0.20 / 2.0e-5, 10)",
+    "pista": "Calculá primero el cociente $p_{\\text{rms}} / p_0 = 10^4$ y aplicá $20\\log_{10}(10^4)$.",
+    "explicacion": "$L_p = 20\\log_{10}\\left(\\frac{0{,}20}{2{,}0\\times 10^{-5}}\\right) = 20\\log_{10}(10^4) = 20 \\times 4 = 80\\text{ dB}$.",
+    "fuente": "Programa Analítico UTN-FRC Unidad 12; Apunte Lancioni Unidad 12",
     "estado": "aprobada",
     "editada_manualmente": false
   }

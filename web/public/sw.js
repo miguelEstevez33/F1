@@ -1,9 +1,10 @@
-const CACHE_NAME = 'fisica1-duelo-v3';
+const CACHE_NAME = 'fisica1-duelo-v5';
 const PRECACHE_URLS = [
   './',
   './index.html',
   './bank.json',
   './study_guide.json',
+  './common_exercises.json',
   './manifest.webmanifest',
   './icon.svg',
 ];
@@ -47,7 +48,9 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
 
   const isDynamicJson =
-    url.pathname.endsWith('/bank.json') || url.pathname.endsWith('/study_guide.json');
+    url.pathname.endsWith('/bank.json') ||
+    url.pathname.endsWith('/study_guide.json') ||
+    url.pathname.endsWith('/common_exercises.json');
   const networkRequest =
     request.mode === 'navigate' || isDynamicJson
       ? new Request(request.url, { cache: 'no-cache' })

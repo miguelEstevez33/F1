@@ -36,6 +36,8 @@ const UNIT_ALIASES: Record<string, string> = {
   milimetros: 'mm',
   centimetro: 'cm',
   centimetros: 'cm',
+  hora: 'h',
+  horas: 'h',
 };
 
 /**

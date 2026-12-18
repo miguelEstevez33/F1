@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 280" role="img" aria-labelledby="title desc">
+  <title id="title">Caída de esfera en fluido viscoso (Ley de Stokes)</title>
+  <desc id="desc">Esfera cayendo en fluido viscoso bajo peso P, empuje E y arrastre viscoso Fv de Stokes, junto con la gráfica v(t) tendiendo a la velocidad límite vt.</desc>
+  <rect x="3" y="3" width="574" height="274" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <rect x="54" y="64" width="116" height="182" fill="#FDE68A" opacity="0.55" />
+  <polyline points="54,42 54,246 170,246 170,42" fill="none" stroke="#2B2118" stroke-width="2.6" />
+  <circle cx="112.0" cy="146.0" r="18" fill="#94A3B8" stroke="#2B2118" stroke-width="2.4" />
+  <g>
+    <line x1="112.0" y1="146.0" x2="112.0" y2="204.2" stroke="#B91C1C" stroke-width="2.7" stroke-linecap="round" />
+    <polygon points="112.0,210.0 108.5,202.0 115.5,202.0" fill="#B91C1C" />
+  </g>
+  <g>
+    <line x1="104.0" y1="146.0" x2="104.0" y2="113.4" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="104.0,108.0 107.3,115.5 100.7,115.5" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="120.0" y1="146.0" x2="120.0" y2="93.4" stroke="#15803D" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="120.0,88.0 123.3,95.5 116.7,95.5" fill="#15803D" />
+  </g>
+  <text x="120.0" y="212.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="start">P</text>
+  <text x="94.0" y="112.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="end">E</text>
+  <text x="128.0" y="90.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="start">Fv</text>
+  <text x="176.0" y="86.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#15803D" text-anchor="start">Fv = 6πηrv</text>
+  <text x="112.0" y="266.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">Equilibrio límite: P = E + Fv</text>
+  <g>
+    <line x1="293.0" y1="232.0" x2="543.0" y2="232.0" stroke="#2B2118" stroke-width="2.0" stroke-linecap="round" />
+    <polygon points="548.0,232.0 541.0,235.1 541.0,228.9" fill="#2B2118" />
+  </g>
+  <g>
+    <line x1="305.0" y1="244.0" x2="305.0" y2="49.0" stroke="#2B2118" stroke-width="2.0" stroke-linecap="round" />
+    <polygon points="305.0,44.0 308.1,51.0 301.9,51.0" fill="#2B2118" />
+  </g>
+  <line x1="305.0" y1="90.0" x2="540.0" y2="90.0" stroke="#B91C1C" stroke-width="1.8" stroke-dasharray="5 4" />
+  <polyline points="305.0,232.0 309.5,219.5 314.0,208.1 318.5,197.8 323.0,188.3 327.5,179.6 332.0,171.8 336.5,164.6 341.0,158.0 345.5,152.0 350.0,146.6 354.5,141.6 359.0,137.1 363.5,132.9 368.0,129.2 372.5,125.7 377.0,122.6 381.5,119.7 386.0,117.1 390.5,114.7 395.0,112.6 399.5,110.6 404.0,108.8 408.5,107.1 413.0,105.6 417.5,104.2 422.0,103.0 426.5,101.8 431.0,100.8 435.5,99.9 440.0,99.0 444.5,98.2 449.0,97.5 453.5,96.8 458.0,96.2 462.5,95.7 467.0,95.2 471.5,94.7 476.0,94.3 480.5,93.9 485.0,93.6 489.5,93.3 494.0,93.0 498.5,92.7 503.0,92.5 507.5,92.3 512.0,92.1 516.5,91.9 521.0,91.7 525.5,91.6 530.0,91.4" fill="none" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round" />
+  <text x="297.0" y="52.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="end">v(t)</text>
+  <text x="546.0" y="250.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="end">t</text>
+  <text x="297.0" y="94.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="end">vt</text>
+  <text x="415.0" y="34.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">Aproximación a velocidad límite</text>
+</svg>

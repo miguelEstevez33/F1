@@ -136,3 +136,28 @@ export interface StudyGuideData {
   generated_at: string;
   units: StudyUnitGuide[];
 }
+
+export type ExerciseFrequency = 'muy_alta' | 'alta' | 'media';
+
+export interface CommonExercise {
+  id: string;
+  unidad: number;
+  titulo: string;
+  frecuencia: ExerciseFrequency;
+  tipo_examen: string;
+  referencias_finales: string;
+  por_que_se_toma: string;
+  enunciado_modelo: string;
+  estrategia_pasos: string[];
+  resolucion_resumida: string;
+  errores_tipicos: string[];
+  formulas_clave: string[];
+  ids_relacionados: string[];
+  imagen?: string;
+}
+
+export interface CommonExercisesData {
+  version: number;
+  generated_at: string;
+  exercises: CommonExercise[];
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 290" role="img" aria-labelledby="title desc">
+  <title id="title">Cuerpo rígido rodando sin deslizar por plano inclinado</title>
+  <desc id="desc">Esfera o cilindro descendiendo por un plano inclinado de altura h bajo la acción del peso Mg, la normal N y el rozamiento estático fs que genera torque.</desc>
+  <rect x="3" y="3" width="554" height="284" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <polygon points="85.0,76.0 85.0,240.5 370.0,240.5" fill="#E2E8F0" stroke="#2B2118" stroke-width="2.5" stroke-linejoin="round" />
+  <line x1="60" y1="240.5" x2="495" y2="240.5" stroke="#2B2118" stroke-width="2.5" />
+  <circle cx="244.5" cy="128.8" r="34.0" fill="#FDE68A" stroke="#2B2118" stroke-width="2.6" />
+  <circle cx="244.5" cy="128.8" r="3.5" fill="#2B2118" />
+  <g>
+    <line x1="244.5" y1="128.8" x2="244.5" y2="193.1" stroke="#B91C1C" stroke-width="2.6" stroke-linecap="round" />
+    <polygon points="244.5,198.8 241.0,190.8 248.0,190.8" fill="#B91C1C" />
+  </g>
+  <g>
+    <line x1="227.5" y1="158.3" x2="256.6" y2="107.8" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round" />
+    <polygon points="259.5,102.8 258.5,111.5 252.5,108.0" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="227.5" y1="158.3" x2="192.3" y2="138.0" stroke="#B45309" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="187.7,135.3 195.8,136.2 192.5,141.9" fill="#B45309" />
+  </g>
+  <g>
+    <line x1="299.4" y1="109.7" x2="343.8" y2="135.3" stroke="#15803D" stroke-width="2.4" stroke-linecap="round" />
+    <polygon points="348.8,138.2 340.1,137.3 343.6,131.2" fill="#15803D" />
+  </g>
+  <path d="M 260.8 121.2 A 18.0 18.0 0 0 0 229.8 118.5" fill="none" stroke="#6D28D9" stroke-width="2.0" />
+  <polygon points="260.8,121.2 260.8,114.1 254.5,120.5" fill="#6D28D9" />
+  <g>
+    <line x1="62.0" y1="80.5" x2="62.0" y2="236.0" stroke="#655343" stroke-width="1.6" />
+    <polygon points="62.0,76.0 59.3,82.5 64.7,82.5" fill="#655343" />
+    <polygon points="62.0,240.5 59.3,234.0 64.7,234.0" fill="#655343" />
+  </g>
+  <path d="M 331.9 218.5 A 44.0 44.0 0 0 0 326.0 240.5" fill="none" stroke="#2B2118" stroke-width="1.8" />
+  <text x="48.0" y="162.3" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#655343" text-anchor="end">h</text>
+  <text x="318.0" y="230.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="start">θ</text>
+  <text x="236.5" y="196.8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="end">P = Mg</text>
+  <text x="267.5" y="99.4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1D4ED8" text-anchor="start">N</text>
+  <text x="194.1" y="129.3" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="end">fs</text>
+  <text x="330.1" y="124.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">vCM</text>
+  <text x="222.5" y="110.8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#6D28D9" text-anchor="start">ω</text>
+</svg>

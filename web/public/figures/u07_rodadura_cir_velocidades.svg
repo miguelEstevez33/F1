@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" role="img" aria-labelledby="title desc">
+  <title id="title">Campo de velocidades en rodadura pura respecto del CIR</title>
+  <desc id="desc">Rueda en rodadura sin deslizamiento mostrando el centro instantáneo de rotación en el suelo, velocidad vCM en el centro, 2 vCM arriba y raíz de 2 vCM en el borde delantero.</desc>
+  <rect x="3" y="3" width="554" height="294" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <line x1="45" y1="240.0" x2="515" y2="240.0" stroke="#2B2118" stroke-width="2.5" />
+  <line x1="51" y1="240.0" x2="44" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="67" y1="240.0" x2="60" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="83" y1="240.0" x2="76" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="99" y1="240.0" x2="92" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="115" y1="240.0" x2="108" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="131" y1="240.0" x2="124" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="147" y1="240.0" x2="140" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="163" y1="240.0" x2="156" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="179" y1="240.0" x2="172" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="195" y1="240.0" x2="188" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="211" y1="240.0" x2="204" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="227" y1="240.0" x2="220" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="243" y1="240.0" x2="236" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="259" y1="240.0" x2="252" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="275" y1="240.0" x2="268" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="291" y1="240.0" x2="284" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="307" y1="240.0" x2="300" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="323" y1="240.0" x2="316" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="339" y1="240.0" x2="332" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="355" y1="240.0" x2="348" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="371" y1="240.0" x2="364" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="387" y1="240.0" x2="380" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="403" y1="240.0" x2="396" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="419" y1="240.0" x2="412" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="435" y1="240.0" x2="428" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="451" y1="240.0" x2="444" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="467" y1="240.0" x2="460" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="483" y1="240.0" x2="476" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="499" y1="240.0" x2="492" y2="248.0" stroke="#655343" stroke-width="1.3" />
+  <circle cx="225.0" cy="154.0" r="86.0" fill="#E2E8F0" fill-opacity="0.45" stroke="#2B2118" stroke-width="3" />
+  <circle cx="225.0" cy="154.0" r="5" fill="#2B2118" />
+  <line x1="225.0" y1="240.0" x2="225.0" y2="68.0" stroke="#655343" stroke-width="1.5" stroke-dasharray="5 4" />
+  <line x1="225.0" y1="240.0" x2="311.0" y2="154.0" stroke="#655343" stroke-width="1.5" stroke-dasharray="5 4" />
+  <g>
+    <line x1="225.0" y1="154.0" x2="276.9" y2="154.0" stroke="#1D4ED8" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="283.0,154.0 274.5,157.7 274.5,150.3" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="225.0" y1="68.0" x2="334.9" y2="68.0" stroke="#B91C1C" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="341.0,68.0 332.5,71.7 332.5,64.3" fill="#B91C1C" />
+  </g>
+  <g>
+    <line x1="311.0" y1="154.0" x2="364.7" y2="207.7" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="369.0,212.0 360.3,208.6 365.6,203.3" fill="#15803D" />
+  </g>
+  <circle cx="225.0" cy="240.0" r="5.5" fill="#B91C1C" stroke="#2B2118" stroke-width="1.6" />
+  <text x="215.0" y="144.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#655343" text-anchor="end">CM</text>
+  <text x="252.8" y="144.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">vCM</text>
+  <text x="349.0" y="72.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="start">2 vCM</text>
+  <text x="377.0" y="214.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">√2 vCM</text>
+  <text x="225.0" y="262.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">CIR (v = 0)</text>
+  <text x="215.0" y="197.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#655343" text-anchor="end">R</text>
+</svg>

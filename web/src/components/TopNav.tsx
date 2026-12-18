@@ -1,7 +1,7 @@
 import React from 'react';
-import { BookOpen, Sigma, Swords } from 'lucide-react';
+import { BookOpen, Flame, Sigma, Swords } from 'lucide-react';
 
-export type AppSection = 'game' | 'teoria' | 'formulas';
+export type AppSection = 'game' | 'teoria' | 'formulas' | 'frecuentes';
 
 interface TopNavProps {
   activeTab: AppSection;
@@ -12,6 +12,7 @@ const NAV_ITEMS: { id: AppSection; label: string; Icon: typeof Swords }[] = [
   { id: 'game', label: 'Jugar 1v1', Icon: Swords },
   { id: 'teoria', label: 'Resumen Teórico', Icon: BookOpen },
   { id: 'formulas', label: 'Fórmulas', Icon: Sigma },
+  { id: 'frecuentes', label: 'Ejercicios Clásicos', Icon: Flame },
 ];
 
 export const TopNav: React.FC<TopNavProps> = ({ activeTab, onSelectTab }) => {

@@ -75,6 +75,7 @@ describe('numericParser', () => {
     expect(parseNumericAnswer('3,77 litros/s', 'L/s').status).toBe('ok');
     expect(parseNumericAnswer('12 milimetros', 'mm').status).toBe('ok');
     expect(parseNumericAnswer('20 centimetros', 'cm').status).toBe('ok');
+    expect(parseNumericAnswer('16 horas', 'h').status).toBe('ok');
   });
 
   it('handles empty and invalid text cleanly', () => {

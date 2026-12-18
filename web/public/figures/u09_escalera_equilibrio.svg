@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 310" role="img" aria-labelledby="title desc">
+  <title id="title">Equilibrio estático de una escalera contra pared lisa</title>
+  <desc id="desc">Escalera uniforme apoyada con ángulo theta sobre pared lisa y piso rugoso con persona a distancia d, mostrando normales N1 y N2, rozamiento fs y pesos Pe y Pa.</desc>
+  <rect x="3" y="3" width="554" height="304" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <rect x="395.0" y="30" width="22" height="230.0" fill="#CBD5E1" stroke="#2B2118" stroke-width="2.2" />
+  <line x1="70" y1="260.0" x2="440" y2="260.0" stroke="#2B2118" stroke-width="2.5" />
+  <line x1="76" y1="260.0" x2="69" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="91" y1="260.0" x2="84" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="106" y1="260.0" x2="99" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="121" y1="260.0" x2="114" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="136" y1="260.0" x2="129" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="151" y1="260.0" x2="144" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="166" y1="260.0" x2="159" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="181" y1="260.0" x2="174" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="196" y1="260.0" x2="189" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="211" y1="260.0" x2="204" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="226" y1="260.0" x2="219" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="241" y1="260.0" x2="234" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="256" y1="260.0" x2="249" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="271" y1="260.0" x2="264" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="286" y1="260.0" x2="279" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="301" y1="260.0" x2="294" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="316" y1="260.0" x2="309" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="331" y1="260.0" x2="324" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="346" y1="260.0" x2="339" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="361" y1="260.0" x2="354" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="376" y1="260.0" x2="369" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="391" y1="260.0" x2="384" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="406" y1="260.0" x2="399" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="421" y1="260.0" x2="414" y2="269.0" stroke="#655343" stroke-width="1.3" />
+  <line x1="287.0" y1="260.0" x2="395.0" y2="72.9" stroke="#B45309" stroke-width="7.5" stroke-linecap="round" />
+  <circle cx="354.0" cy="98.0" r="7.5" fill="#2B2118" />
+  <line x1="354.0" y1="106.0" x2="354.0" y2="130.0" stroke="#2B2118" stroke-width="3.5" stroke-linecap="round" />
+  <line x1="354.0" y1="130.0" x2="348.0" y2="144.0" stroke="#2B2118" stroke-width="3" stroke-linecap="round" />
+  <line x1="354.0" y1="130.0" x2="360.0" y2="144.0" stroke="#2B2118" stroke-width="3" stroke-linecap="round" />
+  <g>
+    <line x1="287.0" y1="260.0" x2="287.0" y2="199.8" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round" />
+    <polygon points="287.0,194.0 290.5,202.0 283.5,202.0" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="287.0" y1="260.0" x2="345.2" y2="260.0" stroke="#15803D" stroke-width="2.6" stroke-linecap="round" />
+    <polygon points="351.0,260.0 343.0,263.5 343.0,256.5" fill="#15803D" />
+  </g>
+  <g>
+    <line x1="395.0" y1="72.9" x2="332.8" y2="72.9" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round" />
+    <polygon points="327.0,72.9 335.0,69.4 335.0,76.5" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="341.0" y1="166.5" x2="341.0" y2="209.1" stroke="#B91C1C" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="341.0,214.5 337.7,207.0 344.3,207.0" fill="#B91C1C" />
+  </g>
+  <g>
+    <line x1="364.0" y1="144.0" x2="364.0" y2="196.6" stroke="#B91C1C" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="364.0,202.0 360.7,194.5 367.3,194.5" fill="#B91C1C" />
+  </g>
+  <path d="M 325.0 260.0 A 38.0 38.0 0 0 0 306.0 227.1" fill="none" stroke="#2B2118" stroke-width="1.8" />
+  <text x="277.0" y="202.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1D4ED8" text-anchor="end">N₁</text>
+  <text x="355.0" y="252.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#15803D" text-anchor="start">fs</text>
+  <text x="321.0" y="77.9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1D4ED8" text-anchor="end">N₂</text>
+  <text x="331.0" y="224.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="end">Pe</text>
+  <text x="372.0" y="198.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="start">Pa</text>
+  <text x="331.0" y="246.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="start">θ</text>
+  <text x="312.0" y="118.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="start">L</text>
+  <text x="425.0" y="110.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#655343" text-anchor="start">Pared lisa</text>
+  <text x="425.0" y="126.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#655343" text-anchor="start">(sin roce)</text>
+  <text x="165.0" y="286.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#655343" text-anchor="middle">Suelo rugoso</text>
+</svg>

@@ -159,6 +159,52 @@ class VerifyBankTests(unittest.TestCase):
             self.assertNotEqual(code, 0)
             self.assertTrue(any("study_guide.json" in e for e in errors), errors)
 
+    def test_catches_invalid_common_exercises(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            bank_dir = root / "bank"
+            units_dir = bank_dir / "units"
+            public_dir = root / "public"
+            units_dir.mkdir(parents=True)
+            public_dir.mkdir(parents=True)
+
+            (bank_dir / "syllabus.json").write_text(
+                json.dumps(SYLLABUS_FIXTURE, ensure_ascii=False), encoding="utf-8"
+            )
+            (units_dir / "u03.json").write_text(
+                json.dumps([make_valid_teorica()], ensure_ascii=False), encoding="utf-8"
+            )
+            (bank_dir / "common_exercises.json").write_text(
+                json.dumps(
+                    [
+                        {
+                            "id": "ej-u03-bad",
+                            "unidad": 3,
+                            "titulo": "",
+                            "frecuencia": "invalida",
+                            "tipo_examen": "Final",
+                            "referencias_finales": "2025",
+                            "por_que_se_toma": "Motivo",
+                            "enunciado_modelo": "Enunciado",
+                            "estrategia_pasos": ["Paso 1"],
+                            "resolucion_resumida": "Resolución",
+                            "errores_tipicos": ["Error 1"],
+                            "formulas_clave": ["x = vt"],
+                            "ids_relacionados": ["u03-teo-inexistente"],
+                            "imagen": "figures/missing_diagram.svg",
+                        }
+                    ],
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+
+            code, errors, _warnings = verify_bank.run_verification(bank_dir, public_dir)
+            self.assertNotEqual(code, 0)
+            self.assertTrue(any("common_exercises.json" in e for e in errors), errors)
+            self.assertTrue(any("u03-teo-inexistente" in e for e in errors), errors)
+            self.assertTrue(any("image file not found" in e for e in errors), errors)
+
 
 class MergeBatchTests(unittest.TestCase):
     def test_preserves_manual_edits_and_updates_auto_entries(self) -> None:

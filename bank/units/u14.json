@@ -462,7 +462,8 @@
     "explicacion": "Por continuidad: $v_2 = 0{,}50\\left(\\frac{0{,}40}{0{,}20}\\right)^2 = 2{,}0\\text{ m/s}$.\nPor Bernoulli horizontal: $p_2 = p_1 + \\frac{1}{2}\\rho(v_1^2 - v_2^2) = 160\\,000 + 500(0{,}25 - 4{,}0) = 158\\,125\\text{ Pa} \\approx 158{,}13\\text{ kPa}$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 14 (pág. 129, Ej. 15, corregido); Sears-Zemansky Cap. 14",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u14_tubo_venturi.svg"
   },
   {
     "id": "u14-prac-06",
@@ -496,7 +497,8 @@
     "explicacion": "Como $v_2 = 3v_1$, la ecuación de Bernoulli da $\\Delta p = \\frac{1}{2}\\rho(9v_1^2 - v_1^2) = 4\\rho v_1^2$.\nDespejando: $v_1 = \\sqrt{\\frac{16\\,000}{4 \\times 1000}} = \\sqrt{4} = 2{,}0\\text{ m/s}$.",
     "fuente": "Finales Física I UTN-FRC; Sears-Zemansky 12ª ed., Cap. 14",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u14_tubo_venturi.svg"
   },
   {
     "id": "u14-prac-08",

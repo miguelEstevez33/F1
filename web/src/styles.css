@@ -1217,6 +1217,7 @@ select {
 .top-nav-btn:focus-visible,
 .study-filter-chip:focus-visible,
 .study-summary:focus-visible,
+.exercise-solution-summary:focus-visible,
 .study-search-input:focus-visible {
   outline: 3px solid #fde047;
   outline-offset: 2px;
@@ -1402,7 +1403,8 @@ select {
 
   @media (prefers-reduced-motion: no-preference) {
     .study-details::details-content {
-      transition: block-size 0.25s ease, content-visibility 0.25s ease allow-discrete;
+      transition: block-size 0.25s ease, content-visibility 0.25s ease;
+      transition-behavior: allow-discrete;
     }
   }
 }
@@ -1603,6 +1605,195 @@ select {
   font-weight: 700;
   color: var(--ink-muted);
   padding: 32px 20px;
+}
+
+/* Common Exercises Screen */
+.freq-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  padding: 12px 18px;
+}
+
+.freq-filter-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 900;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+.freq-filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.freq-chip-count {
+  opacity: 0.75;
+  font-weight: 700;
+}
+
+.freq-badge {
+  border: 2px solid var(--border-dark);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.freq-badge--muy-alta {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.freq-badge--alta {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.freq-badge--media {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.exercise-context-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #f5ebd0;
+  border: 2px solid #cbbba6;
+  border-radius: 12px;
+  padding: 11px 14px;
+}
+
+.exercise-why {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.48;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.exercise-refs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.exercise-statement-box,
+.exercise-strategy-box {
+  background: #fff;
+  border: 2px solid var(--border-dark);
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: 0 2px 0 #dfd0b4;
+}
+
+.exercise-subhead {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 900;
+  font-size: 0.86rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+  margin-bottom: 8px;
+}
+
+.exercise-statement-text {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.exercise-figure-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.exercise-figure-img {
+  max-width: 100%;
+  max-height: 310px;
+  border-radius: 14px;
+}
+
+.exercise-steps-list {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #3a2a1d;
+}
+
+.exercise-formulas-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exercise-formula-pill {
+  background: #fdf9ee;
+  border: 2px dashed #cbbba6;
+  border-radius: 10px;
+  padding: 7px 12px;
+  font-size: 0.92rem;
+  overflow-x: auto;
+}
+
+.exercise-solution-details {
+  background: #ecfdf5;
+  border: 2.5px solid #15803d;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.exercise-solution-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 15px;
+  font-weight: 900;
+  font-size: 0.92rem;
+  color: #14532d;
+  cursor: pointer;
+  user-select: none;
+}
+
+.exercise-solution-summary::-webkit-details-marker {
+  display: none;
+}
+
+.exercise-solution-details[open] > .exercise-solution-summary {
+  border-bottom: 1.5px dashed #86efac;
+}
+
+.exercise-solution-details[open] > .exercise-solution-summary .study-chevron {
+  transform: rotate(90deg);
+}
+
+.exercise-solution-body {
+  padding: 12px 16px 14px;
+  font-size: 0.93rem;
+  line-height: 1.58;
+  color: #14532d;
+  background: #f0fdf4;
 }
 
 @media (max-width: 760px) {

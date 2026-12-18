@@ -109,7 +109,8 @@
     "explicacion": "Tomando momentos respecto de la base de la escalera ($\\sum \\tau = 0$):\n$N_2 (3{,}00\\sin 60^\\circ) = 180(1{,}50\\cos 60^\\circ) + 800(1{,}00\\cos 60^\\circ)$.\n$N_2 (2{,}598) = 135 + 400 = 535 \\implies N_2 \\approx 205{,}92\\text{ N}$.\nPor equilibrio horizontal, $f_e = N_2 \\approx 205{,}92\\text{ N}$.",
     "fuente": "Examen Final Física I UTN-FRC (24/07/2023), Ej. 3c (Data/Finales/Copia de F 24.07.2023.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u09_escalera_equilibrio.svg"
   },
   {
     "id": "u09-prac-02",
@@ -341,7 +342,8 @@
     "explicacion": "Tomando momentos respecto al punto de apoyo en el suelo:\n$N_2 (4{,}0\\sin 53^\\circ) = 200(2{,}0\\cos 53^\\circ) + 700(3{,}0\\cos 53^\\circ) = 2500\\cos 53^\\circ$.\nDespejando: $N_2 = \\frac{2500 \\cos 53^\\circ}{4{,}0 \\sin 53^\\circ} = \\frac{625}{\\tan 53^\\circ} \\approx 470{,}97\\text{ N}$.",
     "fuente": "Variante Final Física I UTN-FRC (24/07/2023), Ej. 3c (Data/Finales/Copia de F 24.07.2023.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u09_escalera_equilibrio.svg"
   },
   {
     "id": "u09-prac-10",
@@ -504,7 +506,8 @@
     "explicacion": "Tomando momentos respecto de la articulación $A$:\n$T\\sin 30^\\circ \\cdot 4{,}0 = 200 \\cdot 2{,}0 + 100 \\cdot 4{,}0 = 800\\text{ N}\\cdot\\text{m}$.\nLuego $T = \\frac{800}{4{,}0 \\times 0{,}5} = 400\\text{ N}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 11 (Sec. 11.3)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u09_barra_articulada_cable.svg"
   },
   {
     "id": "u09-prac-14",
@@ -537,6 +540,80 @@
     "pista": "La fuerza de rozamiento en el suelo equilibra la normal de la pared ($f_s = N_{\\text{pared}}$); tomá momentos respecto de la base.",
     "explicacion": "El centro de gravedad de la escalera está a distancia horizontal $3{,}0/2 = 1{,}5\\text{ m}$ desde la pared (y también $1{,}5\\text{ m}$ desde la base).\nTomando momentos respecto del apoyo en el suelo: $N_{\\text{pared}} \\cdot 4{,}0 = P \\cdot 1{,}5 \\Rightarrow N_{\\text{pared}} = \\frac{240 \\times 1{,}5}{4{,}0} = 90\\text{ N}$.\nPor equilibrio horizontal ($\\sum F_x = 0$), $f_s = N_{\\text{pared}} = 90\\text{ N}$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 9; Serway 7ª ed., Cap. 12",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u09-teo-16",
+    "unidad": 9,
+    "tema": "Estática",
+    "tipo": "teorica",
+    "enunciado": "¿Qué afirma el **Teorema de Varignon** para un sistema de fuerzas concurrentes (o coplanares reducibles a una resultante $\\vec{R}$)?",
+    "opciones": [
+      "Que la suma de las fuerzas verticales siempre anula a las horizontales.",
+      "Que el momento de la fuerza resultante respecto de cualquier polo $O$ es igual a la suma vectorial de los momentos de cada fuerza componente respecto del mismo polo $O$.",
+      "Que una cupla siempre puede reemplazarse por una única fuerza.",
+      "Que el momento respecto de un punto solo depende del módulo de la resultante."
+    ],
+    "correcta": 1,
+    "pista": "Aplicá la propiedad distributiva del producto vectorial: $\\vec{r}\\times\\sum\\vec{F}_i = \\sum(\\vec{r}\\times\\vec{F}_i)$.",
+    "explicacion": "El Teorema de Varignon establece que el torque de la resultante respecto de cualquier punto es idéntico a la suma algebraica (en 2D) o vectorial (en 3D) de los torques individuales de las fuerzas respecto de ese mismo punto.",
+    "fuente": "Apunte Lancioni Unidad 9; Sears-Zemansky 12ª ed., Cap. 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u09-teo-17",
+    "unidad": 9,
+    "tema": "Estática",
+    "tipo": "teorica",
+    "enunciado": "Un cable flexible e inextensible sin rigidez a la flexión constituye un **sistema deformable de cuerpos**. En equilibrio estático bajo cargas verticales, ¿qué propiedad cumple siempre la fuerza interna en cualquier sección del cable?",
+    "opciones": [
+      "Soporta grandes esfuerzos de compresión y momento flector.",
+      "Es siempre horizontal en toda la longitud del cable.",
+      "Solo puede trabajar a tracción pura, con dirección tangente a la curva del cable en cada punto.",
+      "Su tensión es idéntica en todos los puntos cuando el cable tiene peso propio."
+    ],
+    "correcta": 2,
+    "pista": "Un hilo o cable no puede empujar ni resistir flexión; además bajo su propio peso forma una catenaria.",
+    "explicacion": "Un cable ideal flexible no resiste compresión ni momentos flectores: su esfuerzo interno es exclusivamente de **tracción** tangente a la geometría del cable (catenaria si la carga es uniforme por longitud de cable, parábola si es uniforme por metro horizontal).",
+    "fuente": "Apunte Lancioni Unidad 9; Programa Analítico UTN-FRC Unidad 9",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u09-teo-18",
+    "unidad": 9,
+    "tema": "Estática",
+    "tipo": "teorica",
+    "enunciado": "En estática plana, una viga en voladizo está sujeta mediante un **empotramiento** perfecto en una pared (como un trampolín o un balcón). ¿Cuántas y cuáles reacciones incógnitas introduce este vínculo?",
+    "opciones": [
+      "Tres incógnitas: dos componentes de fuerza ortogonales ($R_x, R_y$) y un momento reactivo de empotramiento ($M_e$).",
+      "Una sola fuerza perpendicular a la pared.",
+      "Dos fuerzas ortogonales, pero ningún momento.",
+      "Únicamente un momento flector puro sin fuerza vertical."
+    ],
+    "correcta": 0,
+    "pista": "Un empotramiento impide trasladarse en $x$, trasladarse en $y$ y rotar.",
+    "explicacion": "Al restringir los tres grados de libertad en el plano, el **empotramiento** ejerce dos reacciones de fuerza ($R_x, R_y$) y un par o momento de empotramiento ($M_e$).",
+    "fuente": "Apunte Lancioni Unidad 9; Nueva Guía de Física I-2024, Unidad 9",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u09-prac-16",
+    "unidad": 9,
+    "tema": "Estática",
+    "tipo": "practica",
+    "enunciado": "Un semáforo de peso $P = 120\\text{ N}$ cuelga en equilibrio del punto medio de un cable flexible simétrico cuyos dos tramos laterales forman sendos ángulos de $30^\\circ$ por encima de la horizontal. Calcule la **tensión** en cada tramo del cable.",
+    "respuesta": 120,
+    "unidad_medida": "N",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "120 / (2 * sin(30 * pi / 180))",
+    "pista": "Igualá la suma de las dos componentes verticales ($2T\\sin 30^\\circ$) con el peso $P$.",
+    "explicacion": "Por simetría ambos tramos tienen igual tensión $T$.\nEl equilibrio vertical da $2T\\sin 30^\\circ = P \\Rightarrow T = \\frac{120}{2 \\times 0{,}5} = 120\\text{ N}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 y 11; Programa UTN-FRC Unidad 9",
     "estado": "aprobada",
     "editada_manualmente": false
   }

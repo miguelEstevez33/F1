@@ -127,7 +127,8 @@
     "explicacion": "Como la imagen sobre la pantalla es real e invertida y 4 veces mayor, el aumento es $M = -\\frac{q}{p} = -4 \\implies q = 4p$.\nLa distancia total entre objeto y pantalla es $p + q = 6{,}0\\text{ m} \\implies 5p = 6{,}0 \\implies p = 1{,}2\\text{ m}$ y $q = 4{,}8\\text{ m}$.\nUsando la ecuación de lentes delgadas:\n$\\frac{1}{f} = \\frac{1}{1{,}2} + \\frac{1}{4{,}8} = \\frac{5}{4{,}8} \\implies f = 0{,}96\\text{ m}$.",
     "fuente": "Examen Final Física I UTN-FRC, Tema 1B (Data/Finales/Copia de F.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u02_lente_convergente_rayos.svg"
   },
   {
     "id": "u02-prac-03",
@@ -538,6 +539,190 @@
     "pista": "Aplicá la Ley de Snell: $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$.",
     "explicacion": "$1{,}00\\cdot\\sin 30^\\circ = 1{,}50\\cdot\\sin\\theta_2 \\Rightarrow \\sin\\theta_2 = \\frac{0{,}50}{1{,}50} = \\frac{1}{3}$.\nPor lo tanto, $\\theta_2 = \\arcsin(1/3) \\approx 19{,}47^\\circ$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 33; Nueva Guía de Física I-2024, Unidad 2",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u02-teo-16",
+    "unidad": 2,
+    "tema": "Óptica geométrica",
+    "tipo": "teorica",
+    "enunciado": "¿Bajo qué condición física resulta válido el **modelo de rayos** de la Óptica Geométrica al atravesar una abertura u obstáculo de tamaño característico $d$ con luz de longitud de onda $\\lambda$?",
+    "opciones": [
+      "Cuando la longitud de onda es mucho mayor que el obstáculo ($\\lambda \\gg d$).",
+      "Únicamente cuando la luz viaja en el vacío sin presencia de lentes ni espejos.",
+      "Cuando la longitud de onda es mucho menor que las dimensiones de los objetos y aberturas ($\\lambda \\ll d$), pudiendo despreciarse la difracción.",
+      "Solo cuando la frecuencia de la luz es menor que la del infrarrojo."
+    ],
+    "correcta": 2,
+    "pista": "Recordá qué ocurre cuando $\\lambda$ se vuelve comparable con el ancho de una rendija.",
+    "explicacion": "La aproximación geométrica de rayos rectilíneos es válida cuando $\\lambda \\ll d$. Si el tamaño de aberturas u obstáculos es comparable a $\\lambda$, cobran importancia los fenómenos ondulatorios de difracción e interferencia.",
+    "fuente": "Apunte Lancioni Unidad 2 (Parte 1, pág. 2); Sears-Zemansky 12ª ed., Cap. 33",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u02-teo-17",
+    "unidad": 2,
+    "tema": "Óptica geométrica",
+    "tipo": "teorica",
+    "enunciado": "¿Cómo lograron **Roemer** (observando la luna Io de Júpiter) y **Fizeau** (mediante una rueda dentada giratoria) demostrar que la rapidez de la luz es finita?",
+    "opciones": [
+      "Midiendo el ángulo crítico de un prisma de diamante.",
+      "Calculando el retraso temporal de eventos luminosos al variar la distancia recorrida (órbita terrestre en Roemer; ida y vuelta hasta un espejo lejano en Fizeau).",
+      "Observando la desviación de la luz blanca en gotas de lluvia.",
+      "Midiendo el empuje de la luz solar sobre un péndulo de torsión."
+    ],
+    "correcta": 1,
+    "pista": "Recordá que Galileo fracasó por usar distancias cortas, mientras Roemer usó escala astronómica y Fizeau un obturador mecánico rápido.",
+    "explicacion": "Roemer (1676) advirtió retrasos en los eclipses de Io cuando la Tierra se alejaba de Júpiter; Fizeau (1849) moduló un haz con una rueda dentada reflejándolo en un espejo a $8{,}6\\text{ km}$, obteniendo $c \\approx 3{,}1\\times 10^8\\text{ m/s}$.",
+    "fuente": "Apunte Lancioni Unidad 2 (Parte 1, págs. 2-3); Serway 7ª ed., Cap. 35",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u02-teo-18",
+    "unidad": 2,
+    "tema": "Óptica geométrica",
+    "tipo": "teorica",
+    "enunciado": "¿Cuál es la diferencia física entre la **reflexión especular** (en un espejo liso) y la **reflexión difusa** (en una hoja de papel)?",
+    "opciones": [
+      "En la reflexión difusa no se cumple la ley $\\theta_i = \\theta_r$.",
+      "La reflexión difusa solo ocurre para rayos infrarrojos.",
+      "En la reflexión especular toda la energía se absorbe y no se refleja.",
+      "En ambas se cumple $\\theta_i = \\theta_r$ localmente, pero en la superficie rugosa las normales microscópicas apuntan en distintas direcciones dispersando los rayos."
+    ],
+    "correcta": 3,
+    "pista": "Pensá cómo cambia la normal local a escala microscópica entre un vidrio pulido y un papel.",
+    "explicacion": "La ley de reflexión $\\theta_i = \\theta_r$ rige en cada punto de contacto. En una superficie lisa las normales son paralelas y un haz paralelo sigue paralelo (especular); en una rugosa las micro-normales varían al azar y los rayos reflejados salen en múltiples direcciones (difusa).",
+    "fuente": "Apunte Lancioni Unidad 2 (Parte 1, pág. 4); Sears-Zemansky 12ª ed., Cap. 33",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u02-teo-19",
+    "unidad": 2,
+    "tema": "Óptica geométrica",
+    "tipo": "teorica",
+    "enunciado": "En un ojo con **hipermetropía**, los rayos provenientes de un objeto cercano convergen detrás de la retina cuando el cristalino no logra acomodar lo suficiente. ¿Con qué tipo de lente se corrige?",
+    "opciones": [
+      "Con una lente convergente ($f > 0$, potencia positiva).",
+      "Con una lente divergente ($f < 0$, potencia negativa).",
+      "Con un espejo plano colocado delante del ojo.",
+      "Con un prisma dispersivo de vidrio flint."
+    ],
+    "correcta": 0,
+    "pista": "Si al ojo le falta poder de convergencia para enfocar de cerca, necesitás sumar convergencia.",
+    "explicacion": "La hipermetropía se corrige agregando convergencia con una **lente convergente** (potencia positiva en dioptrías), adelantando la imagen hasta formarla exactamente sobre la retina.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.6); Serway 7ª ed., Cap. 36",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u02-teo-20",
+    "unidad": 2,
+    "tema": "Óptica geométrica",
+    "tipo": "teorica",
+    "enunciado": "En un **telescopio refractor astronómico** sencillo (objeto en el infinito y ojo relajado), ¿cómo son las distancias focales del objetivo ($f_{\\text{obj}}$) y del ocular ($f_{\\text{oc}}$), y cuál es su aumento angular?",
+    "opciones": [
+      "$f_{\\text{obj}} \\ll f_{\\text{oc}}$ y aumento $M = -f_{\\text{oc}}/f_{\\text{obj}}$.",
+      "$f_{\\text{obj}} \\gg f_{\\text{oc}}$ y aumento angular $M = -f_{\\text{obj}}/f_{\\text{oc}}$ (imagen invertida).",
+      "Ambas lentes son divergentes de igual distancia focal.",
+      "$f_{\\text{obj}} = f_{\\text{oc}}$ para que la imagen salga derecha y sin aumento."
+    ],
+    "correcta": 1,
+    "pista": "El objetivo forma la imagen real en su foco y el ocular la observa como lupa con foco corto.",
+    "explicacion": "El telescopio emplea un objetivo convergente de gran distancia focal ($f_{\\text{obj}}$) y un ocular convergente de corta distancia focal ($f_{\\text{oc}}$). Coincidiendo ambos focos, el aumento angular resulta $M = -f_{\\text{obj}}/f_{\\text{oc}}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.8); Serway 7ª ed., Cap. 36",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u02-teo-21",
+    "unidad": 2,
+    "tema": "Óptica geométrica",
+    "tipo": "teorica",
+    "enunciado": "¿A qué se deben respectivamente la **aberración esférica** y la **aberración cromática** en una lente simple de vidrio?",
+    "opciones": [
+      "La esférica se debe a la dispersión de colores y la cromática a la absorción del vidrio.",
+      "Ambas aparecen únicamente en espejos planos.",
+      "La esférica ocurre porque los rayos paraxiales y marginales no convergen en un mismo foco por la geometría esférica; la cromática ocurre porque el índice $n$ varía con la longitud de onda.",
+      "La cromática desaparece al aumentar la abertura del diafragma."
+    ],
+    "correcta": 2,
+    "pista": "Separó el efecto puramente geométrico (rayos lejos del eje) del efecto del color ($n(\\lambda)$).",
+    "explicacion": "La **aberración esférica** es geométrica (los rayos alejados del eje óptico se enfocan más cerca de la lente que los paraxiales). La **aberración cromática** surge porque $n$ depende de $\\lambda$ (dispersión), provocando distinta distancia focal para cada color.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.9); Apunte Lancioni Unidad 2",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u02-teo-22",
+    "unidad": 2,
+    "tema": "Óptica geométrica",
+    "tipo": "teorica",
+    "enunciado": "Cuando mirás casi verticalmente desde el aire ($n_1 \\approx 1{,}00$) una moneda apoyada en el fondo de una pileta llena de agua ($n_2 = 1{,}33$) de profundidad real $h$, ¿cómo se ve la **profundidad aparente** $h_{\\text{ap}}$?",
+    "opciones": [
+      "Mayor que la real ($h_{\\text{ap}} = n_2 h$), porque el agua magnifica la distancia.",
+      "Exactamente igual a la profundidad real $h$.",
+      "Nula, porque ocurre reflexión total interna.",
+      "Menor que la real ($h_{\\text{ap}} = \\frac{n_1}{n_2}h \\approx 0{,}75\\,h$), porque los rayos refractados se alejan de la normal al salir al aire."
+    ],
+    "correcta": 3,
+    "pista": "Al pasar del agua al aire los rayos se alejan de la normal, haciendo que sus prolongaciones se crucen más arriba.",
+    "explicacion": "Para incidencia casi normal en un dioptrio plano, $q = -\\frac{n_1}{n_2}p$. Como $n_{\\text{aire}} < n_{\\text{agua}}$, el fondo parece estar más cerca de la superficie ($h_{\\text{ap}} = h/1{,}33 \\approx 0{,}75\\,h$).",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.3); Resumen Física I UTN-FRC",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u02-prac-16",
+    "unidad": 2,
+    "tema": "Óptica geométrica",
+    "tipo": "practica",
+    "enunciado": "Una lente delgada biconvexa de vidrio ($n = 1{,}50$) inmersa en aire tiene radios de curvatura $R_1 = +20\\text{ cm}$ y $R_2 = -30\\text{ cm}$. Utilizando la **ecuación del fabricante de lentes**, calcule su distancia focal $f$ en centímetros.",
+    "respuesta": 24,
+    "unidad_medida": "cm",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "1 / ((1.50 - 1) * (1 / 20 - 1 / (-30)))",
+    "pista": "Aplicá $\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$ cuidando el signo negativo de $R_2$.",
+    "explicacion": "$\\frac{1}{f} = (1{,}50 - 1)\\left(\\frac{1}{20} - \\frac{1}{-30}\\right) = 0{,}50\\left(\\frac{3 + 2}{60}\\right) = 0{,}50\\left(\\frac{5}{60}\\right) = \\frac{1}{24}\\text{ cm}^{-1}$, de donde $f = 24\\text{ cm}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34; Estudio Física I UTN-FRC",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u02-prac-17",
+    "unidad": 2,
+    "tema": "Óptica geométrica",
+    "tipo": "practica",
+    "enunciado": "Una pileta llena de agua ($n = 1{,}33$) tiene una profundidad real $h = 2{,}00\\text{ m}$. Si un observador mira desde el aire ($n_1 = 1{,}00$) casi verticalmente hacia abajo, ¿a qué **profundidad aparente** ve el fondo?",
+    "respuesta": 1.5,
+    "unidad_medida": "m",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "2.00 / 1.33",
+    "pista": "Para incidencia casi normal, usá $h_{\\text{ap}} = h \\cdot \\frac{n_{\\text{aire}}}{n_{\\text{agua}}}$.",
+    "explicacion": "$h_{\\text{ap}} = \\frac{n_1}{n_2}h = \\frac{1{,}00}{1{,}33} \\times 2{,}00\\text{ m} \\approx 1{,}50\\text{ m}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.3)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u02-prac-18",
+    "unidad": 2,
+    "tema": "Óptica geométrica",
+    "tipo": "practica",
+    "enunciado": "Una barra larga de vidrio ($n_2 = 1{,}50$) tiene un extremo semiesférico convexo de radio $R = +10\\text{ cm}$ expuesto al aire ($n_1 = 1{,}00$). Si se coloca un objeto puntual en el aire sobre el eje a $p = 30\\text{ cm}$ del vértice, calcule la posición $q$ de la imagen refractada dentro del vidrio (en $\\text{cm}$).",
+    "respuesta": 90,
+    "unidad_medida": "cm",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "1.50 / ((1.50 - 1.00) / 10 - 1.00 / 30)",
+    "pista": "Usá la ecuación del dioptrio esférico: $\\frac{n_1}{p} + \\frac{n_2}{q} = \\frac{n_2 - n_1}{R}$.",
+    "explicacion": "$\\frac{1{,}00}{30} + \\frac{1{,}50}{q} = \\frac{1{,}50 - 1{,}00}{10} = \\frac{1}{20} \\Rightarrow \\frac{1{,}50}{q} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60}$.\nDespejando: $q = 1{,}50 \\times 60 = 90\\text{ cm}$ dentro del vidrio.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.3); Resumen Física I",
     "estado": "aprobada",
     "editada_manualmente": false
   }

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img" aria-labelledby="title desc">
+  <title id="title">Barra horizontal articulada sostenida por cable inclinado</title>
+  <desc id="desc">Barra horizontal uniforme de longitud L y peso P articulada en A con carga Q en B y cable tensor a 30 grados.</desc>
+  <rect x="3" y="3" width="554" height="274" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <rect x="78" y="30" width="22" height="225" fill="#CBD5E1" stroke="#2B2118" stroke-width="2.2" />
+  <line x1="100.0" y1="206.0" x2="360.0" y2="206.0" stroke="#B45309" stroke-width="9" stroke-linecap="round" />
+  <circle cx="100.0" cy="206.0" r="6.5" fill="#2B2118" />
+  <line x1="360.0" y1="206.0" x2="100.0" y2="55.9" stroke="#1D4ED8" stroke-width="2.8" />
+  <g>
+    <line x1="360.0" y1="206.0" x2="309.9" y2="177.1" stroke="#1D4ED8" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="304.6,174.0 313.8,175.0 310.1,181.5" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="100.0" y1="206.0" x2="158.2" y2="206.0" stroke="#15803D" stroke-width="2.4" stroke-linecap="round" />
+    <polygon points="164.0,206.0 156.0,209.5 156.0,202.5" fill="#15803D" />
+  </g>
+  <g>
+    <line x1="100.0" y1="206.0" x2="100.0" y2="149.8" stroke="#15803D" stroke-width="2.4" stroke-linecap="round" />
+    <polygon points="100.0,144.0 103.5,152.0 96.5,152.0" fill="#15803D" />
+  </g>
+  <g>
+    <line x1="230.0" y1="206.0" x2="230.0" y2="252.2" stroke="#B91C1C" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="230.0,258.0 226.5,250.0 233.5,250.0" fill="#B91C1C" />
+  </g>
+  <line x1="360.0" y1="206.0" x2="360.0" y2="230.0" stroke="#2B2118" stroke-width="2" />
+  <rect x="344.0" y="230.0" width="32" height="28" rx="3" fill="#9CA3AF" stroke="#2B2118" stroke-width="2.2" />
+  <path d="M 318.4 182.0 A 48.0 48.0 0 0 0 312.0 206.0" fill="none" stroke="#1D4ED8" stroke-width="1.8" />
+  <text x="66.0" y="210.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="end">A</text>
+  <text x="372.0" y="211.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="start">B</text>
+  <text x="108.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">RAy</text>
+  <text x="166.0" y="224.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="middle">RAx</text>
+  <text x="238.0" y="254.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="start">P</text>
+  <text x="360.0" y="249.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">Q</text>
+  <text x="275.0" y="118.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1D4ED8" text-anchor="start">T</text>
+  <text x="296.0" y="196.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="end">30°</text>
+  <text x="230.0" y="196.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="middle">L</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img" aria-labelledby="title desc">
+  <title id="title">Tubo en U con dos líquidos inmiscibles</title>
+  <desc id="desc">Tubo en U abierto a la atmósfera con agua y aceite menos denso equilibrados a distinta altura sobre la línea horizontal de igual presión.</desc>
+  <rect x="3" y="3" width="554" height="274" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <rect x="145" y="105.5" width="44" height="62.5" fill="#FDE047" opacity="0.85" />
+  <path d="M 145,168.0 L 145,198 A 112,62 0 0 0 369,198 L 369,118.0 L 325,118.0 L 325,198 A 68,26 0 0 1 189,198 L 189,168.0 Z" fill="#93C5FD" />
+  <path d="M 145,48 L 145,198 A 112,62 0 0 0 369,198 L 369,48" fill="none" stroke="#2B2118" stroke-width="3" />
+  <path d="M 189,48 L 189,198 A 68,26 0 0 1 325,198 L 325,48" fill="none" stroke="#2B2118" stroke-width="3" />
+  <line x1="115" y1="168.0" x2="415" y2="168.0" stroke="#B91C1C" stroke-width="1.8" stroke-dasharray="6 4" />
+  <g>
+    <line x1="120.0" y1="110.0" x2="120.0" y2="163.4" stroke="#B45309" stroke-width="1.8" />
+    <polygon points="120.0,105.5 117.3,112.0 122.7,112.0" fill="#B45309" />
+    <polygon points="120.0,168.0 117.3,161.5 122.7,161.5" fill="#B45309" />
+  </g>
+  <g>
+    <line x1="394.0" y1="122.5" x2="394.0" y2="163.4" stroke="#1D4ED8" stroke-width="1.8" />
+    <polygon points="394.0,118.0 391.3,124.5 396.7,124.5" fill="#1D4ED8" />
+    <polygon points="394.0,168.0 391.3,161.5 396.7,161.5" fill="#1D4ED8" />
+  </g>
+  <text x="167.0" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#655343" text-anchor="middle">patm</text>
+  <text x="347.0" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#655343" text-anchor="middle">patm</text>
+  <text x="112.0" y="140.8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B45309" text-anchor="end">h₂ (aceite)</text>
+  <text x="402.0" y="147.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="start">h₁ (agua)</text>
+  <text x="257.0" y="161.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">pA = pB (igual nivel)</text>
+  <text x="167.0" y="138.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="middle">ρ₂</text>
+  <text x="347.0" y="146.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="middle">ρ₁</text>
+</svg>

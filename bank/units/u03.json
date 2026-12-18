@@ -144,7 +144,8 @@
     "explicacion": "Las componentes iniciales son $v_{0x} = 28{,}0\\cos(30^\\circ) \\approx 24{,}25\\text{ m/s}$ y $v_{0y} = 28{,}0\\sin(30^\\circ) = 14{,}0\\text{ m/s}$.\nEl tiempo de vuelo hasta volver al suelo ($y=0$) es:\n$t = \\frac{2v_{0y}}{g} = \\frac{2 \\times 14{,}0}{9{,}80} \\approx 2{,}857\\text{ s}$.\nEl alcance horizontal es:\n$R = v_{0x} t = \\frac{v_0^2 \\sin(60^\\circ)}{g} = \\frac{28{,}0^2 \\sin(60^\\circ)}{9{,}80} \\approx 69{,}28\\text{ m}$.",
     "fuente": "Examen Final Física I UTN-FRC (24/07/2023), Ej. 1b (Data/Finales/Copia de F 24.07.2023.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u03_tiro_oblicuo_parabola.svg"
   },
   {
     "id": "u03-prac-04",
@@ -504,7 +505,8 @@
     "explicacion": "La velocidad vertical inicial es $v_{0y} = 49\\sin 30^\\circ = 24{,}5\\text{ m/s}$.\nLa altura máxima resulta:\n$y_{\\max} = \\frac{v_{0y}^2}{2g} = \\frac{24{,}5^2}{2 \\cdot 9{,}8} = 30{,}625\\text{ m} \\approx 30{,}63\\text{ m}$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 3 (Tiro oblicuo)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u03_tiro_oblicuo_parabola.svg"
   },
   {
     "id": "u03-prac-14",
@@ -537,6 +539,42 @@
     "pista": "Calculá primero el tiempo de cruce usando el ancho y la velocidad perpendicular del nadador.",
     "explicacion": "El tiempo de cruce es $t = \\frac{120\\text{ m}}{1{,}5\\text{ m/s}} = 80\\text{ s}$.\nDurante ese tiempo la corriente lo desplaza aguas abajo $x = v_{\\text{corriente}} \\cdot t = 3{,}0 \\times 80 = 240\\text{ m}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 3 (Sec. 3.5)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u03-teo-16",
+    "unidad": 3,
+    "tema": "Cinemática del punto material",
+    "tipo": "teorica",
+    "enunciado": "¿Qué forma geométrica describe la **hodógrafa** de un proyectil lanzado en tiro oblicuo ideal (sin resistencia del aire) con ángulo inicial $0^\\circ < \\theta_0 < 90^\\circ$?",
+    "opciones": [
+      "Una parábola cóncava hacia abajo.",
+      "Un arco de circunferencia centrado en el origen de velocidades.",
+      "Un segmento de recta vertical descendente recorrido a rapidez constante $g$.",
+      "Una recta horizontal paralela al eje $v_x$."
+    ],
+    "correcta": 2,
+    "pista": "La hodógrafa traza $\\vec{v}(t) = (v_{0x},\\, v_{0y} - gt)$ en el plano $(v_x, v_y)$.",
+    "explicacion": "Como $v_x = v_{0x}$ es constante y $v_y(t) = v_{0y} - gt$ decrece linealmente con el tiempo, el extremo del vector velocidad recorre una **recta vertical descendente** con velocidad constante $\\frac{d\\vec{v}}{dt} = \\vec{g}$.",
+    "fuente": "Apunte Lancioni Unidad 3; Programa Analítico UTN-FRC Unidad 3",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u03-prac-16",
+    "unidad": 3,
+    "tema": "Cinemática del punto material",
+    "tipo": "practica",
+    "enunciado": "Se lanza un proyectil desde el suelo con rapidez inicial $v_0 = 20\\text{ m/s}$ y ángulo $\\theta_0 = 60^\\circ$ ($g = 9{,}8\\text{ m/s}^2$, sin aire). Calcule el **radio de curvatura mínimo** $\\rho_{\\min}$ de su trayectoria parabólica (en el vértice superior).",
+    "respuesta": 10.2,
+    "unidad_medida": "m",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "(20 * cos(60 * pi / 180))**2 / 9.8",
+    "pista": "En el punto más alto la rapidez es $v_x = v_0\\cos\\theta_0$ y toda la aceleración $g$ es normal a la trayectoria: $\\rho_{\\min} = \\frac{v_x^2}{g}$.",
+    "explicacion": "En la cima, $v = v_{0x} = 20\\cos 60^\\circ = 10\\text{ m/s}$ y $a_n = g = 9{,}8\\text{ m/s}^2$.\nLuego $\\rho_{\\min} = \\frac{v^2}{a_n} = \\frac{10^2}{9{,}8} \\approx 10{,}20\\text{ m}$.",
+    "fuente": "Apunte Lancioni Unidad 3; Nueva Guía de Física I-2024, Unidad 3",
     "estado": "aprobada",
     "editada_manualmente": false
   }

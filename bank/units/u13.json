@@ -428,7 +428,8 @@
     "explicacion": "A la cota de la interfaz: $p_{\\text{atm}} + \\rho_{\\text{aceite}} g h_{\\text{aceite}} = p_{\\text{atm}} + \\rho_{\\text{agua}} g h_{\\text{agua}}$.\nDespejando: $h_{\\text{agua}} = \\frac{800}{1000} \\times 25\\text{ cm} = 20\\text{ cm}$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 13; Sears-Zemansky 12ª ed., Cap. 14",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u13_tubo_en_u.svg"
   },
   {
     "id": "u13-prac-04",
@@ -546,6 +547,23 @@
     "pista": "Recordá que una burbuja de jabón posee dos superficies aire-líquido (interna y externa): $\\Delta p = \\frac{4\\gamma}{R}$.",
     "explicacion": "Como la burbuja tiene dos caras superficiales, la Ley de Young-Laplace da $\\Delta p = \\frac{4\\gamma}{R} = \\frac{4 \\times 0{,}025}{2{,}0\\times 10^{-3}} = 50\\text{ Pa}$.",
     "fuente": "Apunte Lancioni Unidad 13; Sears-Zemansky 12ª ed., Cap. 14",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u13-prac-11",
+    "unidad": 13,
+    "tema": "Fluidos en equilibrio",
+    "tipo": "practica",
+    "enunciado": "Un barómetro de mercurio (tubo de Torricelli) contiene mercurio de densidad $\\rho_{\\text{Hg}} = 13\\,600\\text{ kg/m}^3$ ($g = 9{,}8\\text{ m/s}^2$). Si la presión atmosférica local es $p_{\\text{atm}} = 101\\,300\\text{ Pa}$, calcule la altura de la columna de mercurio en milímetros.",
+    "respuesta": 760.05,
+    "unidad_medida": "mm",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "(101300 / (13600 * 9.8)) * 1000",
+    "pista": "Despejá $h$ de $p_{\\text{atm}} = \\rho_{\\text{Hg}} g h$ y pasá el resultado a milímetros.",
+    "explicacion": "$h = \\frac{p_{\\text{atm}}}{\\rho_{\\text{Hg}} g} = \\frac{101\\,300}{13\\,600 \\times 9{,}8} = \\frac{101\\,300}{133\\,280} \\approx 0{,}76005\\text{ m} = 760{,}05\\text{ mm}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.2); Apunte Lancioni Unidad 13",
     "estado": "aprobada",
     "editada_manualmente": false
   }

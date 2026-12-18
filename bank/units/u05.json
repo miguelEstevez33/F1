@@ -126,7 +126,8 @@
     "explicacion": "No hay fuerzas no conservativas haciendo trabajo, por lo que $E_{m,i} = E_{m,f}$:\n$\\frac{1}{2}k x^2 = m g h = m g d\\sin 37^\\circ$.\nDespejando la distancia sobre la rampa:\n$d = \\frac{\\frac{1}{2}(420)(0{,}220)^2}{2{,}75 \\times 9{,}80 \\times \\sin 37^\\circ} = \\frac{10{,}164}{16{,}220} \\approx 0{,}627\\text{ m}$.",
     "fuente": "Examen Final Física I UTN-FRC (24/07/2023), Ej. 2c (Data/Finales/Copia de F 24.07.2023.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u05_resorte_plano_inclinado.svg"
   },
   {
     "id": "u05-prac-03",

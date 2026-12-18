@@ -538,5 +538,60 @@
     "fuente": "Apunte Lancioni Unidad 10; Sears-Zemansky 12ª ed., Cap. 11",
     "estado": "aprobada",
     "editada_manualmente": false
+  },
+  {
+    "id": "u10-teo-16",
+    "unidad": 10,
+    "tema": "Elasticidad",
+    "tipo": "teorica",
+    "enunciado": "En una viga recta de sección simétrica sometida a **flexión plana pura** por un momento flector $M$, ¿cómo varía la tensión normal $\\sigma$ a lo largo de la altura $y$ de la sección transversal (medida desde la fibra neutra)?",
+    "opciones": [
+      "Es uniforme y constante en toda la sección transversal.",
+      "Es máxima en la fibra neutra y nula en los bordes superior e inferior.",
+      "Varía linealmente con la distancia $y$ a la fibra neutra ($\\sigma = -My/I$), siendo nula en ella y máxima en módulo en las fibras más alejadas.",
+      "Es exclusivamente de corte y no existen tensiones normales."
+    ],
+    "correcta": 2,
+    "pista": "Recordá la fórmula de Navier de la flexión plana: $\\sigma(y) = -\\frac{M\\,y}{I}$.",
+    "explicacion": "En flexión plana dentro del rango elástico, las secciones planas permanecen planas, por lo que tanto $\\varepsilon$ como $\\sigma$ varían linealmente con $y$: cero en el eje neutro ($y = 0$) y máximas (tracción en una cara, compresión en la opuesta) en los bordes externos.",
+    "fuente": "Apunte Lancioni Unidad 10; Programa Analítico UTN-FRC Unidad 10",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u10-teo-17",
+    "unidad": 10,
+    "tema": "Elasticidad",
+    "tipo": "teorica",
+    "enunciado": "Para un material sólido homogéneo, isótropo y elástico lineal quedan definidas cuatro constantes: módulo de Young ($Y$), módulo de corte ($G$), módulo volumétrico ($B$) y coeficiente de Poisson ($\\nu$). ¿Cuántas de estas constantes son independientes entre sí?",
+    "opciones": [
+      "Las cuatro son completamente independientes.",
+      "Solo dos son independientes; las otras dos quedan determinadas mediante $Y = 2G(1+\\nu) = 3B(1-2\\nu)$.",
+      "Una sola constante fija todas las demás para cualquier sólido.",
+      "Tres son independientes y solo $B$ depende de $Y$."
+    ],
+    "correcta": 1,
+    "pista": "Recordá las identidades que vinculan $Y$, $G$, $B$ y $\\nu$ en elasticidad lineal isótropa.",
+    "explicacion": "En elasticidad lineal isótropa bastan **dos** constantes elásticas independientes (por ejemplo $Y$ y $\\nu$) para calcular las restantes mediante $G = \\frac{Y}{2(1+\\nu)}$ y $B = \\frac{Y}{3(1-2\\nu)}$.",
+    "fuente": "Apunte Lancioni Unidad 10; Sears-Zemansky 12ª ed., Cap. 11",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u10-prac-16",
+    "unidad": 10,
+    "tema": "Elasticidad",
+    "tipo": "practica",
+    "enunciado": "Una viga horizontal simplemente apoyada en sus extremos de longitud $L = 4{,}0\\text{ m}$ (de peso propio despreciable) soporta una carga puntual vertical $F = 600\\text{ N}$ aplicada exactamente en su punto medio. Calcule el **momento flector máximo** en la sección central ($M_{\\max} = FL/4$).",
+    "respuesta": 600,
+    "unidad_medida": "N*m",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "600 * 4.0 / 4",
+    "pista": "Cada apoyo ejerce una reacción $F/2$ a distancia $L/2$ del centro.",
+    "explicacion": "Por simetría cada apoyo reacciona con $R = F/2 = 300\\text{ N}$.\nEn el centro ($x = L/2 = 2{,}0\\text{ m}$), el momento flector alcanza su máximo:\n$M_{\\max} = R\\cdot\\frac{L}{2} = \\frac{FL}{4} = \\frac{600 \\times 4{,}0}{4} = 600\\text{ N}\\cdot\\text{m}$.",
+    "fuente": "Apunte Lancioni Unidad 10; Programa Analítico UTN-FRC Unidad 10",
+    "estado": "aprobada",
+    "editada_manualmente": false
   }
 ]

@@ -538,5 +538,43 @@
     "fuente": "Sears-Zemansky 12ª ed., Cap. 1; Nueva Guía de Física I-2024, Unidad 1",
     "estado": "aprobada",
     "editada_manualmente": false
+  },
+  {
+    "id": "u01-teo-16",
+    "unidad": 1,
+    "tema": "Mediciones y errores",
+    "tipo": "teorica",
+    "enunciado": "En un calibre (pie de rey) cuya regla fija está graduada cada $1\\text{ mm}$ y cuyo nonio divide $19\\text{ mm}$ en $20$ partes iguales, ¿cuál es su **apreciación** (menor lectura directa)?",
+    "opciones": [
+      "$0{,}50\\text{ mm}$.",
+      "$0{,}05\\text{ mm}$.",
+      "$0{,}10\\text{ mm}$.",
+      "$0{,}02\\text{ mm}$."
+    ],
+    "correcta": 1,
+    "pista": "Dividí la menor división de la regla fija ($1\\text{ mm}$) por el número de divisiones del nonio ($N = 20$).",
+    "explicacion": "La apreciación de un calibre con nonio de $N$ divisiones se calcula como $A = \\frac{d_{\\min}}{N} = \\frac{1\\text{ mm}}{20} = 0{,}05\\text{ mm}$.",
+    "fuente": "Nueva Guía de Física I-2024, Unidad 1; Laboratorio Física I UTN-FRC",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u01-teo-17",
+    "unidad": 1,
+    "tema": "Mediciones y errores",
+    "tipo": "teorica",
+    "enunciado": "Dentro del método científico en Física, ¿qué distingue a una **hipótesis científica** de una **ley física**?",
+    "opciones": [
+      "Una hipótesis es una conjetura tentativa que debe ser contrastable y falsable experimentalmente; una ley resume una regularidad comprobada repetidamente.",
+      "Una hipótesis siempre se expresa sin ecuaciones y una ley jamás admite límites de validez.",
+      "Una ley física se aprueba por votación académica sin experimentos.",
+      "Una hipótesis no puede ser refutada aunque contradiga los datos experimentales."
+    ],
+    "correcta": 0,
+    "pista": "Pensá en el rol de la experimentación y la falsabilidad entre una propuesta inicial y una regularidad validada.",
+    "explicacion": "En el método científico, una **hipótesis** es una explicación o predicción tentativa sujeta a prueba empírica (falsable). Una **ley física** describe una relación o regularidad cuantitativa verificada reiteradamente dentro de cierto dominio de validez.",
+    "fuente": "Programa Analítico UTN-FRC Unidad 1; Sears-Zemansky 12ª ed., Cap. 1",
+    "estado": "aprobada",
+    "editada_manualmente": false
   }
 ]

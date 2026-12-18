@@ -14,6 +14,7 @@ import sympy as sp
 
 VALID_ESTADOS = ("aprobada", "requiere_revision")
 VALID_TOLERANCIA_TIPOS = ("porcentual", "absoluta")
+VALID_FRECUENCIAS = ("muy_alta", "alta", "media")
 
 SYMPY_LOCALS: dict[str, Any] = {
     "pi": sp.pi,
@@ -330,6 +331,91 @@ def validate_study_guide(
     return items, errors
 
 
+def validate_common_exercises(
+    common_path: Path,
+    syllabus_by_num: dict[int, dict[str, Any]],
+    seen_question_ids: set[str],
+    public_dir: Path,
+) -> tuple[list[dict[str, Any]] | None, list[str]]:
+    """Validate optional bank/common_exercises.json covering frequent exam archetypes."""
+    if not common_path.is_file():
+        return None, []
+
+    try:
+        items = json.loads(common_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        return None, [f"common_exercises.json: invalid JSON ({exc})"]
+
+    if not isinstance(items, list):
+        return None, ["common_exercises.json: root JSON value must be a list of exercises"]
+
+    errors: list[str] = []
+    seen_ex_ids: set[str] = set()
+
+    for pos, entry in enumerate(items):
+        if not isinstance(entry, dict):
+            errors.append(f"common_exercises.json[{pos}]: entry must be a JSON object")
+            continue
+
+        eid = entry.get("id")
+        label = f"common_exercises.json::{eid if isinstance(eid, str) and eid.strip() else pos}"
+        if not isinstance(eid, str) or not eid.strip():
+            errors.append(f"{label}: missing non-empty string 'id'")
+        elif eid in seen_ex_ids:
+            errors.append(f"{label}: duplicate exercise id {eid!r}")
+        else:
+            seen_ex_ids.add(eid)
+
+        unidad = entry.get("unidad")
+        if isinstance(unidad, bool) or not isinstance(unidad, int) or unidad not in syllabus_by_num:
+            errors.append(f"{label}: invalid 'unidad' {unidad!r}")
+
+        freq = entry.get("frecuencia")
+        if freq not in VALID_FRECUENCIAS:
+            errors.append(f"{label}: 'frecuencia' must be one of {VALID_FRECUENCIAS}")
+
+        for field in (
+            "titulo",
+            "tipo_examen",
+            "referencias_finales",
+            "por_que_se_toma",
+            "enunciado_modelo",
+            "resolucion_resumida",
+        ):
+            val = entry.get(field)
+            if not isinstance(val, str) or not val.strip():
+                errors.append(f"{label}: missing non-empty string '{field}'")
+
+        for list_field in (
+            "estrategia_pasos",
+            "errores_tipicos",
+            "formulas_clave",
+            "ids_relacionados",
+        ):
+            lst = entry.get(list_field)
+            if not isinstance(lst, list) or not lst:
+                errors.append(f"{label}: '{list_field}' must be a non-empty list")
+            elif any(not isinstance(item, str) or not item.strip() for item in lst):
+                errors.append(f"{label}: all items in '{list_field}' must be non-empty strings")
+
+        rel_ids = entry.get("ids_relacionados")
+        if isinstance(rel_ids, list):
+            for qid in rel_ids:
+                if isinstance(qid, str) and qid not in seen_question_ids:
+                    errors.append(f"{label}: related question id {qid!r} not found in bank")
+
+        imagen = entry.get("imagen")
+        if imagen is not None:
+            if not isinstance(imagen, str) or not imagen.strip():
+                errors.append(f"{label}: 'imagen' must be a non-empty relative path string")
+            else:
+                img_path = public_dir / imagen
+                if not img_path.is_file():
+                    errors.append(f"{label}: referenced image file not found: {img_path}")
+
+    return items, errors
+
+
 def run_verification(
     bank_dir: Path,
     public_dir: Path,
@@ -404,6 +490,11 @@ def run_verification(
     )
     errors.extend(sg_errors)
 
+    common_exercises, ce_errors = validate_common_exercises(
+        bank_dir / "common_exercises.json", syllabus_by_num, seen_ids, public_dir
+    )
+    errors.extend(ce_errors)
+
     report_md = build_report(syllabus, all_questions, errors, warnings)
     report_path = bank_dir / "report.md"
     report_path.write_text(report_md, encoding="utf-8")
@@ -435,6 +526,18 @@ def run_verification(
             guide_out_path = public_dir / "study_guide.json"
             guide_out_path.write_text(
                 json.dumps(compiled_guide, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+
+        if common_exercises is not None:
+            compiled_common = {
+                "version": 1,
+                "generated_at": datetime.now(timezone.utc).isoformat(),
+                "exercises": common_exercises,
+            }
+            common_out_path = public_dir / "common_exercises.json"
+            common_out_path.write_text(
+                json.dumps(compiled_common, ensure_ascii=False, indent=2) + "\n",
                 encoding="utf-8",
             )
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 260" role="img" aria-labelledby="title desc">
+  <title id="title">Gráficos de MRUV: velocidad y aceleración</title>
+  <desc id="desc">Relación gráfica entre área y pendiente en los diagramas vx(t) y ax(t) para movimiento rectilíneo uniformemente variado.</desc>
+  <rect x="3" y="3" width="574" height="254" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <polygon points="75,205 75,155 245,70 245,205" fill="#DBEAFE" opacity="0.7" />
+  <g>
+    <line x1="55.0" y1="205.0" x2="259.6" y2="205.0" stroke="#2B2118" stroke-width="2.2" stroke-linecap="round" />
+    <polygon points="265.0,205.0 257.5,208.3 257.5,201.7" fill="#2B2118" />
+  </g>
+  <g>
+    <line x1="75.0" y1="215.0" x2="75.0" y2="50.4" stroke="#2B2118" stroke-width="2.2" stroke-linecap="round" />
+    <polygon points="75.0,45.0 78.3,52.5 71.7,52.5" fill="#2B2118" />
+  </g>
+  <line x1="75" y1="155" x2="245" y2="70" stroke="#1D4ED8" stroke-width="3.2" stroke-linecap="round" />
+  <line x1="75" y1="155" x2="245" y2="155" stroke="#655343" stroke-width="1.4" stroke-dasharray="4 3" />
+  <line x1="245" y1="70" x2="245" y2="205" stroke="#655343" stroke-width="1.4" stroke-dasharray="4 3" />
+  <text x="68.0" y="52.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="end">vx</text>
+  <text x="262.0" y="222.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="end">t</text>
+  <text x="68.0" y="159.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="end">v₀</text>
+  <text x="245.0" y="222.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">t₁</text>
+  <text x="160.0" y="185.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">Área = Δx</text>
+  <text x="162.0" y="100.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="end">Pendiente = ax</text>
+  <rect x="355" y="105" width="165" height="100" fill="#FEF3C7" opacity="0.8" />
+  <g>
+    <line x1="335.0" y1="205.0" x2="539.6" y2="205.0" stroke="#2B2118" stroke-width="2.2" stroke-linecap="round" />
+    <polygon points="545.0,205.0 537.5,208.3 537.5,201.7" fill="#2B2118" />
+  </g>
+  <g>
+    <line x1="355.0" y1="215.0" x2="355.0" y2="50.4" stroke="#2B2118" stroke-width="2.2" stroke-linecap="round" />
+    <polygon points="355.0,45.0 358.3,52.5 351.7,52.5" fill="#2B2118" />
+  </g>
+  <line x1="355" y1="105" x2="520" y2="105" stroke="#B45309" stroke-width="3.2" />
+  <line x1="520" y1="105" x2="520" y2="205" stroke="#655343" stroke-width="1.4" stroke-dasharray="4 3" />
+  <text x="348.0" y="52.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="end">ax</text>
+  <text x="542.0" y="222.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="end">t</text>
+  <text x="348.0" y="109.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B45309" text-anchor="end">a₀</text>
+  <text x="520.0" y="222.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">t₁</text>
+  <text x="437.0" y="160.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B45309" text-anchor="middle">Área = Δvx</text>
+  <text x="165.0" y="30.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="middle">Gráfico velocidad–tiempo</text>
+  <text x="440.0" y="30.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="middle">Gráfico aceleración–tiempo</text>
+</svg>

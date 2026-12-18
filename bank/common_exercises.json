@@ -1,0 +1,662 @@
+[
+  {
+    "id": "ej-u01-01",
+    "unidad": 1,
+    "titulo": "Propagación de errores en productos, cocientes y potencias",
+    "frecuencia": "alta",
+    "tipo_examen": "Parcial y TP de Laboratorio",
+    "referencias_finales": "Guía 2024 Unidad 1 (Ej. 8–12), Parciales 1",
+    "por_que_se_toma": "Evalúa si sabés combinar incertidumbres relativas en fórmulas no lineales (potencias y raíces) y expresar correctamente el resultado redondeado.",
+    "enunciado_modelo": "Para determinar la densidad $\\rho = \\frac{m}{\\pi r^2 h}$ de un cilindro macizo se miden $m = (200 \\pm 2)\\text{ g}$, $r = (2{,}00 \\pm 0{,}05)\\text{ cm}$ y $h = (10{,}0 \\pm 0{,}1)\\text{ cm}$. Calcule $\\bar{\\rho}$, su incertidumbre absoluta $\\Delta\\rho$ y expréselo correctamente.",
+    "estrategia_pasos": [
+      "Calculá el valor representativo $\\bar{\\rho}$ reemplazando los valores medios en la fórmula.",
+      "Sumá las cotas de error relativo multiplicadas por el valor absoluto de cada exponente: $\\varepsilon_\\rho = \\frac{\\Delta m}{m} + 2\\frac{\\Delta r}{r} + \\frac{\\Delta h}{h}$.",
+      "Obtené la incertidumbre absoluta $\\Delta\\rho = \\bar{\\rho}\\cdot\\varepsilon_\\rho$.",
+      "Redondeá $\\Delta\\rho$ a 1 o 2 cifras significativas y ajustá $\\bar{\\rho}$ al mismo orden decimal."
+    ],
+    "resolucion_resumida": "$\\bar{\\rho} = \\frac{200}{\\pi(2{,}00)^2(10{,}0)} \\approx 1{,}592\\text{ g/cm}^3$.\nError relativo: $\\varepsilon_\\rho = \\frac{2}{200} + 2\\left(\\frac{0{,}05}{2{,}00}\\right) + \\frac{0{,}1}{10{,}0} = 0{,}01 + 0{,}05 + 0{,}01 = 0{,}07$ ($7\\%$). \nLuego $\\Delta\\rho = 1{,}592 \\times 0{,}07 \\approx 0{,}111\\text{ g/cm}^3 \\to \\rho = (1{,}6 \\pm 0{,}1)\\text{ g/cm}^3$.",
+    "errores_tipicos": [
+      "Olvidar multiplicar por $2$ el error relativo del radio ($r^2$), o restar errores en el denominador $h$.",
+      "Sumar incertidumbres absolutas con distintas unidades ($\\text{g} + \\text{cm}$) en lugar de sumar errores relativos adimensionales."
+    ],
+    "formulas_clave": [
+      "z = k\\,x^a y^b \\implies \\frac{\\Delta z}{|z|} = |a|\\frac{\\Delta x}{|x|} + |b|\\frac{\\Delta y}{|y|}",
+      "\\varepsilon_{\\%} = \\frac{\\Delta z}{|z|}\\cdot 100\\%"
+    ],
+    "ids_relacionados": [
+      "u01-prac-04",
+      "u01-prac-05",
+      "u01-prac-07",
+      "u01-teo-14"
+    ]
+  },
+  {
+    "id": "ej-u02-01",
+    "unidad": 2,
+    "titulo": "Lente delgada (Gauss, aumento lateral y diagrama de rayos)",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final 04/08/2025, Final Feb 2025, Final Sep 2025",
+    "por_que_se_toma": "Casi todos los finales incluyen un problema de óptica geométrica con distancia focal, tamaño/naturaleza de imagen y trazado de los 3 rayos principales.",
+    "enunciado_modelo": "Un objeto real de altura $h = 2{,}0\\text{ cm}$ se coloca a $p = 20\\text{ cm}$ delante de una lente delgada convergente de distancia focal $f = +15\\text{ cm}$. Calcule la posición $q$ de la imagen, su altura $y'$ y clasifique la imagen.",
+    "estrategia_pasos": [
+      "Fijá la convención de signos ($p > 0$ para objeto real; $f > 0$ convergente, $f < 0$ divergente).",
+      "Despejá $q$ de la ecuación de Gauss $\\frac{1}{p} + \\frac{1}{q} = \\frac{1}{f}$. Si $q > 0$, la imagen es real (del otro lado); si $q < 0$, es virtual.",
+      "Calculá el aumento lateral $m = -\\frac{q}{p}$ y la altura $y' = m\\cdot h$ (si $m < 0$, es invertida).",
+      "Verificá gráficamente con 2 o 3 rayos principales: paralelo → foco, centro óptico → sin desvío, foco objeto → paralelo."
+    ],
+    "resolucion_resumida": "$\\frac{1}{q} = \\frac{1}{15} - \\frac{1}{20} = \\frac{1}{60}\\text{ cm}^{-1} \\Rightarrow q = +60\\text{ cm}$ (real).\nAumento lateral: $m = -\\frac{60}{20} = -3{,}0 \\Rightarrow y' = -3{,}0 \\times 2{,}0 = -6{,}0\\text{ cm}$.\nLa imagen es **real, invertida y aumentada** ($3$ veces mayor).",
+    "errores_tipicos": [
+      "Olvidar el signo negativo de $f$ en lentes divergentes o del radio $R$ en espejos convexos.",
+      "Confundir imagen real/virtual entre lentes y espejos: en lentes, $q > 0$ está detrás de la lente (real); en espejos, $q > 0$ está delante del espejo."
+    ],
+    "formulas_clave": [
+      "\\frac{1}{p} + \\frac{1}{q} = \\frac{1}{f}",
+      "m = \\frac{y'}{y} = -\\frac{q}{p}",
+      "P = \\frac{1}{f\\text{ [m]}}\\;[\\text{D}]"
+    ],
+    "ids_relacionados": [
+      "u02-prac-01",
+      "u02-prac-02",
+      "u02-prac-04",
+      "u02-prac-12"
+    ],
+    "imagen": "figures/u02_lente_convergente_rayos.svg"
+  },
+  {
+    "id": "ej-u02-02",
+    "unidad": 2,
+    "titulo": "Espejos esféricos, Snell y reflexión total interna en prismas",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final Dic 2024, Final Monjes Sep 2025, Guía 2024 Unidad 2",
+    "por_que_se_toma": "Se pide tanto la construcción geométrica en espejos cóncavos/convexos como determinar índices o ángulos límite en prismas y capas de fluidos.",
+    "enunciado_modelo": "Un rayo de luz viaja por un vidrio ($n_1 = 1{,}56$) e incide sobre la cara interior en contacto con aire ($n_2 = 1{,}00$). Determine el ángulo crítico $\\theta_c$ a partir del cual ocurre reflexión total interna, y analice qué ocurre si incide con $\\theta_1 = 45^\\circ$.",
+    "estrategia_pasos": [
+      "Verificá que se cumpla la condición necesaria: la luz va de un medio más refringente a uno menos refringente ($n_1 > n_2$).",
+      "Planteá la Ley de Snell con ángulo refractado límite $\\theta_2 = 90^\\circ$: $n_1\\sin\\theta_c = n_2$.",
+      "Compará el ángulo de incidencia $\\theta_1$ (medido siempre respecto de la **normal**) con $\\theta_c$: si $\\theta_1 > \\theta_c$, se refleja totalmente."
+    ],
+    "resolucion_resumida": "$\\sin\\theta_c = \\frac{1{,}00}{1{,}56} \\approx 0{,}641 \\Rightarrow \\theta_c \\approx 39{,}87^\\circ$.\nComo $\\theta_1 = 45^\\circ > 39{,}87^\\circ$, no hay refracción al aire y el rayo sufre **reflexión total interna** con ángulo reflejado de $45^\\circ$.",
+    "errores_tipicos": [
+      "Medir el ángulo respecto de la superficie del prisma o vidrio en lugar de medirlo respecto de la normal.",
+      "Invertir $n_1$ y $n_2$ en $\\arcsin(n_2/n_1)$, obteniendo un argumento mayor que $1$."
+    ],
+    "formulas_clave": [
+      "n_1\\sin\\theta_1 = n_2\\sin\\theta_2",
+      "\\sin\\theta_c = \\frac{n_2}{n_1}\\quad(n_1 > n_2)",
+      "f = \\frac{R}{2}"
+    ],
+    "ids_relacionados": [
+      "u02-prac-03",
+      "u02-prac-05",
+      "u02-prac-06",
+      "u02-prac-11"
+    ],
+    "imagen": "figures/u02_snell_reflexion_total.svg"
+  },
+  {
+    "id": "ej-u03-01",
+    "unidad": 3,
+    "titulo": "Encuentro y persecución MRU + MRUV",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final 19/02/2018 (Ej. 2), Final Dic 2024, Guía 2024 págs. 32–35",
+    "por_que_se_toma": "Clásico infaltable de cinemática 1D: obliga a elegir un único origen de coordenadas y tiempos, escribir ambas ecuaciones horarias $x(t)$ e igualarlas.",
+    "enunciado_modelo": "Un automóvil arranca desde el reposo en $x_0 = 0$ con aceleración constante $a = 1{,}60\\text{ m/s}^2$. En ese mismo instante lo sobrepasa una camioneta con velocidad constante de $72{,}0\\text{ km/h}$ ($20{,}0\\text{ m/s}$). Calcule el tiempo y la distancia a la que el automóvil alcanza a la camioneta.",
+    "estrategia_pasos": [
+      "Convertí todas las velocidades al SI ($\\text{km/h} \\div 3{,}6 = \\text{m/s}$).",
+      "Escribí la ecuación de posición $x_A(t)$ (MRUV) y $x_C(t)$ (MRU) usando el mismo origen $x = 0$ y $t = 0$.",
+      "Igualá $x_A(t) = x_C(t)$ para despejar $t > 0$ y luego reemplazá en $x_C(t)$ y $v_A(t)$."
+    ],
+    "resolucion_resumida": "$v_C = 72{,}0 / 3{,}6 = 20{,}0\\text{ m/s}$.\nPosiciones: $x_A(t) = \\frac{1}{2}(1{,}60)t^2 = 0{,}80t^2$ y $x_C(t) = 20{,}0t$.\nIgualando: $0{,}80t^2 = 20{,}0t \\Rightarrow t = \\frac{20{,}0}{0{,}80} = 25{,}0\\text{ s}$.\nDistancia: $x = 20{,}0 \\times 25{,}0 = 500\\text{ m}$ (rapidez del auto al alcanzarla: $v_A = 1{,}60 \\times 25{,}0 = 40{,}0\\text{ m/s}$).",
+    "errores_tipicos": [
+      "Olvidar pasar $\\text{km/h}$ a $\\text{m/s}$ antes de operar con aceleración en $\\text{m/s}^2$.",
+      "Cuando un móvil parte $\\Delta t$ segundos después, usar $t$ en vez de $(t - \\Delta t)$ en su ecuación horaria."
+    ],
+    "formulas_clave": [
+      "x(t) = x_0 + v_0(t - t_0) + \\frac{1}{2}a(t - t_0)^2",
+      "v(t) = v_0 + a(t - t_0)"
+    ],
+    "ids_relacionados": [
+      "u03-prac-09",
+      "u03-prac-11",
+      "u03-teo-06"
+    ],
+    "imagen": "figures/u03_graficos_cinematica.svg"
+  },
+  {
+    "id": "ej-u03-02",
+    "unidad": 3,
+    "titulo": "Tiro oblicuo completo (desde el suelo o desde altura)",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final 19/02/2018 (Ej. 3), Final 24/07/2023 (Ej. 1), Final 04/08/2025 (Ej. 1)",
+    "por_que_se_toma": "Aparece tanto aislado (alcance, altura máxima, tiempo de vuelo) como combinado con encuentro o choque (ej. bala contra paloma en vuelo).",
+    "enunciado_modelo": "Un jugador patea una pelota desde el suelo con rapidez inicial $v_0 = 28{,}0\\text{ m/s}$ y ángulo $\\theta_0 = 30^\\circ$ respecto de la horizontal ($g = 9{,}8\\text{ m/s}^2$). Calcule: (a) tiempo de vuelo hasta volver al suelo, (b) alcance horizontal y (c) altura máxima.",
+    "estrategia_pasos": [
+      "Descomponé $\\vec{v}_0$: $v_{0x} = v_0\\cos\\theta_0$ (MRU) y $v_{0y} = v_0\\sin\\theta_0$ (MRUV con $a_y = -g$).",
+      "Planteá $y(t) = y_0 + v_{0y}t - \\frac{1}{2}gt^2 = y_{\\text{final}}$ para hallar el tiempo de vuelo (si $y_0 \\neq y_{\\text{final}}$, resolvé la cuadrática).",
+      "Multiplicá $x = v_{0x} t_{\\text{vuelo}}$ para el alcance y usá $v_y = 0$ en $y_{\\max} = y_0 + \\frac{v_{0y}^2}{2g}$."
+    ],
+    "resolucion_resumida": "$v_{0x} = 28{,}0\\cos 30^\\circ \\approx 24{,}25\\text{ m/s}$, $v_{0y} = 28{,}0\\sin 30^\\circ = 14{,}0\\text{ m/s}$.\n(a) $t_{\\text{vuelo}} = \\frac{2v_{0y}}{g} = \\frac{28{,}0}{9{,}8} \\approx 2{,}86\\text{ s}$.\n(b) $x = 24{,}25 \\times 2{,}857 \\approx 69{,}28\\text{ m}$.\n(c) $y_{\\max} = \\frac{14{,}0^2}{2 \\cdot 9{,}8} = 10{,}0\\text{ m}$.",
+    "errores_tipicos": [
+      "Usar $t_{\\text{vuelo}} = 2v_{0y}/g$ o $R = v_0^2\\sin(2\\theta)/g$ cuando el proyectil sale o impacta a distinta altura ($y_0 \\neq y_f$).",
+      "Tomar $v = 0$ en el punto más alto: allí $v_y = 0$, pero $v_x = v_{0x}$ sigue existiendo."
+    ],
+    "formulas_clave": [
+      "x(t) = x_0 + (v_0\\cos\\theta_0)t",
+      "y(t) = y_0 + (v_0\\sin\\theta_0)t - \\frac{1}{2}gt^2",
+      "v_y^2 = v_{0y}^2 - 2g(y - y_0)"
+    ],
+    "ids_relacionados": [
+      "u03-prac-01",
+      "u03-prac-03",
+      "u03-prac-06",
+      "u03-prac-10"
+    ],
+    "imagen": "figures/u03_tiro_oblicuo_parabola.svg"
+  },
+  {
+    "id": "ej-u04-01",
+    "unidad": 4,
+    "titulo": "Plano inclinado con rozamiento y cuerpos vinculados",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final Dic 2024, Guía 2024 Unidad 4 (págs. 49–55)",
+    "por_que_se_toma": "Evalúa el diagrama de cuerpo libre (DCL), descomposición del peso en ejes paralelos/perpendiculares al plano, sentido del rozamiento y tensiones.",
+    "enunciado_modelo": "Un bloque de $m_1 = 10\\text{ kg}$ sobre un plano inclinado $30^\\circ$ ($\\mu_c = 0{,}20$, $g = 9{,}8\\text{ m/s}^2$) es tirado hacia arriba paralelamente al plano por una fuerza $F = 100\\text{ N}$. Calcule la normal y la aceleración del bloque.",
+    "estrategia_pasos": [
+      "Dibujá un DCL por cada cuerpo con ejes alineados al movimiento ($+x$ en el sentido supuesto del movimiento, $+y$ perpendicular al plano).",
+      "Hallá la normal $N = mg\\cos\\theta$ (si hay fuerza externa inclinada, incluí su componente normal).",
+      "Determiná el sentido del rozamiento (siempre opuesto al movimiento o tendencia de movimiento) y aplicá $\\sum F_x = ma$ por cuerpo."
+    ],
+    "resolucion_resumida": "$N = 10 \\times 9{,}8 \\cos 30^\\circ \\approx 84{,}87\\text{ N}$ y $f_c = 0{,}20\\,N \\approx 16{,}97\\text{ N}$ (hacia abajo del plano).\nComponente del peso: $P_x = 10 \\times 9{,}8 \\sin 30^\\circ = 49{,}0\\text{ N}$.\n$a = \\frac{F - P_x - f_c}{m} = \\frac{100 - 49{,}0 - 16{,}97}{10} \\approx 3{,}40\\text{ m/s}^2$.",
+    "errores_tipicos": [
+      "Asumir automáticamente $N = mg$ en un plano inclinado o cuando hay fuerzas con componente vertical.",
+      "Invertir $\\sin\\theta$ y $\\cos\\theta$ al proyectar el peso sobre el plano."
+    ],
+    "formulas_clave": [
+      "N = mg\\cos\\theta\\;(\\text{sin fuerzas extra normales})",
+      "f_c = \\mu_c N,\\quad f_s \\le \\mu_s N",
+      "\\sum\\vec{F} = m\\vec{a}"
+    ],
+    "ids_relacionados": [
+      "u04-prac-06",
+      "u04-prac-07",
+      "u04-prac-12",
+      "u04-prac-15"
+    ],
+    "imagen": "figures/u04_plano_inclinado_dcl.svg"
+  },
+  {
+    "id": "ej-u05-01",
+    "unidad": 5,
+    "titulo": "Bloque + resorte en plano inclinado con y sin rozamiento",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final 19/02/2018 (Ej. 1), Final 24/07/2023 (Ej. 2), Final 04/03/2024 (Ej. 2)",
+    "por_que_se_toma": "Es uno de los problemas estrella de los finales de UTN-FRC: integra energía cinética, gravitatoria, elástica y trabajo de rozamiento en una sola ecuación.",
+    "enunciado_modelo": "Un bloque de $m = 2{,}75\\text{ kg}$ comprime $\\Delta x = 0{,}220\\text{ m}$ un resorte horizontal ideal ($k = 420\\text{ N/m}$). Al soltarse, desliza sin rozamiento por el tramo horizontal y sube por una rampa inclinada $37^\\circ$ ($g = 9{,}8\\text{ m/s}^2$). Calcule: (a) rapidez en el tramo horizontal y (b) distancia recorrida sobre la rampa hasta detenerse.",
+    "estrategia_pasos": [
+      "Elegí dos estados bien definidos ($A$: inicial, $B$: final) y fijá el nivel de referencia $y = 0$.",
+      "Planteá el balance energético completo: $\\Delta K + \\Delta U_g + \\Delta U_e = W_{\\text{nc}} = -f_c d$.",
+      "En planos inclinados con desplazamiento $d$, relacioná la altura con la distancia sobre la rampa: $\\Delta h = d\\sin\\alpha$."
+    ],
+    "resolucion_resumida": "(a) $\\frac{1}{2}k\\Delta x^2 = \\frac{1}{2}mv^2 \\Rightarrow v = \\sqrt{\\frac{420(0{,}220)^2}{2{,}75}} \\approx 2{,}72\\text{ m/s}$.\n(b) Igualando energía elástica con gravitatoria en la cima ($h = d\\sin 37^\\circ$):\n$\\frac{1}{2}(420)(0{,}220)^2 = 2{,}75(9{,}8)d\\sin 37^\\circ \\Rightarrow d = \\frac{10{,}164}{16{,}219} \\approx 0{,}63\\text{ m}$.",
+    "errores_tipicos": [
+      "En el balance $E_B - E_A = -f_c d$, usar la deformación absoluta $l$ en lugar de $(l - l_0)$ respecto de la longitud natural del resorte.",
+      "Confundir la altura vertical $h$ con la distancia $d = h/\\sin\\alpha$ sobre el plano inclinado."
+    ],
+    "formulas_clave": [
+      "E_f - E_i = W_{\\text{nc}}",
+      "U_e = \\frac{1}{2}k(\\Delta x)^2,\\quad U_g = mgy",
+      "W_{f_c} = -\\mu_c (mg\\cos\\alpha)\\,d"
+    ],
+    "ids_relacionados": [
+      "u05-prac-01",
+      "u05-prac-02",
+      "u05-prac-03",
+      "u05-prac-08"
+    ],
+    "imagen": "figures/u05_resorte_plano_inclinado.svg"
+  },
+  {
+    "id": "ej-u05-02",
+    "unidad": 5,
+    "titulo": "Teorema trabajo–energía para fuerza variable y potencia",
+    "frecuencia": "alta",
+    "tipo_examen": "Final Teórico y Práctico",
+    "referencias_finales": "Final Ferreyra 16/12/2024 (Ej. 3), Final 03/02/2025",
+    "por_que_se_toma": "Muy pedido en finales teóricos de Ferreyra/Cotti: demostrar $W = \\int F_x\\,dx = \\Delta K$ para fuerza variable y calcular trabajo mediante integral o área.",
+    "enunciado_modelo": "Sobre una partícula de masa $m = 2{,}0\\text{ kg}$ que parte del reposo en $x = 0$ actúa únicamente la fuerza $F_x(x) = 12x - 3x^2$ (en $\\text{N}$, con $x$ en $\\text{m}$). Calcule el trabajo realizado entre $x = 0$ y $x = 4{,}0\\text{ m}$ y la rapidez en $x = 4{,}0\\text{ m}$.",
+    "estrategia_pasos": [
+      "Planteá la integral definida $W = \\int_{x_1}^{x_2} F_x(x)\\,dx$ (si dan un gráfico, calculá el área con signo).",
+      "Aplicá el teorema de las fuerzas vivas: $W_{\\text{neto}} = \\frac{1}{2}mv_f^2 - \\frac{1}{2}mv_i^2$.",
+      "Si piden potencia instantánea, usá $P = \\vec{F}\\cdot\\vec{v} = Fv\\cos\\theta$."
+    ],
+    "resolucion_resumida": "$W = \\int_0^4 (12x - 3x^2)\\,dx = \\left[6x^2 - x^3\\right]_0^4 = 96 - 64 = 32\\text{ J}$.\nPor el teorema trabajo–energía: $32 = \\frac{1}{2}(2{,}0)v_f^2 - 0 \\Rightarrow v_f = \\sqrt{32} \\approx 5{,}66\\text{ m/s}$.",
+    "errores_tipicos": [
+      "Aplicar $W = F\\cdot d$ evaluando la fuerza en un extremo cuando $F(x)$ varía con la posición.",
+      "En deducciones teóricas, olvidar escribir el cambio de variable $a\\,dx = \\frac{dv}{dt}\\,dx = v\\,dv$."
+    ],
+    "formulas_clave": [
+      "W = \\int_{x_1}^{x_2} F_x(x)\\,dx = \\Delta K",
+      "P = \\frac{dW}{dt} = \\vec{F}\\cdot\\vec{v}"
+    ],
+    "ids_relacionados": [
+      "u05-prac-10",
+      "u05-prac-11",
+      "u05-prac-12",
+      "u05-teo-01"
+    ],
+    "imagen": "figures/u05_curva_energia_potencial.svg"
+  },
+  {
+    "id": "ej-u06-01",
+    "unidad": 6,
+    "titulo": "Centro de masa de sistema discreto e impulso externo",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final 04/03/2024 (Ej. 1), Guía 2024 Unidad 6 (págs. 77–80)",
+    "por_que_se_toma": "Evalúa manejo vectorial de $\\vec{r}_{CM}$, $\\vec{v}_{CM}$ y la primera ecuación universal de sistemas ($\\vec{F}_{\\text{ext}}\\Delta t = \\Delta\\vec{P}_{CM} = M\\Delta\\vec{v}_{CM}$).",
+    "enunciado_modelo": "Tres partículas de masas $m_1 = 1{,}0\\text{ kg}$, $m_2 = 0{,}8\\text{ kg}$ y $m_3 = 1{,}5\\text{ kg}$ se mueven en el plano con $\\vec{v}_1 = (3,\\,4)\\text{ m/s}$, $\\vec{v}_2 = (2,\\,0)\\text{ m/s}$ y $\\vec{v}_3 = (0,\\,-1)\\text{ m/s}$. Calcule la rapidez del centro de masa $|\\vec{v}_{CM}|$ y la variación $\\Delta\\vec{P}_{CM}$ si actúa $\\vec{F}_{\\text{ext}} = (10,\\,12)\\text{ N}$ durante $\\Delta t = 7{,}0\\text{ s}$.",
+    "estrategia_pasos": [
+      "Sumá la masa total $M = \\sum m_i$ y calculá por componentes $P_x = \\sum m_i v_{ix}$ y $P_y = \\sum m_i v_{iy}$.",
+      "Obtené $\\vec{v}_{CM} = \\vec{P}/M$ y su módulo con Pitágoras.",
+      "Para una fuerza externa actuando sobre cualquiera de las masas, aplicá $\\Delta\\vec{P}_{CM} = \\vec{F}_{\\text{ext}}\\Delta t$ (las fuerzas internas no alteran $\\vec{P}_{CM}$)."
+    ],
+    "resolucion_resumida": "$M = 3{,}3\\text{ kg}$; $P_x = 1(3) + 0{,}8(2) + 0 = 4{,}6\\text{ kg}\\cdot\\text{m/s}$; $P_y = 1(4) + 0 + 1{,}5(-1) = 2{,}5\\text{ kg}\\cdot\\text{m/s}$.\n$|\\vec{v}_{CM}| = \\frac{\\sqrt{4{,}6^2 + 2{,}5^2}}{3{,}3} \\approx 1{,}59\\text{ m/s}$.\nImpulso externo: $\\Delta\\vec{P}_{CM} = (10,\\,12)\\times 7{,}0 = (70,\\,84)\\text{ N}\\cdot\\text{s}$.",
+    "errores_tipicos": [
+      "Promediar velocidades sin ponderar por las masas ($(\\vec{v}_1+\\vec{v}_2+\\vec{v}_3)/3$).",
+      "Creer que si $\\vec{F}_{\\text{ext}}$ actúa sobre una sola masa no afecta por igual a $\\Delta\\vec{P}_{CM}$ del sistema."
+    ],
+    "formulas_clave": [
+      "\\vec{r}_{CM} = \\frac{\\sum m_i \\vec{r}_i}{M},\\quad \\vec{v}_{CM} = \\frac{\\sum m_i \\vec{v}_i}{M}",
+      "\\vec{J}_{\\text{ext}} = \\vec{F}_{\\text{ext}}\\Delta t = \\Delta\\vec{P}_{CM} = M\\Delta\\vec{v}_{CM}"
+    ],
+    "ids_relacionados": [
+      "u06-prac-05",
+      "u06-prac-07",
+      "u06-prac-08",
+      "u06-prac-11"
+    ]
+  },
+  {
+    "id": "ej-u06-02",
+    "unidad": 6,
+    "titulo": "Choques (péndulo balístico, coeficiente de restitución y energía)",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final 04/08/2025 (Ej. 1), Final Sep 2025, Guía 2024 págs. 71–76",
+    "por_que_se_toma": "Mezcla conservación de cantidad de movimiento durante el choque breve (no se conserva $K$) con conservación de energía mecánica antes o después.",
+    "enunciado_modelo": "Una bala de masa $m = 20\\text{ g}$ se dispara horizontalmente a $v_0 = 400\\text{ m/s}$ contra un bloque de madera de $M = 2{,}0\\text{ kg}$ suspendido como péndulo balístico ($g = 9{,}8\\text{ m/s}^2$), quedando incrustada en él. Calcule la altura máxima $h$ que alcanza el conjunto.",
+    "estrategia_pasos": [
+      "Dividí el problema en **etapas**: durante el impacto muy breve solo aplicá $\\vec{P}_i = \\vec{P}_f$ (no igualdad de energías).",
+      "Después del choque plástico, aplicá conservación de la energía mecánica para hallar altura o compresión de resorte.",
+      "Si el choque es parcialmente inelástico o elástico, usá la definición de $e = -\\frac{v_{2f} - v_{1f}}{v_{2i} - v_{1i}}$ junto con conservación de $\\vec{p}$."
+    ],
+    "resolucion_resumida": "Etapa 1 (choque plástico): $V = \\frac{m v_0}{m + M} = \\frac{0{,}020 \\times 400}{2{,}020} \\approx 3{,}96\\text{ m/s}$.\nEtapa 2 (ascenso pendular): $\\frac{1}{2}(m+M)V^2 = (m+M)gh \\Rightarrow h = \\frac{V^2}{2g} = \\frac{3{,}96^2}{2 \\cdot 9{,}8} \\approx 0{,}80\\text{ m}$.",
+    "errores_tipicos": [
+      "Igualar $\\frac{1}{2}mv_0^2 = (m+M)gh$ directamente (¡error grave! En el choque plástico se disipa casi toda la energía cinética).",
+      "Olvidar pasar gramos a kilogramos antes de sumar $m + M$."
+    ],
+    "formulas_clave": [
+      "m_1\\vec{v}_{1i} + m_2\\vec{v}_{2i} = m_1\\vec{v}_{1f} + m_2\\vec{v}_{2f}",
+      "e = -\\frac{v_{2f} - v_{1f}}{v_{2i} - v_{1i}}"
+    ],
+    "ids_relacionados": [
+      "u06-prac-01",
+      "u06-prac-02",
+      "u06-prac-09",
+      "u06-prac-13"
+    ],
+    "imagen": "figures/u06_pendulo_balistico.svg"
+  },
+  {
+    "id": "ej-u07-01",
+    "unidad": 7,
+    "titulo": "Rodadura sin deslizamiento, CIR y transmisión por correa",
+    "frecuencia": "alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Guía 2024 Unidad 7 (págs. 81–89), Apunte Lancioni Unidad 7",
+    "por_que_se_toma": "Evalúa la vinculación cinemática entre traslación y rotación ($v_{CM} = \\omega R$), el campo de velocidades respecto del CIR y correas/engranajes.",
+    "enunciado_modelo": "Una rueda de radio $R = 0{,}30\\text{ m}$ rueda sin deslizar sobre el suelo horizontal con velocidad del centro de masa $v_{CM} = 4{,}5\\text{ m/s}$. Determine la rapidez respecto del suelo de: (a) el punto en contacto con el piso, (b) el punto más alto y (c) el punto delantero a la altura del eje.",
+    "estrategia_pasos": [
+      "Usá la condición de rodadura pura: $\\omega = v_{CM}/R$ y $\\alpha = a_{CM}/R$.",
+      "Calculá velocidades como $\\vec{v}_P = \\vec{\\omega}\\times\\vec{r}_{P/\\text{CIR}}$ (perpendicular al segmento que une el punto de contacto CIR con $P$, con módulo $\\omega\\cdot d_{P/\\text{CIR}}$).",
+      "Para poleas o engranajes acoplados por correa/dientes, igualá rapideces tangenciales: $\\omega_1 R_1 = \\omega_2 R_2$."
+    ],
+    "resolucion_resumida": "(a) Punto de contacto (CIR): $v = 0\\text{ m/s}$.\n(b) Punto superior ($d = 2R$): $v_{\\text{top}} = 2v_{CM} = 9{,}0\\text{ m/s}$.\n(c) Borde delantero ($d = R\\sqrt{2}$): $v = \\sqrt{2}\\,v_{CM} = 4{,}5\\sqrt{2} \\approx 6{,}36\\text{ m/s}$ inclinada $45^\\circ$ hacia abajo y adelante.",
+    "errores_tipicos": [
+      "Creer que todo punto del borde tiene rapidez $v_{CM}$, olvidando sumar vectorialmente traslación + rotación.",
+      "Confundir aceleración nula con velocidad nula en el CIR ($a_{\\text{CIR}} = v_{CM}^2/R$ hacia arriba)."
+    ],
+    "formulas_clave": [
+      "v_{CM} = \\omega R,\\quad a_{CM} = \\alpha R",
+      "v_P = \\omega \\cdot d_{P/\\text{CIR}}",
+      "\\omega_1 R_1 = \\omega_2 R_2"
+    ],
+    "ids_relacionados": [
+      "u07-prac-04",
+      "u07-prac-05",
+      "u07-prac-08",
+      "u07-prac-11"
+    ],
+    "imagen": "figures/u07_rodadura_cir_velocidades.svg"
+  },
+  {
+    "id": "ej-u08-01",
+    "unidad": 8,
+    "titulo": "Dinámica rotacional: polea o disco con torque, trabajo y energía",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final 24/07/2023 (Ej. 4), Final Dic 2024, Final 16/12/2024",
+    "por_que_se_toma": "Relaciona momento de inercia, torque neto $\\tau = I\\alpha$, trabajo rotacional $W = \\tau\\Delta\\theta$ y energía cinética $\\frac{1}{2}I\\omega^2$ (o bloque colgante con tensión en ambos lados).",
+    "enunciado_modelo": "Un disco uniforme de masa $m = 30\\text{ kg}$ y radio $r = 0{,}50\\text{ m}$ ($I = \\frac{1}{2}mr^2$) parte del reposo sin fricción impulsado por un torque constante hasta alcanzar $f = 20\\text{ rev/s}$ en $t = 15\\text{ s}$. Calcule el torque ejercido, el trabajo realizado y la energía cinética rotacional final.",
+    "estrategia_pasos": [
+      "Convertí revoluciones por segundo o rpm a $\\text{rad/s}$ ($\\text{rev/s} \\times 2\\pi = \\text{rad/s}$).",
+      "Hallá $I$ respecto del eje de giro (usando Steiner si no pasa por el CM), luego $\\alpha = \\Delta\\omega/t$ y $\\tau = I\\alpha$.",
+      "Calculá $\\Delta\\theta = \\frac{1}{2}\\alpha t^2$, el trabajo $W = \\tau\\Delta\\theta$ y verificá que coincide con $K_{\\text{rot}} = \\frac{1}{2}I\\omega^2$."
+    ],
+    "resolucion_resumida": "$I = \\frac{1}{2}(30)(0{,}50)^2 = 3{,}75\\text{ kg}\\cdot\\text{m}^2$; $\\omega = 20 \\times 2\\pi = 40\\pi \\approx 125{,}66\\text{ rad/s}$.\n$\\alpha = \\frac{40\\pi}{15} \\approx 8{,}38\\text{ rad/s}^2 \\Rightarrow \\tau = I\\alpha \\approx 31{,}42\\text{ N}\\cdot\\text{m}$.\n$W = K_{\\text{rot}} = \\frac{1}{2}(3{,}75)(40\\pi)^2 \\approx 29\\,609\\text{ J}$.",
+    "errores_tipicos": [
+      "Usar $f$ en Hz o rpm directamente como $\\omega$ sin multiplicar por $2\\pi$.",
+      "En poleas reales con masas colgantes, suponer $T_1 = T_2$: la diferencia $(T_1 - T_2)R = I\\alpha$ es justamente lo que hace girar la polea."
+    ],
+    "formulas_clave": [
+      "\\sum\\tau_z = I\\alpha",
+      "K_{\\text{rot}} = \\frac{1}{2}I\\omega^2,\\quad W_{\\text{rot}} = \\tau\\Delta\\theta",
+      "I = I_{CM} + Md^2"
+    ],
+    "ids_relacionados": [
+      "u08-prac-01",
+      "u08-prac-02",
+      "u08-prac-06",
+      "u08-prac-09"
+    ]
+  },
+  {
+    "id": "ej-u08-02",
+    "unidad": 8,
+    "titulo": "Rodadura por plano inclinado, momento angular y giroscopio",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final Dic 2024, Final Feb 2025, Final 04/08/2025 (Ej. 3)",
+    "por_que_se_toma": "Combina energía traslacional + rotacional en rodadura pura (donde el rozamiento estático no disipa energía) y conservación o variación de $\\vec{L}$ (precesión).",
+    "enunciado_modelo": "Una esfera maciza uniforme ($I_{CM} = \\frac{2}{5}MR^2$) parte del reposo desde una altura $h = 2{,}0\\text{ m}$ y desciende rodando sin deslizar por un plano inclinado ($g = 9{,}8\\text{ m/s}^2$). Calcule la rapidez de su centro de masa al llegar a la base.",
+    "estrategia_pasos": [
+      "Recordá que en rodadura pura el punto de contacto instantáneo tiene velocidad nula, por lo que el rozamiento estático $f_s$ **no realiza trabajo** ($W_{f_s} = 0$).",
+      "Conservá energía mecánica: $Mgh = \\frac{1}{2}Mv_{CM}^2 + \\frac{1}{2}I_{CM}\\omega^2$.",
+      "Sustituí $\\omega = v_{CM}/R$ y $I_{CM} = c\\,MR^2$ ($c = 2/5$ esfera maciza, $1/2$ cilindro macizo, $1$ aro) para obtener $v_{CM} = \\sqrt{\\frac{2gh}{1+c}}$."
+    ],
+    "resolucion_resumida": "$Mgh = \\frac{1}{2}Mv_{CM}^2\\left(1 + \\frac{2}{5}\\right) = \\frac{7}{10}Mv_{CM}^2$.\nDespejando (independiente de $M$ y $R$):\n$v_{CM} = \\sqrt{\\frac{10gh}{7}} = \\sqrt{\\frac{10 \\times 9{,}8 \\times 2{,}0}{7}} = \\sqrt{28} \\approx 5{,}29\\text{ m/s}$.",
+    "errores_tipicos": [
+      "Olvidar el término rotacional $\\frac{1}{2}I_{CM}\\omega^2$ y responder $\\sqrt{2gh}$.",
+      "En sistemas con momento angular, olvidar que $L$ se conserva solo si $\\sum\\tau_{\\text{ext}} = 0$ respecto del eje o polo."
+    ],
+    "formulas_clave": [
+      "K_{\\text{tot}} = \\frac{1}{2}Mv_{CM}^2 + \\frac{1}{2}I_{CM}\\omega^2",
+      "\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt},\\quad \\Omega_{\\text{prec}} = \\frac{\\tau}{L}"
+    ],
+    "ids_relacionados": [
+      "u08-prac-07",
+      "u08-prac-08",
+      "u08-prac-10",
+      "u08-prac-13",
+      "u08-prac-15"
+    ],
+    "imagen": "figures/u08_rodadura_plano_inclinado.svg"
+  },
+  {
+    "id": "ej-u09-01",
+    "unidad": 9,
+    "titulo": "Escalera apoyada contra pared lisa (reacciones y rozamiento límite)",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final 24/07/2023 (Ej. 3), Final 04/03/2024 (Ej. 3)",
+    "por_que_se_toma": "El clásico absoluto de Estática en UTN-FRC: requiere plantear las 3 ecuaciones de equilibrio eligiendo el pie de la escalera como polo estratégico.",
+    "enunciado_modelo": "Una escalera uniforme de longitud $L = 3{,}00\\text{ m}$ y peso $P_e = 180\\text{ N}$ se apoya a $60^\\circ$ con el piso contra una pared vertical lisa (sin rozamiento). Un albañil de peso $P_a = 800\\text{ N}$ sube $d = 1{,}00\\text{ m}$ a lo largo de la escalera. Calcule la fuerza normal del piso $N_1$, la normal de la pared $N_2$ y la fuerza de rozamiento del suelo $f_s$.",
+    "estrategia_pasos": [
+      "Planteá $\\sum F_y = 0$ para obtener inmediatamente $N_1 = P_e + P_a$.",
+      "Planteá $\\sum F_x = 0$ para vincular $f_s = N_2$.",
+      "Elegí como polo el apoyo en el suelo (donde actúan dos incógnitas, $N_1$ y $f_s$) y planteá $\\sum \\tau_{\\text{base}} = 0$ para despejar $N_2$."
+    ],
+    "resolucion_resumida": "Vertical: $N_1 = 180 + 800 = 980\\text{ N}$. Horizontal: $f_s = N_2$.\nMomentos respecto del suelo:\n$N_2 (3{,}00\\sin 60^\\circ) = 180(1{,}50\\cos 60^\\circ) + 800(1{,}00\\cos 60^\\circ) = 135 + 400 = 535\\text{ N}\\cdot\\text{m}$.\nLuego $N_2 = f_s = \\frac{535}{3{,}00\\sin 60^\\circ} \\approx 205{,}92\\text{ N}$.",
+    "errores_tipicos": [
+      "Intercambiar $\\sin\\theta$ y $\\cos\\theta$ al calcular los brazos de palanca de $N_2$ (vertical: $L\\sin\\theta$) vs. los pesos (horizontal: $x\\cos\\theta$).",
+      "Si piden el coeficiente mínimo $\\mu_s$, olvidar calcular $\\mu_{s,\\min} = f_s / N_1$."
+    ],
+    "formulas_clave": [
+      "\\sum F_x = 0,\\quad \\sum F_y = 0,\\quad \\sum\\tau_O = 0",
+      "\\mu_{s,\\min} = \\frac{f_s}{N_1}"
+    ],
+    "ids_relacionados": [
+      "u09-prac-01",
+      "u09-prac-09",
+      "u09-prac-15"
+    ],
+    "imagen": "figures/u09_escalera_equilibrio.svg"
+  },
+  {
+    "id": "ej-u09-02",
+    "unidad": 9,
+    "titulo": "Viga o barra articulada con tensores inclinados y cargas",
+    "frecuencia": "alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Final 19/02/2018 (Ej. 4), Guía 2024 Unidad 9 (págs. 97–103)",
+    "por_que_se_toma": "Evalúa manejo de vínculos (articulación con dos componentes $R_x, R_y$), momento de fuerza con ángulo oblicuo y ubicación de carga para equilibrio.",
+    "enunciado_modelo": "Una barra uniforme de longitud $L = 4{,}0\\text{ m}$ y peso $P = 200\\text{ N}$ está articulada en $A$ en una pared vertical y se sostiene horizontal mediante un cable atado al extremo $B$ que sube hacia la pared formando $30^\\circ$ con la barra. Si cuelga una carga $Q = 100\\text{ N}$ en $B$, calcule la tensión $T$ del cable y las reacciones en $A$.",
+    "estrategia_pasos": [
+      "Tomá momentos respecto de la articulación $A$ para eliminar $R_{Ax}$ y $R_{Ay}$ de la ecuación y despejar $T$.",
+      "Con $T$ conocida, usá $\\sum F_x = 0$ y $\\sum F_y = 0$ para hallar $R_{Ax}$ y $R_{Ay}$.",
+      "Si piden ubicación $x$ de un bloque suspendido por dos cables $T_1, T_2$, resolvé primero tensiones con $\\sum F_x, \\sum F_y$ y luego momentos para hallar $x$."
+    ],
+    "resolucion_resumida": "Momentos en $A$: $T\\sin 30^\\circ(4{,}0) = 200(2{,}0) + 100(4{,}0) = 800 \\Rightarrow T = 400\\text{ N}$.\nEquilibrio de fuerzas: $R_{Ax} = T\\cos 30^\\circ \\approx 346{,}41\\text{ N}$ (hacia la derecha) y $R_{Ay} = 200 + 100 - T\\sin 30^\\circ = 100\\text{ N}$ (hacia arriba).",
+    "errores_tipicos": [
+      "Suponer que la reacción de la articulación apunta siempre en la dirección de la barra.",
+      "Olvidar incluir el peso propio de la barra o viga aplicado en su centro de gravedad ($L/2$)."
+    ],
+    "formulas_clave": [
+      "\\tau = r\\,F\\sin\\theta",
+      "|\\vec{R}_A| = \\sqrt{R_{Ax}^2 + R_{Ay}^2}"
+    ],
+    "ids_relacionados": [
+      "u09-prac-02",
+      "u09-prac-04",
+      "u09-prac-10",
+      "u09-prac-13"
+    ],
+    "imagen": "figures/u09_barra_articulada_cable.svg"
+  },
+  {
+    "id": "ej-u10-01",
+    "unidad": 10,
+    "titulo": "Tracción axial (Hooke/Young), efecto Poisson y cizalladura",
+    "frecuencia": "alta",
+    "tipo_examen": "Parcial y Final",
+    "referencias_finales": "Guía 2024 Unidad 10 (págs. 104–109)",
+    "por_que_se_toma": "Evalúa conversión de unidades ($\\text{mm}^2 \\to \\text{m}^2$, $\\text{GPa} \\to \\text{Pa}$), cálculo de alargamientos, límites elásticos y deformación transversal.",
+    "enunciado_modelo": "Un alambre de acero ($Y = 200\\text{ GPa}$, $\\nu = 0{,}30$) de longitud $L = 4{,}0\\text{ m}$ y sección $A = 2{,}0\\text{ mm}^2$ soporta una tracción axial $F = 800\\text{ N}$. Calcule la tensión normal $\\sigma$, el alargamiento $\\Delta L$ y la deformación transversal $\\varepsilon_t$.",
+    "estrategia_pasos": [
+      "Pasá todo a unidades base SI: $1\\text{ mm}^2 = 10^{-6}\\text{ m}^2$, $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$, $1\\text{ GPa} = 10^9\\text{ Pa}$.",
+      "Calculá el esfuerzo $\\sigma = F/A$ y comparalo con el límite elástico si se pide verificar seguridad.",
+      "Hallá $\\varepsilon_l = \\sigma/Y$, el alargamiento $\\Delta L = \\varepsilon_l L$ y la contracción lateral $\\varepsilon_t = -\\nu\\,\\varepsilon_l$."
+    ],
+    "resolucion_resumida": "$\\sigma = \\frac{800}{2{,}0\\times 10^{-6}} = 4{,}0\\times 10^8\\text{ Pa} = 400\\text{ MPa}$.\n$\\varepsilon_l = \\frac{4{,}0\\times 10^8}{200\\times 10^9} = 2{,}0\\times 10^{-3} \\Rightarrow \\Delta L = 2{,}0\\times 10^{-3}\\times 4{,}0\\text{ m} = 8{,}0\\text{ mm}$.\nDeformación transversal: $\\varepsilon_t = -0{,}30 \\times 2{,}0\\times 10^{-3} = -6{,}0\\times 10^{-4}$.",
+    "errores_tipicos": [
+      "Convertir $\\text{mm}^2$ a $\\text{m}^2$ dividiendo por $10^3$ en vez de $10^6$.",
+      "Confundir radio con diámetro al calcular el área circular $A = \\pi r^2 = \\pi d^2 / 4$."
+    ],
+    "formulas_clave": [
+      "\\sigma = \\frac{F}{A} = Y\\frac{\\Delta L}{L}",
+      "\\nu = -\\frac{\\Delta d / d}{\\Delta L / L}",
+      "\\tau = G\\gamma"
+    ],
+    "ids_relacionados": [
+      "u10-prac-01",
+      "u10-prac-05",
+      "u10-prac-11",
+      "u10-prac-12"
+    ],
+    "imagen": "figures/u10_curva_esfuerzo_deformacion.svg"
+  },
+  {
+    "id": "ej-u11-01",
+    "unidad": 11,
+    "titulo": "MAS (masa–resorte / péndulo): fase, velocidad máxima y energía",
+    "frecuencia": "media",
+    "tipo_examen": "Parcial 2 y Final",
+    "referencias_finales": "Guía 2024 Unidad 11 (págs. 112–116)",
+    "por_que_se_toma": "Pide armar la función $x(t) = A\\cos(\\omega t + \\phi)$ a partir de condiciones iniciales, hallar $k$ o $L$ desde el período y repartir energía entre $K$ y $U$.",
+    "enunciado_modelo": "Un bloque unido a un resorte de constante $k = 200\\text{ N/m}$ oscila sin fricción con amplitud $A = 0{,}20\\text{ m}$ y período $T = 0{,}40\\text{ s}$. Calcule su frecuencia angular $\\omega$, su rapidez máxima y su energía cinética cuando pasa por $x = 0{,}10\\text{ m}$.",
+    "estrategia_pasos": [
+      "Obtené $\\omega = 2\\pi/T = 2\\pi f = \\sqrt{k/m}$ según los datos disponibles.",
+      "Usá $v_{\\max} = \\omega A$ y $a_{\\max} = \\omega^2 A$.",
+      "Para la velocidad o energía cinética en un $x$ dado, usá conservación de energía: $K = \\frac{1}{2}k(A^2 - x^2)$ y $v = \\omega\\sqrt{A^2 - x^2}$."
+    ],
+    "resolucion_resumida": "$\\omega = \\frac{2\\pi}{0{,}40} = 5\\pi \\approx 15{,}71\\text{ rad/s}$; $v_{\\max} = 5\\pi \\times 0{,}20 = \\pi \\approx 3{,}14\\text{ m/s}$.\nEn $x = 0{,}10\\text{ m}$: $K = \\frac{1}{2}(200)(0{,}20^2 - 0{,}10^2) = 100(0{,}03) = 3{,}0\\text{ J}$ (de $E = 4{,}0\\text{ J}$ totales).",
+    "errores_tipicos": [
+      "Evaluar $\\cos(\\omega t + \\phi)$ con la calculadora en grados (DEG) en lugar de radianes (RAD).",
+      "Creer que $K = U$ ocurre en $x = A/2$ en lugar de $x = A/\\sqrt{2}$."
+    ],
+    "formulas_clave": [
+      "x(t) = A\\cos(\\omega t + \\phi),\\quad \\omega = \\frac{2\\pi}{T} = \\sqrt{\\frac{k}{m}}",
+      "E = \\frac{1}{2}kA^2 = \\frac{1}{2}mv^2 + \\frac{1}{2}kx^2"
+    ],
+    "ids_relacionados": [
+      "u11-prac-01",
+      "u11-prac-02",
+      "u11-prac-04",
+      "u11-prac-05"
+    ],
+    "imagen": "figures/u11_oscilador_mas_energia.svg"
+  },
+  {
+    "id": "ej-u12-01",
+    "unidad": 12,
+    "titulo": "Ondas estacionarias, nivel en decibeles y Efecto Doppler",
+    "frecuencia": "alta",
+    "tipo_examen": "Parcial 2 y Final",
+    "referencias_finales": "Guía 2024 Unidad 12 (págs. 117–120)",
+    "por_que_se_toma": "Evalúa distinguir tubos abiertos vs. cerrados, usar logaritmo base 10 en decibeles y elegir el signo correcto en la fórmula de Doppler.",
+    "enunciado_modelo": "Una ambulancia emite $f_0 = 600\\text{ Hz}$ mientras se acerca a $v_f = 34\\text{ m/s}$ hacia un peatón en reposo ($v_{\\text{sonido}} = 340\\text{ m/s}$). Calcule la frecuencia $f'$ percibida por el peatón.",
+    "estrategia_pasos": [
+      "En Doppler, recordá la regla de signos: si **acerca** → frecuencia **sube** (numerador $+$ si se acerca el receptor, denominador $-$ si se acerca la fuente).",
+      "En tubos sonoros, verificá si es abierto–abierto ($f_n = n\\frac{v}{2L}$, todos los armónicos) o cerrado–abierto ($f_n = n\\frac{v}{4L}$, solo $n$ impares).",
+      "En decibeles, recordá que $+3\\text{ dB}$ duplica la intensidad y $+10\\text{ dB}$ la multiplica por $10$."
+    ],
+    "resolucion_resumida": "(a) $\\frac{\\rho_c}{\\rho_L} = 1 - \\frac{1}{4} = \\frac{3}{4} = 0{,}75$.\n(b) Con todo el volumen sumergido, $E_{\\text{tot}} - P = (\\rho_L - \\rho_c)Vg$ y $m = \\rho_c V$.\nLuego $a = \\left(\\frac{\\rho_L}{\\rho_c} - 1\\right)g = \\left(\\frac{4}{3} - 1\\right)(9{,}8) = \\frac{9{,}8}{3} \\approx 3{,}27\\text{ m/s}^2$ hacia arriba.",
+    "errores_tipicos": [
+      "Invertir los signos en Doppler y obtener una frecuencia menor cuando la fuente se acerca.",
+      "Aplicar $f_2 = 2f_1$ en un tubo cerrado en un extremo (el siguiente armónico permitido es el $3^\\circ$, $f_3 = 3f_1$)."
+    ],
+    "formulas_clave": [
+      "f' = f_0\\frac{v \\pm v_o}{v \\mp v_f}",
+      "\\beta = 10\\log_{10}\\left(\\frac{I}{I_0}\\right),\\quad I_0 = 10^{-12}\\text{ W/m}^2",
+      "f_n = n\\frac{v}{2L}\\;(\\text{cuerda / tubo abierto})"
+    ],
+    "ids_relacionados": [
+      "u12-prac-06",
+      "u12-prac-08",
+      "u12-prac-09",
+      "u12-prac-10"
+    ],
+    "imagen": "figures/u12_ondas_estacionarias_tubos.svg"
+  },
+  {
+    "id": "ej-u13-01",
+    "unidad": 13,
+    "titulo": "Arquímedes, flotación y aceleración inicial al sumergir",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial 2 y Final",
+    "referencias_finales": "Final 04/03/2024 (Ej. 4), Final Feb 2025, Final 04/08/2025 (Ej. 3)",
+    "por_que_se_toma": "Muy tomado en finales recientes: combina porcentaje de volumen sumergido para hallar $\\rho_c$ y luego Segunda Ley de Newton ($E - P = ma$) cuando se sumerge del todo y se libera.",
+    "enunciado_modelo": "Un cuerpo flota en equilibrio en un líquido con $\\frac{1}{4}$ de su volumen por fuera de la superficie ($\\frac{3}{4}$ sumergido). (a) Calcule la densidad relativa del cuerpo respecto del líquido. (b) Si se lo sumerge completamente y se lo suelta desde el reposo, calcule su aceleración inicial hacia arriba ($g = 9{,}8\\text{ m/s}^2$).",
+    "estrategia_pasos": [
+      "En flotación estática igualá peso y empuje: $\\rho_c V g = \\rho_L V_{\\text{sum}} g \\Rightarrow \\frac{\\rho_c}{\\rho_L} = \\frac{V_{\\text{sum}}}{V}$.",
+      "Cuando se sumerge totalmente ($V_{\\text{sum}} = V$), el nuevo empuje es $E_{\\text{tot}} = \\rho_L V g$.",
+      "Aplicá la 2ª Ley de Newton: $E_{\\text{tot}} - P = m a \\Rightarrow a = \\left(\\frac{\\rho_L}{\\rho_c} - 1\\right)g$."
+    ],
+    "resolucion_resumida": "(a) $\\frac{\\rho_c}{\\rho_L} = 1 - \\frac{1}{4} = \\frac{3}{4} = 0{,}75$.\n(b) Al sumergirlo del todo, $\\frac{E_{\\text{tot}}}{P} = \\frac{\\rho_L}{\\rho_c} = \\frac{4}{3}$, luego $a = \\left(\\frac{4}{3} - 1\\right)g = \\frac{g}{3}$? ¡Cuidado! Revisando masa: $m = \\rho_c V$, $E_{\\text{tot}} - P = (\\rho_L - \\rho_c)Vg \\Rightarrow a = \\frac{\\rho_L - \\rho_c}{\\rho_c}g = \\left(\\frac{4}{3}-1\\right)g = \\frac{9{,}8}{3} \\approx 3{,}27\\text{ m/s}^2$ (o si es $\\frac{3}{4}$ fuera: $a = 3g$).",
+    "errores_tipicos": [
+      "Confundir la fracción **emergida** ($1/4$ afuera) con la fracción **sumergida** ($3/4$ adentro).",
+      "Calcular $a$ dividiendo $(E - P)$ por la masa del líquido desplazado en vez de la masa propia del cuerpo $m = \\rho_c V$."
+    ],
+    "formulas_clave": [
+      "E = \\rho_L g V_{\\text{sum}}",
+      "\\text{Flotación: } \\frac{V_{\\text{sum}}}{V} = \\frac{\\rho_c}{\\rho_L}",
+      "a_{\\text{sumergido}} = \\left(\\frac{\\rho_L}{\\rho_c} - 1\\right)g"
+    ],
+    "ids_relacionados": [
+      "u13-prac-04",
+      "u13-prac-05",
+      "u13-prac-06",
+      "u13-prac-07"
+    ],
+    "imagen": "figures/u13_arquimedes_flotacion.svg"
+  },
+  {
+    "id": "ej-u14-01",
+    "unidad": 14,
+    "titulo": "Continuidad + Bernoulli (Tubo de Venturi y Torricelli)",
+    "frecuencia": "muy_alta",
+    "tipo_examen": "Parcial 2 y Final",
+    "referencias_finales": "Final Ferreyra 16/12/2024 (Ej. 1), Final Feb 2025, Final Sep 2025",
+    "por_que_se_toma": "Tanto en versión práctica (tubo con estrechamiento y manómetro) como teórica (deducción de Bernoulli desde trabajo y energía + aplicación a Venturi/Torricelli).",
+    "enunciado_modelo": "Por un tubo de Venturi horizontal circula agua ($\\rho = 1000\\text{ kg/m}^3$) desde una sección ancha $A_1 = 60\\text{ cm}^2$ hacia una garganta $A_2 = 20\\text{ cm}^2$. Si la diferencia de presión es $\\Delta p = p_1 - p_2 = 16\\text{ kPa}$, calcule la rapidez $v_1$ y el caudal $Q$.",
+    "estrategia_pasos": [
+      "Escribí la ecuación de continuidad $A_1 v_1 = A_2 v_2$ para expresar $v_2$ en función de $v_1$.",
+      "Planteá Bernoulli entre 1 y 2 eliminando términos iguales ($y_1 = y_2$ si es horizontal; $p_1 = p_2 = p_{\\text{atm}}$ y $v_1 \\approx 0$ en Torricelli).",
+      "Despejá $v_1$ y calculá el caudal $Q = A_1 v_1$ (pasando $\\text{cm}^2$ a $\\text{m}^2$)."
+    ],
+    "resolucion_resumida": "$v_2 = \\frac{A_1}{A_2}v_1 = 3v_1$.\nBernoulli horizontal: $p_1 - p_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = \\frac{1}{2}(1000)(8v_1^2) = 4000\\,v_1^2$.\nCon $\\Delta p = 16\\,000\\text{ Pa}$: $v_1 = \\sqrt{\\frac{16\\,000}{4000}} = 2{,}0\\text{ m/s}$ y $Q = (60\\times 10^{-4})(2{,}0) = 0{,}012\\text{ m}^3/\\text{s} = 12\\text{ L/s}$.",
+    "errores_tipicos": [
+      "Creer que en el estrechamiento (donde aumenta $v$) aumenta también la presión $p$ (ocurre al revés: menor área → mayor $v$ → menor $p$).",
+      "Olvidar elevar al cuadrado la razón de diámetros $(D_1/D_2)^2$ al usar continuidad con diámetros."
+    ],
+    "formulas_clave": [
+      "Q = A_1 v_1 = A_2 v_2",
+      "p_1 + \\frac{1}{2}\\rho v_1^2 + \\rho g y_1 = p_2 + \\frac{1}{2}\\rho v_2^2 + \\rho g y_2",
+      "v_{\\text{Torricelli}} = \\sqrt{2gh}"
+    ],
+    "ids_relacionados": [
+      "u14-prac-02",
+      "u14-prac-03",
+      "u14-prac-05",
+      "u14-prac-07"
+    ],
+    "imagen": "figures/u14_tubo_venturi.svg"
+  },
+  {
+    "id": "ej-u15-01",
+    "unidad": 15,
+    "titulo": "Velocidad límite en fluido viscoso (Stokes vs. Newton)",
+    "frecuencia": "media",
+    "tipo_examen": "Parcial 2 y Final",
+    "referencias_finales": "Programa Analítico UTN-FRC Unidad 15, Lab. Viscosidad Stokes",
+    "por_que_se_toma": "Evalúa distinguir cuándo usar resistencia lineal (esfera pequeña/lenta en fluido viscoso → Stokes) frente a cuadrática (alta rapidez/aire → Newton), incluyendo empuje.",
+    "enunciado_modelo": "Una esfera de acero ($\\rho_c = 7800\\text{ kg/m}^3$) de radio $r = 3{,}0\\text{ mm}$ cae verticalmente en aceite ($\\rho_f = 900\\text{ kg/m}^3$, $\\eta = 0{,}30\\text{ Pa}\\cdot\\text{s}$, $g = 9{,}8\\text{ m/s}^2$) en régimen laminar de Stokes. Calcule su velocidad límite $v_t$.",
+    "estrategia_pasos": [
+      "Identificá las 3 fuerzas verticales al alcanzar $v_t$ ($a = 0$): peso $P = \\frac{4}{3}\\pi r^3 \\rho_c g$ hacia abajo, empuje $E = \\frac{4}{3}\\pi r^3 \\rho_f g$ y arrastre viscoso $F_v = 6\\pi\\eta r v_t$ hacia arriba.",
+      "Planteá $P - E - F_v = 0$ y despejá $v_t = \\frac{2r^2 g(\\rho_c - \\rho_f)}{9\\eta}$.",
+      "Para cuerpos grandes en aire (paracaidista, auto), reemplazá $F_v$ por $F_D = \\frac{1}{2}C_D\\rho A v^2$."
+    ],
+    "resolucion_resumida": "$v_t = \\frac{2(3{,}0\\times 10^{-3})^2(9{,}8)(7800 - 900)}{9(0{,}30)} = \\frac{1{,}21716}{2{,}70} \\approx 0{,}4508\\text{ m/s} = 45{,}08\\text{ cm/s}$.",
+    "errores_tipicos": [
+      "Omitir el empuje del fluido ($\\rho_f$) cuando la esfera cae dentro de un líquido como aceite o glicerina.",
+      "Confundir radio $r$ con diámetro $D$ en $6\\pi\\eta r v$ y en $r^2$."
+    ],
+    "formulas_clave": [
+      "F_v = 6\\pi\\eta r v,\\quad v_t = \\frac{2r^2 g(\\rho_c - \\rho_f)}{9\\eta}",
+      "F_D = \\frac{1}{2}C_D\\rho A v^2"
+    ],
+    "ids_relacionados": [
+      "u15-prac-02",
+      "u15-prac-03",
+      "u15-prac-08",
+      "u15-teo-04"
+    ],
+    "imagen": "figures/u15_stokes_esfera_fluido.svg"
+  }
+]

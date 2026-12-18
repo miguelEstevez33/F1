@@ -411,7 +411,8 @@
     "explicacion": "$v_t = \\frac{2(3{,}0\\times 10^{-3})^2(9{,}8)(7800 - 900)}{9(0{,}30)} = \\frac{1{,}21716}{2{,}70} \\approx 0{,}4508\\text{ m/s} = 45{,}08\\text{ cm/s}$.",
     "fuente": "Sears-Zemansky 12ª ed., Cap. 14; Apunte Cátedra Unidad 15",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u15_stokes_esfera_fluido.svg"
   },
   {
     "id": "u15-prac-03",
@@ -428,7 +429,8 @@
     "explicacion": "$\\eta = \\frac{2(2{,}0\\times 10^{-3})^2(9{,}8)(2500 - 850)}{9(0{,}040)} = \\frac{0{,}12936}{0{,}36} \\approx 0{,}359\\text{ Pa}\\cdot\\text{s}$.",
     "fuente": "Experiencia de Laboratorio Stokes UTN-FRC; Unidad 15",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u15_stokes_esfera_fluido.svg"
   },
   {
     "id": "u15-prac-04",

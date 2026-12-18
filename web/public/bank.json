@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T16:26:56.327310+00:00",
+  "generated_at": "2026-12-18T17:12:31.194208+00:00",
   "syllabus": [
     {
       "unidad": 1,
@@ -724,6 +724,44 @@
       "editada_manualmente": false
     },
     {
+      "id": "u01-teo-16",
+      "unidad": 1,
+      "tema": "Mediciones y errores",
+      "tipo": "teorica",
+      "enunciado": "En un calibre (pie de rey) cuya regla fija está graduada cada $1\\text{ mm}$ y cuyo nonio divide $19\\text{ mm}$ en $20$ partes iguales, ¿cuál es su **apreciación** (menor lectura directa)?",
+      "opciones": [
+        "$0{,}50\\text{ mm}$.",
+        "$0{,}05\\text{ mm}$.",
+        "$0{,}10\\text{ mm}$.",
+        "$0{,}02\\text{ mm}$."
+      ],
+      "correcta": 1,
+      "pista": "Dividí la menor división de la regla fija ($1\\text{ mm}$) por el número de divisiones del nonio ($N = 20$).",
+      "explicacion": "La apreciación de un calibre con nonio de $N$ divisiones se calcula como $A = \\frac{d_{\\min}}{N} = \\frac{1\\text{ mm}}{20} = 0{,}05\\text{ mm}$.",
+      "fuente": "Nueva Guía de Física I-2024, Unidad 1; Laboratorio Física I UTN-FRC",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u01-teo-17",
+      "unidad": 1,
+      "tema": "Mediciones y errores",
+      "tipo": "teorica",
+      "enunciado": "Dentro del método científico en Física, ¿qué distingue a una **hipótesis científica** de una **ley física**?",
+      "opciones": [
+        "Una hipótesis es una conjetura tentativa que debe ser contrastable y falsable experimentalmente; una ley resume una regularidad comprobada repetidamente.",
+        "Una hipótesis siempre se expresa sin ecuaciones y una ley jamás admite límites de validez.",
+        "Una ley física se aprueba por votación académica sin experimentos.",
+        "Una hipótesis no puede ser refutada aunque contradiga los datos experimentales."
+      ],
+      "correcta": 0,
+      "pista": "Pensá en el rol de la experimentación y la falsabilidad entre una propuesta inicial y una regularidad validada.",
+      "explicacion": "En el método científico, una **hipótesis** es una explicación o predicción tentativa sujeta a prueba empírica (falsable). Una **ley física** describe una relación o regularidad cuantitativa verificada reiteradamente dentro de cierto dominio de validez.",
+      "fuente": "Programa Analítico UTN-FRC Unidad 1; Sears-Zemansky 12ª ed., Cap. 1",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
       "id": "u02-teo-01",
       "unidad": 2,
       "tema": "Óptica geométrica",
@@ -849,7 +887,8 @@
       "explicacion": "Como la imagen sobre la pantalla es real e invertida y 4 veces mayor, el aumento es $M = -\\frac{q}{p} = -4 \\implies q = 4p$.\nLa distancia total entre objeto y pantalla es $p + q = 6{,}0\\text{ m} \\implies 5p = 6{,}0 \\implies p = 1{,}2\\text{ m}$ y $q = 4{,}8\\text{ m}$.\nUsando la ecuación de lentes delgadas:\n$\\frac{1}{f} = \\frac{1}{1{,}2} + \\frac{1}{4{,}8} = \\frac{5}{4{,}8} \\implies f = 0{,}96\\text{ m}$.",
       "fuente": "Examen Final Física I UTN-FRC, Tema 1B (Data/Finales/Copia de F.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u02_lente_convergente_rayos.svg"
     },
     {
       "id": "u02-prac-03",
@@ -1251,6 +1290,187 @@
       "editada_manualmente": false
     },
     {
+      "id": "u02-teo-16",
+      "unidad": 2,
+      "tema": "Óptica geométrica",
+      "tipo": "teorica",
+      "enunciado": "¿Bajo qué condición física resulta válido el **modelo de rayos** de la Óptica Geométrica al atravesar una abertura u obstáculo de tamaño característico $d$ con luz de longitud de onda $\\lambda$?",
+      "opciones": [
+        "Cuando la longitud de onda es mucho mayor que el obstáculo ($\\lambda \\gg d$).",
+        "Únicamente cuando la luz viaja en el vacío sin presencia de lentes ni espejos.",
+        "Cuando la longitud de onda es mucho menor que las dimensiones de los objetos y aberturas ($\\lambda \\ll d$), pudiendo despreciarse la difracción.",
+        "Solo cuando la frecuencia de la luz es menor que la del infrarrojo."
+      ],
+      "correcta": 2,
+      "pista": "Recordá qué ocurre cuando $\\lambda$ se vuelve comparable con el ancho de una rendija.",
+      "explicacion": "La aproximación geométrica de rayos rectilíneos es válida cuando $\\lambda \\ll d$. Si el tamaño de aberturas u obstáculos es comparable a $\\lambda$, cobran importancia los fenómenos ondulatorios de difracción e interferencia.",
+      "fuente": "Apunte Lancioni Unidad 2 (Parte 1, pág. 2); Sears-Zemansky 12ª ed., Cap. 33",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u02-teo-17",
+      "unidad": 2,
+      "tema": "Óptica geométrica",
+      "tipo": "teorica",
+      "enunciado": "¿Cómo lograron **Roemer** (observando la luna Io de Júpiter) y **Fizeau** (mediante una rueda dentada giratoria) demostrar que la rapidez de la luz es finita?",
+      "opciones": [
+        "Midiendo el ángulo crítico de un prisma de diamante.",
+        "Calculando el retraso temporal de eventos luminosos al variar la distancia recorrida (órbita terrestre en Roemer; ida y vuelta hasta un espejo lejano en Fizeau).",
+        "Observando la desviación de la luz blanca en gotas de lluvia.",
+        "Midiendo el empuje de la luz solar sobre un péndulo de torsión."
+      ],
+      "correcta": 1,
+      "pista": "Recordá que Galileo fracasó por usar distancias cortas, mientras Roemer usó escala astronómica y Fizeau un obturador mecánico rápido.",
+      "explicacion": "Roemer (1676) advirtió retrasos en los eclipses de Io cuando la Tierra se alejaba de Júpiter; Fizeau (1849) moduló un haz con una rueda dentada reflejándolo en un espejo a $8{,}6\\text{ km}$, obteniendo $c \\approx 3{,}1\\times 10^8\\text{ m/s}$.",
+      "fuente": "Apunte Lancioni Unidad 2 (Parte 1, págs. 2-3); Serway 7ª ed., Cap. 35",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u02-teo-18",
+      "unidad": 2,
+      "tema": "Óptica geométrica",
+      "tipo": "teorica",
+      "enunciado": "¿Cuál es la diferencia física entre la **reflexión especular** (en un espejo liso) y la **reflexión difusa** (en una hoja de papel)?",
+      "opciones": [
+        "En la reflexión difusa no se cumple la ley $\\theta_i = \\theta_r$.",
+        "La reflexión difusa solo ocurre para rayos infrarrojos.",
+        "En la reflexión especular toda la energía se absorbe y no se refleja.",
+        "En ambas se cumple $\\theta_i = \\theta_r$ localmente, pero en la superficie rugosa las normales microscópicas apuntan en distintas direcciones dispersando los rayos."
+      ],
+      "correcta": 3,
+      "pista": "Pensá cómo cambia la normal local a escala microscópica entre un vidrio pulido y un papel.",
+      "explicacion": "La ley de reflexión $\\theta_i = \\theta_r$ rige en cada punto de contacto. En una superficie lisa las normales son paralelas y un haz paralelo sigue paralelo (especular); en una rugosa las micro-normales varían al azar y los rayos reflejados salen en múltiples direcciones (difusa).",
+      "fuente": "Apunte Lancioni Unidad 2 (Parte 1, pág. 4); Sears-Zemansky 12ª ed., Cap. 33",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u02-teo-19",
+      "unidad": 2,
+      "tema": "Óptica geométrica",
+      "tipo": "teorica",
+      "enunciado": "En un ojo con **hipermetropía**, los rayos provenientes de un objeto cercano convergen detrás de la retina cuando el cristalino no logra acomodar lo suficiente. ¿Con qué tipo de lente se corrige?",
+      "opciones": [
+        "Con una lente convergente ($f > 0$, potencia positiva).",
+        "Con una lente divergente ($f < 0$, potencia negativa).",
+        "Con un espejo plano colocado delante del ojo.",
+        "Con un prisma dispersivo de vidrio flint."
+      ],
+      "correcta": 0,
+      "pista": "Si al ojo le falta poder de convergencia para enfocar de cerca, necesitás sumar convergencia.",
+      "explicacion": "La hipermetropía se corrige agregando convergencia con una **lente convergente** (potencia positiva en dioptrías), adelantando la imagen hasta formarla exactamente sobre la retina.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.6); Serway 7ª ed., Cap. 36",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u02-teo-20",
+      "unidad": 2,
+      "tema": "Óptica geométrica",
+      "tipo": "teorica",
+      "enunciado": "En un **telescopio refractor astronómico** sencillo (objeto en el infinito y ojo relajado), ¿cómo son las distancias focales del objetivo ($f_{\\text{obj}}$) y del ocular ($f_{\\text{oc}}$), y cuál es su aumento angular?",
+      "opciones": [
+        "$f_{\\text{obj}} \\ll f_{\\text{oc}}$ y aumento $M = -f_{\\text{oc}}/f_{\\text{obj}}$.",
+        "$f_{\\text{obj}} \\gg f_{\\text{oc}}$ y aumento angular $M = -f_{\\text{obj}}/f_{\\text{oc}}$ (imagen invertida).",
+        "Ambas lentes son divergentes de igual distancia focal.",
+        "$f_{\\text{obj}} = f_{\\text{oc}}$ para que la imagen salga derecha y sin aumento."
+      ],
+      "correcta": 1,
+      "pista": "El objetivo forma la imagen real en su foco y el ocular la observa como lupa con foco corto.",
+      "explicacion": "El telescopio emplea un objetivo convergente de gran distancia focal ($f_{\\text{obj}}$) y un ocular convergente de corta distancia focal ($f_{\\text{oc}}$). Coincidiendo ambos focos, el aumento angular resulta $M = -f_{\\text{obj}}/f_{\\text{oc}}$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.8); Serway 7ª ed., Cap. 36",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u02-teo-21",
+      "unidad": 2,
+      "tema": "Óptica geométrica",
+      "tipo": "teorica",
+      "enunciado": "¿A qué se deben respectivamente la **aberración esférica** y la **aberración cromática** en una lente simple de vidrio?",
+      "opciones": [
+        "La esférica se debe a la dispersión de colores y la cromática a la absorción del vidrio.",
+        "Ambas aparecen únicamente en espejos planos.",
+        "La esférica ocurre porque los rayos paraxiales y marginales no convergen en un mismo foco por la geometría esférica; la cromática ocurre porque el índice $n$ varía con la longitud de onda.",
+        "La cromática desaparece al aumentar la abertura del diafragma."
+      ],
+      "correcta": 2,
+      "pista": "Separó el efecto puramente geométrico (rayos lejos del eje) del efecto del color ($n(\\lambda)$).",
+      "explicacion": "La **aberración esférica** es geométrica (los rayos alejados del eje óptico se enfocan más cerca de la lente que los paraxiales). La **aberración cromática** surge porque $n$ depende de $\\lambda$ (dispersión), provocando distinta distancia focal para cada color.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.9); Apunte Lancioni Unidad 2",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u02-teo-22",
+      "unidad": 2,
+      "tema": "Óptica geométrica",
+      "tipo": "teorica",
+      "enunciado": "Cuando mirás casi verticalmente desde el aire ($n_1 \\approx 1{,}00$) una moneda apoyada en el fondo de una pileta llena de agua ($n_2 = 1{,}33$) de profundidad real $h$, ¿cómo se ve la **profundidad aparente** $h_{\\text{ap}}$?",
+      "opciones": [
+        "Mayor que la real ($h_{\\text{ap}} = n_2 h$), porque el agua magnifica la distancia.",
+        "Exactamente igual a la profundidad real $h$.",
+        "Nula, porque ocurre reflexión total interna.",
+        "Menor que la real ($h_{\\text{ap}} = \\frac{n_1}{n_2}h \\approx 0{,}75\\,h$), porque los rayos refractados se alejan de la normal al salir al aire."
+      ],
+      "correcta": 3,
+      "pista": "Al pasar del agua al aire los rayos se alejan de la normal, haciendo que sus prolongaciones se crucen más arriba.",
+      "explicacion": "Para incidencia casi normal en un dioptrio plano, $q = -\\frac{n_1}{n_2}p$. Como $n_{\\text{aire}} < n_{\\text{agua}}$, el fondo parece estar más cerca de la superficie ($h_{\\text{ap}} = h/1{,}33 \\approx 0{,}75\\,h$).",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.3); Resumen Física I UTN-FRC",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u02-prac-16",
+      "unidad": 2,
+      "tema": "Óptica geométrica",
+      "tipo": "practica",
+      "enunciado": "Una lente delgada biconvexa de vidrio ($n = 1{,}50$) inmersa en aire tiene radios de curvatura $R_1 = +20\\text{ cm}$ y $R_2 = -30\\text{ cm}$. Utilizando la **ecuación del fabricante de lentes**, calcule su distancia focal $f$ en centímetros.",
+      "respuesta": 24,
+      "unidad_medida": "cm",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Aplicá $\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$ cuidando el signo negativo de $R_2$.",
+      "explicacion": "$\\frac{1}{f} = (1{,}50 - 1)\\left(\\frac{1}{20} - \\frac{1}{-30}\\right) = 0{,}50\\left(\\frac{3 + 2}{60}\\right) = 0{,}50\\left(\\frac{5}{60}\\right) = \\frac{1}{24}\\text{ cm}^{-1}$, de donde $f = 24\\text{ cm}$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34; Estudio Física I UTN-FRC",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u02-prac-17",
+      "unidad": 2,
+      "tema": "Óptica geométrica",
+      "tipo": "practica",
+      "enunciado": "Una pileta llena de agua ($n = 1{,}33$) tiene una profundidad real $h = 2{,}00\\text{ m}$. Si un observador mira desde el aire ($n_1 = 1{,}00$) casi verticalmente hacia abajo, ¿a qué **profundidad aparente** ve el fondo?",
+      "respuesta": 1.5,
+      "unidad_medida": "m",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Para incidencia casi normal, usá $h_{\\text{ap}} = h \\cdot \\frac{n_{\\text{aire}}}{n_{\\text{agua}}}$.",
+      "explicacion": "$h_{\\text{ap}} = \\frac{n_1}{n_2}h = \\frac{1{,}00}{1{,}33} \\times 2{,}00\\text{ m} \\approx 1{,}50\\text{ m}$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.3)",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u02-prac-18",
+      "unidad": 2,
+      "tema": "Óptica geométrica",
+      "tipo": "practica",
+      "enunciado": "Una barra larga de vidrio ($n_2 = 1{,}50$) tiene un extremo semiesférico convexo de radio $R = +10\\text{ cm}$ expuesto al aire ($n_1 = 1{,}00$). Si se coloca un objeto puntual en el aire sobre el eje a $p = 30\\text{ cm}$ del vértice, calcule la posición $q$ de la imagen refractada dentro del vidrio (en $\\text{cm}$).",
+      "respuesta": 90,
+      "unidad_medida": "cm",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Usá la ecuación del dioptrio esférico: $\\frac{n_1}{p} + \\frac{n_2}{q} = \\frac{n_2 - n_1}{R}$.",
+      "explicacion": "$\\frac{1{,}00}{30} + \\frac{1{,}50}{q} = \\frac{1{,}50 - 1{,}00}{10} = \\frac{1}{20} \\Rightarrow \\frac{1{,}50}{q} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60}$.\nDespejando: $q = 1{,}50 \\times 60 = 90\\text{ cm}$ dentro del vidrio.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 2, Cap. 34 (Sec. 34.3); Resumen Física I",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
       "id": "u03-teo-01",
       "unidad": 3,
       "tema": "Cinemática del punto material",
@@ -1392,7 +1612,8 @@
       "explicacion": "Las componentes iniciales son $v_{0x} = 28{,}0\\cos(30^\\circ) \\approx 24{,}25\\text{ m/s}$ y $v_{0y} = 28{,}0\\sin(30^\\circ) = 14{,}0\\text{ m/s}$.\nEl tiempo de vuelo hasta volver al suelo ($y=0$) es:\n$t = \\frac{2v_{0y}}{g} = \\frac{2 \\times 14{,}0}{9{,}80} \\approx 2{,}857\\text{ s}$.\nEl alcance horizontal es:\n$R = v_{0x} t = \\frac{v_0^2 \\sin(60^\\circ)}{g} = \\frac{28{,}0^2 \\sin(60^\\circ)}{9{,}80} \\approx 69{,}28\\text{ m}$.",
       "fuente": "Examen Final Física I UTN-FRC (24/07/2023), Ej. 1b (Data/Finales/Copia de F 24.07.2023.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u03_tiro_oblicuo_parabola.svg"
     },
     {
       "id": "u03-prac-04",
@@ -1742,7 +1963,8 @@
       "explicacion": "La velocidad vertical inicial es $v_{0y} = 49\\sin 30^\\circ = 24{,}5\\text{ m/s}$.\nLa altura máxima resulta:\n$y_{\\max} = \\frac{v_{0y}^2}{2g} = \\frac{24{,}5^2}{2 \\cdot 9{,}8} = 30{,}625\\text{ m} \\approx 30{,}63\\text{ m}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 3 (Tiro oblicuo)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u03_tiro_oblicuo_parabola.svg"
     },
     {
       "id": "u03-prac-14",
@@ -1773,6 +1995,41 @@
       "pista": "Calculá primero el tiempo de cruce usando el ancho y la velocidad perpendicular del nadador.",
       "explicacion": "El tiempo de cruce es $t = \\frac{120\\text{ m}}{1{,}5\\text{ m/s}} = 80\\text{ s}$.\nDurante ese tiempo la corriente lo desplaza aguas abajo $x = v_{\\text{corriente}} \\cdot t = 3{,}0 \\times 80 = 240\\text{ m}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 3 (Sec. 3.5)",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u03-teo-16",
+      "unidad": 3,
+      "tema": "Cinemática del punto material",
+      "tipo": "teorica",
+      "enunciado": "¿Qué forma geométrica describe la **hodógrafa** de un proyectil lanzado en tiro oblicuo ideal (sin resistencia del aire) con ángulo inicial $0^\\circ < \\theta_0 < 90^\\circ$?",
+      "opciones": [
+        "Una parábola cóncava hacia abajo.",
+        "Un arco de circunferencia centrado en el origen de velocidades.",
+        "Un segmento de recta vertical descendente recorrido a rapidez constante $g$.",
+        "Una recta horizontal paralela al eje $v_x$."
+      ],
+      "correcta": 2,
+      "pista": "La hodógrafa traza $\\vec{v}(t) = (v_{0x},\\, v_{0y} - gt)$ en el plano $(v_x, v_y)$.",
+      "explicacion": "Como $v_x = v_{0x}$ es constante y $v_y(t) = v_{0y} - gt$ decrece linealmente con el tiempo, el extremo del vector velocidad recorre una **recta vertical descendente** con velocidad constante $\\frac{d\\vec{v}}{dt} = \\vec{g}$.",
+      "fuente": "Apunte Lancioni Unidad 3; Programa Analítico UTN-FRC Unidad 3",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u03-prac-16",
+      "unidad": 3,
+      "tema": "Cinemática del punto material",
+      "tipo": "practica",
+      "enunciado": "Se lanza un proyectil desde el suelo con rapidez inicial $v_0 = 20\\text{ m/s}$ y ángulo $\\theta_0 = 60^\\circ$ ($g = 9{,}8\\text{ m/s}^2$, sin aire). Calcule el **radio de curvatura mínimo** $\\rho_{\\min}$ de su trayectoria parabólica (en el vértice superior).",
+      "respuesta": 10.2,
+      "unidad_medida": "m",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "En el punto más alto la rapidez es $v_x = v_0\\cos\\theta_0$ y toda la aceleración $g$ es normal a la trayectoria: $\\rho_{\\min} = \\frac{v_x^2}{g}$.",
+      "explicacion": "En la cima, $v = v_{0x} = 20\\cos 60^\\circ = 10\\text{ m/s}$ y $a_n = g = 9{,}8\\text{ m/s}^2$.\nLuego $\\rho_{\\min} = \\frac{v^2}{a_n} = \\frac{10^2}{9{,}8} \\approx 10{,}20\\text{ m}$.",
+      "fuente": "Apunte Lancioni Unidad 3; Nueva Guía de Física I-2024, Unidad 3",
       "estado": "aprobada",
       "editada_manualmente": false
     },
@@ -2251,7 +2508,8 @@
       "explicacion": "La normal vale $N = mg\\cos 30^\\circ = 98\\cos 30^\\circ \\approx 84{,}87\\text{ N}$ y el rozamiento $f_c = 0{,}20\\,N \\approx 16{,}97\\text{ N}$.\nLa componente del peso es $mg\\sin 30^\\circ = 49{,}0\\text{ N}$.\nLuego $a = \\frac{100 - 49{,}0 - 16{,}97}{10} \\approx 3{,}40\\text{ m/s}^2$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 4",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u04_plano_inclinado_dcl.svg"
     },
     {
       "id": "u04-prac-13",
@@ -2298,6 +2556,79 @@
       "pista": "Hallá primero la aceleración del sistema completo y luego aplicá la 2ª Ley solo al bloque $m_2$.",
       "explicacion": "Para el conjunto: $a = \\frac{F - \\mu_c(m_1+m_2)g}{m_1+m_2} = \\frac{50 - 24{,}5}{10} = 2{,}55\\text{ m/s}^2$.\nSobre $m_2$: $F_{12} - \\mu_c m_2 g = m_2 a \\Rightarrow F_{12} = 6{,}0(2{,}55 + 0{,}25 \\times 9{,}8) = 30\\text{ N}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 4-5; Nueva Guía de Física I-2024, Unidad 4",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u04-teo-16",
+      "unidad": 4,
+      "tema": "Fundamentos de la dinámica",
+      "tipo": "teorica",
+      "enunciado": "La **Segunda Ley de Kepler** establece que el radio vector que une un planeta con el Sol barre áreas iguales en tiempos iguales. ¿De qué principio físico fundamental es consecuencia directa esta ley?",
+      "opciones": [
+        "De la conservación de la energía cinética del planeta en todo punto de la elipse.",
+        "De la conservación del momento angular debido a que la fuerza gravitatoria es una fuerza central ($\\vec{\\tau} = \\vec{r}\\times\\vec{F}_g = \\vec{0}$).",
+        "De la existencia de una fuerza tangencial que impulsa al planeta.",
+        "De que la órbita sea siempre perfectamente circular."
+      ],
+      "correcta": 1,
+      "pista": "Evaluá el torque $\\vec{\\tau}$ de la fuerza gravitatoria respecto del centro del Sol.",
+      "explicacion": "Al apuntar siempre hacia el Sol, $\\vec{F}_g$ es antiparalela a $\\vec{r}$ y su torque respecto del Sol es nulo. Por lo tanto se conserva el momento angular $\\vec{L}$, cuya magnitud es proporcional a la velocidad areolar $\\frac{dA}{dt} = \\frac{L}{2m} = \\text{cte}$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 12 (Sec. 12.5); Serway 7ª ed., Cap. 13",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u04-teo-17",
+      "unidad": 4,
+      "tema": "Fundamentos de la dinámica",
+      "tipo": "teorica",
+      "enunciado": "En un sistema de referencia no inercial que gira con velocidad angular $\\vec{\\omega}$ (como la Tierra), un cuerpo que se mueve con velocidad $\\vec{v}'$ experimenta la **fuerza de Coriolis** $\\vec{F}_{\\text{Cor}} = -2m(\\vec{\\omega}\\times\\vec{v}')$. ¿Cuál es una característica esencial de esta fuerza?",
+      "opciones": [
+        "Actúa incluso si la partícula está en reposo respecto del marco rotante ($\\vec{v}' = \\vec{0}$).",
+        "Aumenta la rapidez del cuerpo realizando trabajo positivo sobre él.",
+        "Es siempre perpendicular a $\\vec{v}'$, desvía la trayectoria lateralmente (hacia la izquierda en el hemisferio sur) y no realiza trabajo en el marco rotante.",
+        "Es una fuerza real de interacción electromagnética con los polos terrestres."
+      ],
+      "correcta": 2,
+      "pista": "Observá el producto vectorial $\\vec{\\omega}\\times\\vec{v}'$: siempre es perpendicular a $\\vec{v}'$.",
+      "explicacion": "La fuerza de Coriolis solo aparece cuando $\\vec{v}' \\neq \\vec{0}$ y no es paralela al eje de rotación. Al ser ortogonal a $\\vec{v}'$, su potencia $\\vec{F}_{\\text{Cor}}\\cdot\\vec{v}' = 0$, por lo que solo curva el movimiento sin cambiar la rapidez.",
+      "fuente": "Apunte Lancioni Unidad 4; Programa Analítico UTN-FRC Unidad 4",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u04-teo-18",
+      "unidad": 4,
+      "tema": "Fundamentos de la dinámica",
+      "tipo": "teorica",
+      "enunciado": "En el **Sistema Técnico** de unidades (MKS gravitacional), las magnitudes fundamentales son longitud ($\\text{m}$), fuerza ($\\text{kgf}$ o kilopondio) y tiempo ($\\text{s}$). ¿Cuál es la equivalencia exacta del kilogramo-fuerza ($\\text{kgf}$) y de la unidad técnica de masa ($\\text{UTM}$) en el SI?",
+      "opciones": [
+        "$1\\text{ kgf} = 9{,}8\\text{ N}$ y $1\\text{ UTM} = 9{,}8\\text{ kg}$.",
+        "$1\\text{ kgf} = 1\\text{ N}$ y $1\\text{ UTM} = 1\\text{ kg}$.",
+        "$1\\text{ kgf} = 10^5\\text{ N}$ y $1\\text{ UTM} = 10^3\\text{ kg}$.",
+        "$1\\text{ kgf} = 0{,}102\\text{ N}$ y $1\\text{ UTM} = 0{,}102\\text{ kg}$."
+      ],
+      "correcta": 0,
+      "pista": "Recordá que $1\\text{ kgf}$ es el peso de $1\\text{ kg}$ en gravedad normal $g = 9{,}8\\text{ m/s}^2$, y $1\\text{ UTM} = 1\\text{ kgf}/(1\\text{ m/s}^2)$.",
+      "explicacion": "Por definición, $1\\text{ kgf} = 1\\text{ kg} \\times 9{,}8\\text{ m/s}^2 = 9{,}8\\text{ N}$. Como $m = F/a$, la unidad técnica de masa que acelera a $1\\text{ m/s}^2$ bajo $1\\text{ kgf}$ vale $1\\text{ UTM} = \\frac{9{,}8\\text{ N}}{1\\text{ m/s}^2} = 9{,}8\\text{ kg}$.",
+      "fuente": "Nueva Guía de Física I-2024, Unidad 4; Apunte Lancioni Unidad 4",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u04-prac-16",
+      "unidad": 4,
+      "tema": "Fundamentos de la dinámica",
+      "tipo": "practica",
+      "enunciado": "Un satélite describe una órbita circular de radio $r_1$ alrededor de un planeta con período $T_1 = 2{,}0\\text{ h}$. Aplicando la **Tercera Ley de Kepler** ($T^2 \\propto r^3$), calcule el período $T_2$ en horas de otro satélite en órbita circular de radio $r_2 = 4\\,r_1$ alrededor del mismo planeta.",
+      "respuesta": 16,
+      "unidad_medida": "h",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Usá $(T_2 / T_1)^2 = (r_2 / r_1)^3$, es decir, $T_2 = T_1 (r_2 / r_1)^{3/2}$.",
+      "explicacion": "Por la Tercera Ley de Kepler: $\\left(\\frac{T_2}{T_1}\\right)^2 = \\left(\\frac{4r_1}{r_1}\\right)^3 = 64$.\nTomando raíz cuadrada: $T_2 = 8\\,T_1 = 8 \\times 2{,}0\\text{ h} = 16\\text{ h}$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 12 (Sec. 12.5)",
       "estado": "aprobada",
       "editada_manualmente": false
     },
@@ -2426,7 +2757,8 @@
       "explicacion": "No hay fuerzas no conservativas haciendo trabajo, por lo que $E_{m,i} = E_{m,f}$:\n$\\frac{1}{2}k x^2 = m g h = m g d\\sin 37^\\circ$.\nDespejando la distancia sobre la rampa:\n$d = \\frac{\\frac{1}{2}(420)(0{,}220)^2}{2{,}75 \\times 9{,}80 \\times \\sin 37^\\circ} = \\frac{10{,}164}{16{,}220} \\approx 0{,}627\\text{ m}$.",
       "fuente": "Examen Final Física I UTN-FRC (24/07/2023), Ej. 2c (Data/Finales/Copia de F 24.07.2023.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u05_resorte_plano_inclinado.svg"
     },
     {
       "id": "u05-prac-03",
@@ -2935,7 +3267,8 @@
       "explicacion": "1) Tras incrustarse la bala, el conjunto sube $h = 0{,}10\\text{ m}$ conservando energía mecánica:\n$V = \\sqrt{2gh} = \\sqrt{2 \\times 9{,}8 \\times 0{,}10} = \\sqrt{1{,}96} = 1{,}40\\text{ m/s}$.\n2) Durante el choque plástico se conserva la cantidad de movimiento horizontal:\n$m v_0 = (m + M)V \\implies v_0 = \\frac{0{,}020 + 5{,}0}{0{,}020} \\times 1{,}40 = 251 \\times 1{,}40 = 351{,}4\\text{ m/s}$.",
       "fuente": "Examen Final Práctico Física I UTN-FRC (Data/Finales/Copia de Final (4).jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u06_pendulo_balistico.svg"
     },
     {
       "id": "u06-prac-02",
@@ -3158,7 +3491,8 @@
       "explicacion": "1) Choque plástico: $m + M = 0{,}015 + 2{,}985 = 3{,}00\\text{ kg}$.\n$V = \\frac{0{,}015 \\times 400}{3{,}00} = 2{,}00\\text{ m/s}$.\n2) Ascenso conservando energía mecánica:\n$h = \\frac{V^2}{2g} = \\frac{2{,}00^2}{2 \\times 9{,}8} = \\frac{4{,}0}{19{,}6} \\approx 0{,}204\\text{ m}$.",
       "fuente": "Variante péndulo balístico — Sears-Zemansky 12ª ed., Vol. 1, Cap. 8 (Sec. 8.3) y Finales UTN-FRC",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u06_pendulo_balistico.svg"
     },
     {
       "id": "u06-prac-10",
@@ -3352,6 +3686,41 @@
       "editada_manualmente": false
     },
     {
+      "id": "u06-teo-16",
+      "unidad": 6,
+      "tema": "Dinámica de los sistemas de puntos materiales",
+      "tipo": "teorica",
+      "enunciado": "En un cohete de masa instantánea $m$ que expulsa gases hacia atrás con rapidez constante $v_{\\text{escape}}$ respecto del cohete a una tasa másica $|dm/dt|$, ¿de qué depende el módulo de la **fuerza de empuje** sobre el cohete?",
+      "opciones": [
+        "Únicamente de la densidad del aire atmosférico exterior.",
+        "De la masa total del combustible dividido por el tiempo total de vuelo.",
+        "De la presión hidrostática de la atmósfera multiplicada por el largo del cohete.",
+        "Del producto entre la rapidez relativa de escape de los gases y la tasa de eyección de masa: $F_{\\text{emp}} = v_{\\text{escape}} \\left|\\frac{dm}{dt}\\right|$."
+      ],
+      "correcta": 3,
+      "pista": "Aplicá el teorema del impulso $\\Delta p = F\\,\\Delta t$ al sistema cohete + masa de gas expulsada $dm$.",
+      "explicacion": "La conservación de la cantidad de movimiento en un sistema de masa variable conduce a la ecuación del cohete: $m\\frac{dv}{dt} = F_{\\text{ext}} + v_{\\text{escape}}\\left|\\frac{dm}{dt}\\right|$, donde el término de empuje es $v_{\\text{escape}}|dm/dt|$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 8 (Sec. 8.6); Serway 7ª ed., Cap. 9",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u06-prac-16",
+      "unidad": 6,
+      "tema": "Dinámica de los sistemas de puntos materiales",
+      "tipo": "practica",
+      "enunciado": "En un cruce horizontal sin fricción, un automóvil de masa $m_1 = 1000\\text{ kg}$ que viaja hacia el Este a $12\\text{ m/s}$ choca y queda unido a una camioneta de masa $m_2 = 1500\\text{ kg}$ que viajaba hacia el Norte a $6{,}0\\text{ m/s}$. Calcule la **rapidez** del conjunto inmediatamente después del choque.",
+      "respuesta": 6,
+      "unidad_medida": "m/s",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Conservá por separado las componentes $P_x$ (Este) y $P_y$ (Norte), luego hallá $|\\vec{P}| / (m_1 + m_2)$.",
+      "explicacion": "$P_x = 1000 \\times 12 = 12\\,000\\text{ kg}\\cdot\\text{m/s}$ y $P_y = 1500 \\times 6{,}0 = 9000\\text{ kg}\\cdot\\text{m/s}$.\nEl módulo de la cantidad de movimiento total es $P = \\sqrt{12\\,000^2 + 9000^2} = 15\\,000\\text{ kg}\\cdot\\text{m/s}$.\nLuego $V_f = \\frac{15\\,000}{1000 + 1500} = 6{,}0\\text{ m/s}$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 8; Nueva Guía de Física I-2024, Unidad 6",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
       "id": "u07-teo-01",
       "unidad": 7,
       "tema": "Cinemática del sólido",
@@ -3508,7 +3877,8 @@
       "explicacion": "Para rodadura pura, $\\omega = v_{CM}/R$ y $\\alpha = a_{CM}/R$.\nEn el punto más alto:\n- Aceleración horizontal (traslación + tangencial): $a_x = a_{CM} + \\alpha R = 2a_{CM} = 4{,}0\\text{ m/s}^2$.\n- Aceleración vertical (centrípeta hacia abajo): $a_y = \\omega^2 R = \\frac{v_{CM}^2}{R} = \\frac{6{,}0^2}{0{,}40} = 90{,}0\\text{ m/s}^2$.\nMódulo total: $a = \\sqrt{4{,}0^2 + 90{,}0^2} = \\sqrt{8116} \\approx 90{,}09\\text{ m/s}^2$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.3); Nueva Guía de Física I-2024, Unidad 7",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u07_rodadura_cir_velocidades.svg"
     },
     {
       "id": "u07-prac-05",
@@ -3877,6 +4247,44 @@
       "editada_manualmente": false
     },
     {
+      "id": "u07-teo-16",
+      "unidad": 7,
+      "tema": "Cinemática del sólido",
+      "tipo": "teorica",
+      "enunciado": "Para dos puntos cualesquiera $A$ y $B$ de un mismo sólido rígido vinculados por $\\vec{v}_B = \\vec{v}_A + \\vec{\\omega}\\times\\vec{r}_{B/A}$, ¿qué propiedad cumplen siempre las **proyecciones** de $\\vec{v}_A$ y $\\vec{v}_B$ sobre la recta que une $A$ y $B$?",
+      "opciones": [
+        "Son iguales entre sí, porque la distancia entre $A$ y $B$ permanece invariable.",
+        "Siempre valen cero en cualquier movimiento plano.",
+        "Tienen sentidos opuestos e igual módulo.",
+        "Su diferencia es igual a $\\omega\\cdot AB$."
+      ],
+      "correcta": 0,
+      "pista": "Hacé el producto escalar de $\\vec{v}_B - \\vec{v}_A = \\vec{\\omega}\\times\\vec{r}_{B/A}$ con el vector $\\vec{r}_{B/A}$.",
+      "explicacion": "Como $\\vec{\\omega}\\times\\vec{r}_{B/A}$ es perpendicular a $\\vec{r}_{B/A}$, se cumple $(\\vec{v}_B - \\vec{v}_A)\\cdot\\vec{r}_{B/A} = 0$, es decir, la componente de velocidad a lo largo del segmento $AB$ es idéntica para ambos puntos (condición de equiproyectividad).",
+      "fuente": "Apunte Lancioni Unidad 7; Programa Analítico UTN-FRC Unidad 7",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u07-teo-17",
+      "unidad": 7,
+      "tema": "Cinemática del sólido",
+      "tipo": "teorica",
+      "enunciado": "Una esfera avanza hacia la derecha sobre el piso ($v_{CM} > 0$) girando en sentido horario con velocidad angular $\\omega$, pero **patinando** porque $v_{CM} > \\omega R$. ¿Qué velocidad tiene el punto inferior de la esfera respecto del piso?",
+      "opciones": [
+        "Velocidad nula, porque siempre el punto inferior es el CIR.",
+        "Velocidad dirigida hacia la derecha con módulo $v_{CM} - \\omega R$.",
+        "Velocidad dirigida hacia la izquierda con módulo $\\omega R - v_{CM}$.",
+        "Velocidad dirigida verticalmente hacia arriba."
+      ],
+      "correcta": 1,
+      "pista": "Superponé la traslación hacia la derecha ($+v_{CM}$) con la rotación horaria en la base ($-\\omega R$).",
+      "explicacion": "En la base, la traslación aporta $+v_{CM}$ (derecha) y la rotación horaria aporta $-\\omega R$ (izquierda). Como $v_{CM} > \\omega R$, la resultante $v_{\\text{base}} = v_{CM} - \\omega R > 0$ apunta hacia la **derecha**.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10; Apunte Lancioni Unidad 7",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
       "id": "u08-teo-01",
       "unidad": 8,
       "tema": "Dinámica del sólido",
@@ -4177,7 +4585,8 @@
       "explicacion": "Por conservación de la energía mecánica en rodadura pura ($\\omega = v_{CM}/R$):\n$Mgh = \\frac{1}{2}M v_{CM}^2 + \\frac{1}{2}\\left(\\frac{2}{5}M R^2\\right)\\frac{v_{CM}^2}{R^2} = \\frac{7}{10}M v_{CM}^2$.\nDespejando: $v_{CM} = \\sqrt{\\frac{10 g h}{7}} = \\sqrt{\\frac{10 \\times 9{,}8 \\times 3{,}5}{7}} = \\sqrt{49} = 7{,}0\\text{ m/s}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.3); Nueva Guía de Física I-2024, Unidad 8",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u08_rodadura_plano_inclinado.svg"
     },
     {
       "id": "u08-prac-08",
@@ -4225,7 +4634,8 @@
       "explicacion": "Combinando la segunda ley traslacional ($Mg\\sin\\theta - f_e = M a_{CM}$) con la rotacional ($f_e R = \\frac{1}{2}MR^2\\,\\frac{a_{CM}}{R}$):\n$a_{CM} = \\frac{g\\sin 30^\\circ}{1 + 1/2} = \\frac{2}{3}(9{,}8)(0{,}50) \\approx 3{,}27\\text{ m/s}^2$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.3); Nueva Guía de Física I-2024, Unidad 8",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u08_rodadura_plano_inclinado.svg"
     },
     {
       "id": "u08-teo-11",
@@ -4403,6 +4813,60 @@
       "editada_manualmente": false
     },
     {
+      "id": "u08-teo-16",
+      "unidad": 8,
+      "tema": "Dinámica del sólido",
+      "tipo": "teorica",
+      "enunciado": "Al soltar un trompo o giróscopo que gira rápidamente con su eje inclinado un ángulo $\\theta$ respecto de la vertical, además de girar horizontalmente (precesión), su eje presenta una pequeña oscilación vertical periódica de subida y bajada en $\\theta$. ¿Cómo se denomina este movimiento?",
+      "opciones": [
+        "Traslación pura.",
+        "Resonancia armónica.",
+        "Nutación.",
+        "Pivoteo estacionario."
+      ],
+      "correcta": 2,
+      "pista": "Es el cabeceo o vibración del ángulo de inclinación $\\theta$ que acompaña a la precesión.",
+      "explicacion": "La **nutación** es la oscilación periódica del ángulo de inclinación $\\theta$ (entre el eje de simetría del giróscopo y la vertical) superpuesta al movimiento de precesión.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.7); Apunte Lancioni Unidad 8",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u08-teo-17",
+      "unidad": 8,
+      "tema": "Dinámica del sólido",
+      "tipo": "teorica",
+      "enunciado": "¿Qué establece el **Teorema de los ejes perpendiculares** para una lámina plana y delgada contenida en el plano $xy$?",
+      "opciones": [
+        "Que el momento de inercia respecto de cualquier eje del plano es nulo.",
+        "Que $I_x = I_y = I_z$ para cualquier figura plana.",
+        "Que $I_z = I_x \\cdot I_y$ si el origen coincide con el centro de masa.",
+        "Que el momento de inercia respecto del eje $z$ (perpendicular a la lámina) es igual a la suma de los momentos de inercia respecto de dos ejes ortogonales $x$ e $y$ contenidos en el plano de la lámina que se cortan en $z$: $I_z = I_x + I_y$."
+      ],
+      "correcta": 3,
+      "pista": "Como $z=0$ en la lámina, la distancia al cuadrado al eje $z$ es $r^2 = x^2 + y^2$.",
+      "explicacion": "Para una lámina plana en $z = 0$, $I_z = \\int (x^2 + y^2)\\,dm = \\int y^2\\,dm + \\int x^2\\,dm = I_x + I_y$. Es muy útil para hallar el momento de inercia de un disco o placa respecto de un diámetro.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 9; Apunte Lancioni Unidad 8",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u08-prac-16",
+      "unidad": 8,
+      "tema": "Dinámica del sólido",
+      "tipo": "practica",
+      "enunciado": "Un disco plano uniforme de masa $M = 4{,}0\\text{ kg}$ y radio $R = 0{,}50\\text{ m}$ tiene momento de inercia $I_z = \\frac{1}{2}MR^2$ respecto del eje perpendicular que pasa por su centro. Aplicando el **Teorema de los ejes perpendiculares**, calcule su momento de inercia respecto de un diámetro contenido en el plano del disco.",
+      "respuesta": 0.25,
+      "unidad_medida": "kg*m^2",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Por simetría, dos diámetros ortogonales $x$ e $y$ tienen igual momento de inercia ($I_x = I_y$) y suman $I_z$.",
+      "explicacion": "Por simetría $I_x = I_y = I_{\\text{diám}}$ y por el teorema de los ejes perpendiculares $I_z = I_x + I_y = 2I_{\\text{diám}}$.\nLuego $I_{\\text{diám}} = \\frac{1}{2}I_z = \\frac{1}{4}MR^2 = 0{,}25 \\times 4{,}0 \\times 0{,}50^2 = 0{,}25\\text{ kg}\\cdot\\text{m}^2$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 9; Apunte Lancioni Unidad 8",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
       "id": "u09-teo-01",
       "unidad": 9,
       "tema": "Estática",
@@ -4511,7 +4975,8 @@
       "explicacion": "Tomando momentos respecto de la base de la escalera ($\\sum \\tau = 0$):\n$N_2 (3{,}00\\sin 60^\\circ) = 180(1{,}50\\cos 60^\\circ) + 800(1{,}00\\cos 60^\\circ)$.\n$N_2 (2{,}598) = 135 + 400 = 535 \\implies N_2 \\approx 205{,}92\\text{ N}$.\nPor equilibrio horizontal, $f_e = N_2 \\approx 205{,}92\\text{ N}$.",
       "fuente": "Examen Final Física I UTN-FRC (24/07/2023), Ej. 3c (Data/Finales/Copia de F 24.07.2023.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u09_escalera_equilibrio.svg"
     },
     {
       "id": "u09-prac-02",
@@ -4735,7 +5200,8 @@
       "explicacion": "Tomando momentos respecto al punto de apoyo en el suelo:\n$N_2 (4{,}0\\sin 53^\\circ) = 200(2{,}0\\cos 53^\\circ) + 700(3{,}0\\cos 53^\\circ) = 2500\\cos 53^\\circ$.\nDespejando: $N_2 = \\frac{2500 \\cos 53^\\circ}{4{,}0 \\sin 53^\\circ} = \\frac{625}{\\tan 53^\\circ} \\approx 470{,}97\\text{ N}$.",
       "fuente": "Variante Final Física I UTN-FRC (24/07/2023), Ej. 3c (Data/Finales/Copia de F 24.07.2023.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u09_escalera_equilibrio.svg"
     },
     {
       "id": "u09-prac-10",
@@ -4894,7 +5360,8 @@
       "explicacion": "Tomando momentos respecto de la articulación $A$:\n$T\\sin 30^\\circ \\cdot 4{,}0 = 200 \\cdot 2{,}0 + 100 \\cdot 4{,}0 = 800\\text{ N}\\cdot\\text{m}$.\nLuego $T = \\frac{800}{4{,}0 \\times 0{,}5} = 400\\text{ N}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 11 (Sec. 11.3)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u09_barra_articulada_cable.svg"
     },
     {
       "id": "u09-prac-14",
@@ -4925,6 +5392,79 @@
       "pista": "La fuerza de rozamiento en el suelo equilibra la normal de la pared ($f_s = N_{\\text{pared}}$); tomá momentos respecto de la base.",
       "explicacion": "El centro de gravedad de la escalera está a distancia horizontal $3{,}0/2 = 1{,}5\\text{ m}$ desde la pared (y también $1{,}5\\text{ m}$ desde la base).\nTomando momentos respecto del apoyo en el suelo: $N_{\\text{pared}} \\cdot 4{,}0 = P \\cdot 1{,}5 \\Rightarrow N_{\\text{pared}} = \\frac{240 \\times 1{,}5}{4{,}0} = 90\\text{ N}$.\nPor equilibrio horizontal ($\\sum F_x = 0$), $f_s = N_{\\text{pared}} = 90\\text{ N}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 9; Serway 7ª ed., Cap. 12",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u09-teo-16",
+      "unidad": 9,
+      "tema": "Estática",
+      "tipo": "teorica",
+      "enunciado": "¿Qué afirma el **Teorema de Varignon** para un sistema de fuerzas concurrentes (o coplanares reducibles a una resultante $\\vec{R}$)?",
+      "opciones": [
+        "Que la suma de las fuerzas verticales siempre anula a las horizontales.",
+        "Que el momento de la fuerza resultante respecto de cualquier polo $O$ es igual a la suma vectorial de los momentos de cada fuerza componente respecto del mismo polo $O$.",
+        "Que una cupla siempre puede reemplazarse por una única fuerza.",
+        "Que el momento respecto de un punto solo depende del módulo de la resultante."
+      ],
+      "correcta": 1,
+      "pista": "Aplicá la propiedad distributiva del producto vectorial: $\\vec{r}\\times\\sum\\vec{F}_i = \\sum(\\vec{r}\\times\\vec{F}_i)$.",
+      "explicacion": "El Teorema de Varignon establece que el torque de la resultante respecto de cualquier punto es idéntico a la suma algebraica (en 2D) o vectorial (en 3D) de los torques individuales de las fuerzas respecto de ese mismo punto.",
+      "fuente": "Apunte Lancioni Unidad 9; Sears-Zemansky 12ª ed., Cap. 11",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u09-teo-17",
+      "unidad": 9,
+      "tema": "Estática",
+      "tipo": "teorica",
+      "enunciado": "Un cable flexible e inextensible sin rigidez a la flexión constituye un **sistema deformable de cuerpos**. En equilibrio estático bajo cargas verticales, ¿qué propiedad cumple siempre la fuerza interna en cualquier sección del cable?",
+      "opciones": [
+        "Soporta grandes esfuerzos de compresión y momento flector.",
+        "Es siempre horizontal en toda la longitud del cable.",
+        "Solo puede trabajar a tracción pura, con dirección tangente a la curva del cable en cada punto.",
+        "Su tensión es idéntica en todos los puntos cuando el cable tiene peso propio."
+      ],
+      "correcta": 2,
+      "pista": "Un hilo o cable no puede empujar ni resistir flexión; además bajo su propio peso forma una catenaria.",
+      "explicacion": "Un cable ideal flexible no resiste compresión ni momentos flectores: su esfuerzo interno es exclusivamente de **tracción** tangente a la geometría del cable (catenaria si la carga es uniforme por longitud de cable, parábola si es uniforme por metro horizontal).",
+      "fuente": "Apunte Lancioni Unidad 9; Programa Analítico UTN-FRC Unidad 9",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u09-teo-18",
+      "unidad": 9,
+      "tema": "Estática",
+      "tipo": "teorica",
+      "enunciado": "En estática plana, una viga en voladizo está sujeta mediante un **empotramiento** perfecto en una pared (como un trampolín o un balcón). ¿Cuántas y cuáles reacciones incógnitas introduce este vínculo?",
+      "opciones": [
+        "Tres incógnitas: dos componentes de fuerza ortogonales ($R_x, R_y$) y un momento reactivo de empotramiento ($M_e$).",
+        "Una sola fuerza perpendicular a la pared.",
+        "Dos fuerzas ortogonales, pero ningún momento.",
+        "Únicamente un momento flector puro sin fuerza vertical."
+      ],
+      "correcta": 0,
+      "pista": "Un empotramiento impide trasladarse en $x$, trasladarse en $y$ y rotar.",
+      "explicacion": "Al restringir los tres grados de libertad en el plano, el **empotramiento** ejerce dos reacciones de fuerza ($R_x, R_y$) y un par o momento de empotramiento ($M_e$).",
+      "fuente": "Apunte Lancioni Unidad 9; Nueva Guía de Física I-2024, Unidad 9",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u09-prac-16",
+      "unidad": 9,
+      "tema": "Estática",
+      "tipo": "practica",
+      "enunciado": "Un semáforo de peso $P = 120\\text{ N}$ cuelga en equilibrio del punto medio de un cable flexible simétrico cuyos dos tramos laterales forman sendos ángulos de $30^\\circ$ por encima de la horizontal. Calcule la **tensión** en cada tramo del cable.",
+      "respuesta": 120,
+      "unidad_medida": "N",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Igualá la suma de las dos componentes verticales ($2T\\sin 30^\\circ$) con el peso $P$.",
+      "explicacion": "Por simetría ambos tramos tienen igual tensión $T$.\nEl equilibrio vertical da $2T\\sin 30^\\circ = P \\Rightarrow T = \\frac{120}{2 \\times 0{,}5} = 120\\text{ N}$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 y 11; Programa UTN-FRC Unidad 9",
       "estado": "aprobada",
       "editada_manualmente": false
     },
@@ -5454,6 +5994,60 @@
       "editada_manualmente": false
     },
     {
+      "id": "u10-teo-16",
+      "unidad": 10,
+      "tema": "Elasticidad",
+      "tipo": "teorica",
+      "enunciado": "En una viga recta de sección simétrica sometida a **flexión plana pura** por un momento flector $M$, ¿cómo varía la tensión normal $\\sigma$ a lo largo de la altura $y$ de la sección transversal (medida desde la fibra neutra)?",
+      "opciones": [
+        "Es uniforme y constante en toda la sección transversal.",
+        "Es máxima en la fibra neutra y nula en los bordes superior e inferior.",
+        "Varía linealmente con la distancia $y$ a la fibra neutra ($\\sigma = -My/I$), siendo nula en ella y máxima en módulo en las fibras más alejadas.",
+        "Es exclusivamente de corte y no existen tensiones normales."
+      ],
+      "correcta": 2,
+      "pista": "Recordá la fórmula de Navier de la flexión plana: $\\sigma(y) = -\\frac{M\\,y}{I}$.",
+      "explicacion": "En flexión plana dentro del rango elástico, las secciones planas permanecen planas, por lo que tanto $\\varepsilon$ como $\\sigma$ varían linealmente con $y$: cero en el eje neutro ($y = 0$) y máximas (tracción en una cara, compresión en la opuesta) en los bordes externos.",
+      "fuente": "Apunte Lancioni Unidad 10; Programa Analítico UTN-FRC Unidad 10",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u10-teo-17",
+      "unidad": 10,
+      "tema": "Elasticidad",
+      "tipo": "teorica",
+      "enunciado": "Para un material sólido homogéneo, isótropo y elástico lineal quedan definidas cuatro constantes: módulo de Young ($Y$), módulo de corte ($G$), módulo volumétrico ($B$) y coeficiente de Poisson ($\\nu$). ¿Cuántas de estas constantes son independientes entre sí?",
+      "opciones": [
+        "Las cuatro son completamente independientes.",
+        "Solo dos son independientes; las otras dos quedan determinadas mediante $Y = 2G(1+\\nu) = 3B(1-2\\nu)$.",
+        "Una sola constante fija todas las demás para cualquier sólido.",
+        "Tres son independientes y solo $B$ depende de $Y$."
+      ],
+      "correcta": 1,
+      "pista": "Recordá las identidades que vinculan $Y$, $G$, $B$ y $\\nu$ en elasticidad lineal isótropa.",
+      "explicacion": "En elasticidad lineal isótropa bastan **dos** constantes elásticas independientes (por ejemplo $Y$ y $\\nu$) para calcular las restantes mediante $G = \\frac{Y}{2(1+\\nu)}$ y $B = \\frac{Y}{3(1-2\\nu)}$.",
+      "fuente": "Apunte Lancioni Unidad 10; Sears-Zemansky 12ª ed., Cap. 11",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u10-prac-16",
+      "unidad": 10,
+      "tema": "Elasticidad",
+      "tipo": "practica",
+      "enunciado": "Una viga horizontal simplemente apoyada en sus extremos de longitud $L = 4{,}0\\text{ m}$ (de peso propio despreciable) soporta una carga puntual vertical $F = 600\\text{ N}$ aplicada exactamente en su punto medio. Calcule el **momento flector máximo** en la sección central ($M_{\\max} = FL/4$).",
+      "respuesta": 600,
+      "unidad_medida": "N*m",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Cada apoyo ejerce una reacción $F/2$ a distancia $L/2$ del centro.",
+      "explicacion": "Por simetría cada apoyo reacciona con $R = F/2 = 300\\text{ N}$.\nEn el centro ($x = L/2 = 2{,}0\\text{ m}$), el momento flector alcanza su máximo:\n$M_{\\max} = R\\cdot\\frac{L}{2} = \\frac{FL}{4} = \\frac{600 \\times 4{,}0}{4} = 600\\text{ N}\\cdot\\text{m}$.",
+      "fuente": "Apunte Lancioni Unidad 10; Programa Analítico UTN-FRC Unidad 10",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
       "id": "u11-teo-01",
       "unidad": 11,
       "tema": "Movimiento oscilatorio",
@@ -5879,7 +6473,8 @@
       "explicacion": "$v = \\omega\\sqrt{A^2 - x^2} = 8{,}0\\sqrt{0{,}25^2 - 0{,}15^2} = 8{,}0\\sqrt{0{,}0625 - 0{,}0225} = 8{,}0 \\times 0{,}20 = 1{,}6\\text{ m/s}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.3)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u11_oscilador_mas_energia.svg"
     },
     {
       "id": "u11-prac-04",
@@ -5895,7 +6490,8 @@
       "explicacion": "$K = E - U = \\frac{1}{2}kA^2 - \\frac{1}{2}kx^2 = \\frac{1}{2}(200)(0{,}20^2 - 0{,}10^2) = 100(0{,}04 - 0{,}01) = 3{,}0\\text{ J}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 11; Serway 7ª ed., Cap. 15",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u11_oscilador_mas_energia.svg"
     },
     {
       "id": "u11-prac-05",
@@ -5989,6 +6585,57 @@
       "tipo_tolerancia": "porcentual",
       "pista": "Aplicá $\\omega_d = \\sqrt{\\frac{k}{m} - \\left(\\frac{b}{2m}\\right)^2}$.",
       "explicacion": "Aquí $\\omega_0^2 = \\frac{k}{m} = \\frac{200}{2{,}0} = 100\\text{ s}^{-2}$ y $\\frac{b}{2m} = \\frac{16}{4{,}0} = 4{,}0\\text{ s}^{-1}$.\nLuego $\\omega_d = \\sqrt{100 - 4{,}0^2} = \\sqrt{84} \\approx 9{,}17\\text{ rad/s}$.",
+      "fuente": "Nueva Guía de Física I-2024, Unidad 11 (pág. 111); Serway 7ª ed., Cap. 15",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u11-teo-21",
+      "unidad": 11,
+      "tema": "Movimiento oscilatorio",
+      "tipo": "teorica",
+      "enunciado": "Al componer dos movimientos armónicos simples en direcciones **perpendiculares** ($x$ e $y$) de frecuencias $f_x$ y $f_y$, ¿qué condición debe cumplirse para obtener una **figura de Lissajous** estacionaria y cerrada?",
+      "opciones": [
+        "Que las amplitudes $A_x$ y $A_y$ sean irracionales entre sí.",
+        "Que la diferencia de fase sea exactamente $\\pi$.",
+        "Que el amortiguamiento sea crítico en ambos ejes.",
+        "Que el cociente de frecuencias $f_x / f_y$ sea un número racional (cociente de enteros)."
+      ],
+      "correcta": 3,
+      "pista": "Pensá cuándo vuelve la partícula exactamente al mismo estado $(x, y, v_x, v_y)$ después de un período común.",
+      "explicacion": "La trayectoria en el plano $xy$ se cierra periódicamente si y solo si existe un período común tal que $n_x T_x = n_y T_y$, es decir, si $f_x / f_y$ es un número **racional**.",
+      "fuente": "Apunte Lancioni Unidad 11; Programa Analítico UTN-FRC Unidad 11",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u11-prac-11",
+      "unidad": 11,
+      "tema": "Movimiento oscilatorio",
+      "tipo": "practica",
+      "enunciado": "Un disco horizontal de momento de inercia $I = 0{,}040\\text{ kg}\\cdot\\text{m}^2$ está suspendido de un alambre vertical cuya constante de torsión es $\\kappa = 1{,}60\\text{ N}\\cdot\\text{m/rad}$. Calcule el período $T$ de pequeñas oscilaciones de este **péndulo de torsión**.",
+      "respuesta": 0.99,
+      "unidad_medida": "s",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Usá la fórmula del péndulo de torsión: $T = 2\\pi\\sqrt{I / \\kappa}$.",
+      "explicacion": "$T = 2\\pi\\sqrt{\\frac{I}{\\kappa}} = 2\\pi\\sqrt{\\frac{0{,}040}{1{,}60}} = 2\\pi\\sqrt{0{,}025} \\approx 0{,}993\\text{ s}$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 13 (Sec. 13.5)",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u11-prac-12",
+      "unidad": 11,
+      "tema": "Movimiento oscilatorio",
+      "tipo": "practica",
+      "enunciado": "Un oscilador amortiguado de masa $m = 1{,}0\\text{ kg}$, constante elástica $k = 100\\text{ N/m}$ y constante de amortiguación $b = 2{,}0\\text{ kg/s}$ es impulsado en **resonancia** por una fuerza periódica $F(t) = 4{,}0\\cos(\\omega_0 t)\\text{ N}$ (donde $\\omega_0 = \\sqrt{k/m}$). Calcule la amplitud estacionaria $A$ en centímetros.",
+      "respuesta": 20,
+      "unidad_medida": "cm",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "En resonancia ($\\omega = \\omega_0$), la expresión de amplitud forzada se simplifica a $A = \\frac{F_0}{b\\omega_0}$.",
+      "explicacion": "La frecuencia natural es $\\omega_0 = \\sqrt{\\frac{100}{1{,}0}} = 10\\text{ rad/s}$.\nEn resonancia ($\\omega = \\omega_0$):\n$A = \\frac{F_0}{b\\omega_0} = \\frac{4{,}0}{2{,}0 \\times 10} = 0{,}20\\text{ m} = 20\\text{ cm}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 11 (pág. 111); Serway 7ª ed., Cap. 15",
       "estado": "aprobada",
       "editada_manualmente": false
@@ -6499,7 +7146,8 @@
       "explicacion": "Con $n = 2$: $f_2 = 2\\frac{260}{2(0{,}65)} = \\frac{260}{0{,}65} = 400\\text{ Hz}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 15 (Sec. 15.8)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u12_ondas_estacionarias_tubos.svg"
     },
     {
       "id": "u12-prac-09",
@@ -6515,7 +7163,8 @@
       "explicacion": "Para un tubo cerrado en un extremo, $f_1 = \\frac{v}{4L} = \\frac{340}{4 \\times 0{,}85} = \\frac{340}{3{,}40} = 100\\text{ Hz}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.5)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u12_ondas_estacionarias_tubos.svg"
     },
     {
       "id": "u12-prac-10",
@@ -6530,6 +7179,76 @@
       "pista": "Cuando la fuente se acerca a un receptor en reposo, el denominador disminuye: $f' = f_0\\frac{v}{v - v_f}$.",
       "explicacion": "$f' = f_0\\frac{v}{v - v_f} = 600\\frac{340}{340 - 34} = 600\\frac{340}{306} \\approx 666{,}67\\text{ Hz}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.8); Serway 7ª ed., Cap. 17",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u12-teo-21",
+      "unidad": 12,
+      "tema": "Ondas elásticas",
+      "tipo": "teorica",
+      "enunciado": "De acuerdo con las **curvas isofónicas** (de igual sonoridad, medidas en **fon**) del oído humano promedio, ¿qué ocurre con la sensación de sonoridad al escuchar tonos puros de distinto tono (frecuencia) con el mismo nivel en $\\text{dB}$?",
+      "opciones": [
+        "La sonoridad percibida depende fuertemente de la frecuencia: el oído humano es mucho más sensible entre $2\\text{ kHz}$ y $4\\text{ kHz}$ que en frecuencias muy graves o muy agudas.",
+        "Dos sonidos con igual nivel en $\\text{dB}$ siempre suenan exactamente igual de fuertes a cualquier frecuencia.",
+        "El umbral de audición es constante en $0\\text{ dB}$ para todas las frecuencias de $20\\text{ Hz}$ a $20\\text{ kHz}$.",
+        "La unidad fon mide la velocidad de propagación del sonido en función del timbre."
+      ],
+      "correcta": 0,
+      "pista": "Recordá que el umbral de $0\\text{ dB}$ ($I_0 = 10^{-12}\\text{ W/m}^2$) se define a $1000\\text{ Hz}$, pero a $50\\text{ Hz}$ necesitamos muchos más dB para oírlo.",
+      "explicacion": "Una curva isofónica une puntos de igual sonoridad subjetiva (en **fon**, igualados al nivel en $\\text{dB}$ de un tono de $1000\\text{ Hz}$). Muestra que el oído requiere mayor intensidad en graves/extremos agudos y alcanza su máxima sensibilidad cerca de $2$–$4\\text{ kHz}$.",
+      "fuente": "Apunte Lancioni Unidad 12; Programa Analítico UTN-FRC Unidad 12",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u12-teo-22",
+      "unidad": 12,
+      "tema": "Ondas elásticas",
+      "tipo": "teorica",
+      "enunciado": "Cuando se superponen dos ondas sonoras de igual amplitud y frecuencias ligeramente diferentes $f_1$ y $f_2$, el oído percibe variaciones periódicas de intensidad llamadas **batidos** o **pulsaciones**. ¿Cuál es la frecuencia de batido?",
+      "opciones": [
+        "El promedio $(f_1 + f_2)/2$.",
+        "La suma $f_1 + f_2$.",
+        "El valor absoluto de la diferencia: $f_{\\text{bat}} = |f_1 - f_2|$.",
+        "El producto $\\sqrt{f_1 f_2}$."
+      ],
+      "correcta": 2,
+      "pista": "Al sumar $\\cos(2\\pi f_1 t) + \\cos(2\\pi f_2 t)$, la envolvente varía con frecuencia $|f_1 - f_2|/2$ pero su módulo tiene dos máximos por ciclo.",
+      "explicacion": "Al superponer ambas ondas resulta una onda portadora de frecuencia media $(f_1+f_2)/2$ modulada por una envolvente cuya amplitud alcanza un máximo $|f_1 - f_2|$ veces por segundo, es decir, $f_{\\text{bat}} = |f_1 - f_2|$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.7); Serway 7ª ed., Cap. 18",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u12-prac-11",
+      "unidad": 12,
+      "tema": "Ondas elásticas",
+      "tipo": "practica",
+      "enunciado": "Dos diapasones emiten simultáneamente ondas sonoras de frecuencias $f_1 = 440\\text{ Hz}$ y $f_2 = 446\\text{ Hz}$. Calcule la **frecuencia de batido** (pulsaciones por segundo) percibida por un oyente.",
+      "respuesta": 6,
+      "unidad_medida": "Hz",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Restá las dos frecuencias: $f_{\\text{bat}} = |f_1 - f_2|$.",
+      "explicacion": "La frecuencia de batido es $f_{\\text{bat}} = |f_1 - f_2| = |446 - 440| = 6\\text{ Hz}$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 16 (Sec. 16.7)",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u12-prac-12",
+      "unidad": 12,
+      "tema": "Ondas elásticas",
+      "tipo": "practica",
+      "enunciado": "Una onda sonora presenta una amplitud eficaz de **presión sonora** $p_{\\text{rms}} = 0{,}20\\text{ Pa}$. Tomando como presión de referencia $p_0 = 2{,}0\\times 10^{-5}\\text{ Pa}$, calcule el **nivel de presión sonora** (SPL) $L_p = 20\\log_{10}(p_{\\text{rms}}/p_0)$ en decibeles ($\\text{dB}$).",
+      "respuesta": 80,
+      "unidad_medida": "dB",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Calculá primero el cociente $p_{\\text{rms}} / p_0 = 10^4$ y aplicá $20\\log_{10}(10^4)$.",
+      "explicacion": "$L_p = 20\\log_{10}\\left(\\frac{0{,}20}{2{,}0\\times 10^{-5}}\\right) = 20\\log_{10}(10^4) = 20 \\times 4 = 80\\text{ dB}$.",
+      "fuente": "Programa Analítico UTN-FRC Unidad 12; Apunte Lancioni Unidad 12",
       "estado": "aprobada",
       "editada_manualmente": false
     },
@@ -6959,7 +7678,8 @@
       "explicacion": "A la cota de la interfaz: $p_{\\text{atm}} + \\rho_{\\text{aceite}} g h_{\\text{aceite}} = p_{\\text{atm}} + \\rho_{\\text{agua}} g h_{\\text{agua}}$.\nDespejando: $h_{\\text{agua}} = \\frac{800}{1000} \\times 25\\text{ cm} = 20\\text{ cm}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 13; Sears-Zemansky 12ª ed., Cap. 14",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u13_tubo_en_u.svg"
     },
     {
       "id": "u13-prac-04",
@@ -7070,6 +7790,22 @@
       "pista": "Recordá que una burbuja de jabón posee dos superficies aire-líquido (interna y externa): $\\Delta p = \\frac{4\\gamma}{R}$.",
       "explicacion": "Como la burbuja tiene dos caras superficiales, la Ley de Young-Laplace da $\\Delta p = \\frac{4\\gamma}{R} = \\frac{4 \\times 0{,}025}{2{,}0\\times 10^{-3}} = 50\\text{ Pa}$.",
       "fuente": "Apunte Lancioni Unidad 13; Sears-Zemansky 12ª ed., Cap. 14",
+      "estado": "aprobada",
+      "editada_manualmente": false
+    },
+    {
+      "id": "u13-prac-11",
+      "unidad": 13,
+      "tema": "Fluidos en equilibrio",
+      "tipo": "practica",
+      "enunciado": "Un barómetro de mercurio (tubo de Torricelli) contiene mercurio de densidad $\\rho_{\\text{Hg}} = 13\\,600\\text{ kg/m}^3$ ($g = 9{,}8\\text{ m/s}^2$). Si la presión atmosférica local es $p_{\\text{atm}} = 101\\,300\\text{ Pa}$, calcule la altura de la columna de mercurio en milímetros.",
+      "respuesta": 760.05,
+      "unidad_medida": "mm",
+      "tolerancia": 2,
+      "tipo_tolerancia": "porcentual",
+      "pista": "Despejá $h$ de $p_{\\text{atm}} = \\rho_{\\text{Hg}} g h$ y pasá el resultado a milímetros.",
+      "explicacion": "$h = \\frac{p_{\\text{atm}}}{\\rho_{\\text{Hg}} g} = \\frac{101\\,300}{13\\,600 \\times 9{,}8} = \\frac{101\\,300}{133\\,280} \\approx 0{,}76005\\text{ m} = 760{,}05\\text{ mm}$.",
+      "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 14 (Sec. 14.2); Apunte Lancioni Unidad 13",
       "estado": "aprobada",
       "editada_manualmente": false
     },
@@ -7531,7 +8267,8 @@
       "explicacion": "Por continuidad: $v_2 = 0{,}50\\left(\\frac{0{,}40}{0{,}20}\\right)^2 = 2{,}0\\text{ m/s}$.\nPor Bernoulli horizontal: $p_2 = p_1 + \\frac{1}{2}\\rho(v_1^2 - v_2^2) = 160\\,000 + 500(0{,}25 - 4{,}0) = 158\\,125\\text{ Pa} \\approx 158{,}13\\text{ kPa}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 14 (pág. 129, Ej. 15, corregido); Sears-Zemansky Cap. 14",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u14_tubo_venturi.svg"
     },
     {
       "id": "u14-prac-06",
@@ -7563,7 +8300,8 @@
       "explicacion": "Como $v_2 = 3v_1$, la ecuación de Bernoulli da $\\Delta p = \\frac{1}{2}\\rho(9v_1^2 - v_1^2) = 4\\rho v_1^2$.\nDespejando: $v_1 = \\sqrt{\\frac{16\\,000}{4 \\times 1000}} = \\sqrt{4} = 2{,}0\\text{ m/s}$.",
       "fuente": "Finales Física I UTN-FRC; Sears-Zemansky 12ª ed., Cap. 14",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u14_tubo_venturi.svg"
     },
     {
       "id": "u14-prac-08",
@@ -8023,7 +8761,8 @@
       "explicacion": "$v_t = \\frac{2(3{,}0\\times 10^{-3})^2(9{,}8)(7800 - 900)}{9(0{,}30)} = \\frac{1{,}21716}{2{,}70} \\approx 0{,}4508\\text{ m/s} = 45{,}08\\text{ cm/s}$.",
       "fuente": "Sears-Zemansky 12ª ed., Cap. 14; Apunte Cátedra Unidad 15",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u15_stokes_esfera_fluido.svg"
     },
     {
       "id": "u15-prac-03",
@@ -8039,7 +8778,8 @@
       "explicacion": "$\\eta = \\frac{2(2{,}0\\times 10^{-3})^2(9{,}8)(2500 - 850)}{9(0{,}040)} = \\frac{0{,}12936}{0{,}36} \\approx 0{,}359\\text{ Pa}\\cdot\\text{s}$.",
       "fuente": "Experiencia de Laboratorio Stokes UTN-FRC; Unidad 15",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u15_stokes_esfera_fluido.svg"
     },
     {
       "id": "u15-prac-04",

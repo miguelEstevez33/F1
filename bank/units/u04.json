@@ -486,7 +486,8 @@
     "explicacion": "La normal vale $N = mg\\cos 30^\\circ = 98\\cos 30^\\circ \\approx 84{,}87\\text{ N}$ y el rozamiento $f_c = 0{,}20\\,N \\approx 16{,}97\\text{ N}$.\nLa componente del peso es $mg\\sin 30^\\circ = 49{,}0\\text{ N}$.\nLuego $a = \\frac{100 - 49{,}0 - 16{,}97}{10} \\approx 3{,}40\\text{ m/s}^2$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 4",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u04_plano_inclinado_dcl.svg"
   },
   {
     "id": "u04-prac-13",
@@ -536,6 +537,80 @@
     "pista": "Hallá primero la aceleración del sistema completo y luego aplicá la 2ª Ley solo al bloque $m_2$.",
     "explicacion": "Para el conjunto: $a = \\frac{F - \\mu_c(m_1+m_2)g}{m_1+m_2} = \\frac{50 - 24{,}5}{10} = 2{,}55\\text{ m/s}^2$.\nSobre $m_2$: $F_{12} - \\mu_c m_2 g = m_2 a \\Rightarrow F_{12} = 6{,}0(2{,}55 + 0{,}25 \\times 9{,}8) = 30\\text{ N}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 4-5; Nueva Guía de Física I-2024, Unidad 4",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u04-teo-16",
+    "unidad": 4,
+    "tema": "Fundamentos de la dinámica",
+    "tipo": "teorica",
+    "enunciado": "La **Segunda Ley de Kepler** establece que el radio vector que une un planeta con el Sol barre áreas iguales en tiempos iguales. ¿De qué principio físico fundamental es consecuencia directa esta ley?",
+    "opciones": [
+      "De la conservación de la energía cinética del planeta en todo punto de la elipse.",
+      "De la conservación del momento angular debido a que la fuerza gravitatoria es una fuerza central ($\\vec{\\tau} = \\vec{r}\\times\\vec{F}_g = \\vec{0}$).",
+      "De la existencia de una fuerza tangencial que impulsa al planeta.",
+      "De que la órbita sea siempre perfectamente circular."
+    ],
+    "correcta": 1,
+    "pista": "Evaluá el torque $\\vec{\\tau}$ de la fuerza gravitatoria respecto del centro del Sol.",
+    "explicacion": "Al apuntar siempre hacia el Sol, $\\vec{F}_g$ es antiparalela a $\\vec{r}$ y su torque respecto del Sol es nulo. Por lo tanto se conserva el momento angular $\\vec{L}$, cuya magnitud es proporcional a la velocidad areolar $\\frac{dA}{dt} = \\frac{L}{2m} = \\text{cte}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 12 (Sec. 12.5); Serway 7ª ed., Cap. 13",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u04-teo-17",
+    "unidad": 4,
+    "tema": "Fundamentos de la dinámica",
+    "tipo": "teorica",
+    "enunciado": "En un sistema de referencia no inercial que gira con velocidad angular $\\vec{\\omega}$ (como la Tierra), un cuerpo que se mueve con velocidad $\\vec{v}'$ experimenta la **fuerza de Coriolis** $\\vec{F}_{\\text{Cor}} = -2m(\\vec{\\omega}\\times\\vec{v}')$. ¿Cuál es una característica esencial de esta fuerza?",
+    "opciones": [
+      "Actúa incluso si la partícula está en reposo respecto del marco rotante ($\\vec{v}' = \\vec{0}$).",
+      "Aumenta la rapidez del cuerpo realizando trabajo positivo sobre él.",
+      "Es siempre perpendicular a $\\vec{v}'$, desvía la trayectoria lateralmente (hacia la izquierda en el hemisferio sur) y no realiza trabajo en el marco rotante.",
+      "Es una fuerza real de interacción electromagnética con los polos terrestres."
+    ],
+    "correcta": 2,
+    "pista": "Observá el producto vectorial $\\vec{\\omega}\\times\\vec{v}'$: siempre es perpendicular a $\\vec{v}'$.",
+    "explicacion": "La fuerza de Coriolis solo aparece cuando $\\vec{v}' \\neq \\vec{0}$ y no es paralela al eje de rotación. Al ser ortogonal a $\\vec{v}'$, su potencia $\\vec{F}_{\\text{Cor}}\\cdot\\vec{v}' = 0$, por lo que solo curva el movimiento sin cambiar la rapidez.",
+    "fuente": "Apunte Lancioni Unidad 4; Programa Analítico UTN-FRC Unidad 4",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u04-teo-18",
+    "unidad": 4,
+    "tema": "Fundamentos de la dinámica",
+    "tipo": "teorica",
+    "enunciado": "En el **Sistema Técnico** de unidades (MKS gravitacional), las magnitudes fundamentales son longitud ($\\text{m}$), fuerza ($\\text{kgf}$ o kilopondio) y tiempo ($\\text{s}$). ¿Cuál es la equivalencia exacta del kilogramo-fuerza ($\\text{kgf}$) y de la unidad técnica de masa ($\\text{UTM}$) en el SI?",
+    "opciones": [
+      "$1\\text{ kgf} = 9{,}8\\text{ N}$ y $1\\text{ UTM} = 9{,}8\\text{ kg}$.",
+      "$1\\text{ kgf} = 1\\text{ N}$ y $1\\text{ UTM} = 1\\text{ kg}$.",
+      "$1\\text{ kgf} = 10^5\\text{ N}$ y $1\\text{ UTM} = 10^3\\text{ kg}$.",
+      "$1\\text{ kgf} = 0{,}102\\text{ N}$ y $1\\text{ UTM} = 0{,}102\\text{ kg}$."
+    ],
+    "correcta": 0,
+    "pista": "Recordá que $1\\text{ kgf}$ es el peso de $1\\text{ kg}$ en gravedad normal $g = 9{,}8\\text{ m/s}^2$, y $1\\text{ UTM} = 1\\text{ kgf}/(1\\text{ m/s}^2)$.",
+    "explicacion": "Por definición, $1\\text{ kgf} = 1\\text{ kg} \\times 9{,}8\\text{ m/s}^2 = 9{,}8\\text{ N}$. Como $m = F/a$, la unidad técnica de masa que acelera a $1\\text{ m/s}^2$ bajo $1\\text{ kgf}$ vale $1\\text{ UTM} = \\frac{9{,}8\\text{ N}}{1\\text{ m/s}^2} = 9{,}8\\text{ kg}$.",
+    "fuente": "Nueva Guía de Física I-2024, Unidad 4; Apunte Lancioni Unidad 4",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u04-prac-16",
+    "unidad": 4,
+    "tema": "Fundamentos de la dinámica",
+    "tipo": "practica",
+    "enunciado": "Un satélite describe una órbita circular de radio $r_1$ alrededor de un planeta con período $T_1 = 2{,}0\\text{ h}$. Aplicando la **Tercera Ley de Kepler** ($T^2 \\propto r^3$), calcule el período $T_2$ en horas de otro satélite en órbita circular de radio $r_2 = 4\\,r_1$ alrededor del mismo planeta.",
+    "respuesta": 16,
+    "unidad_medida": "h",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "2.0 * 4**(3 / 2)",
+    "pista": "Usá $(T_2 / T_1)^2 = (r_2 / r_1)^3$, es decir, $T_2 = T_1 (r_2 / r_1)^{3/2}$.",
+    "explicacion": "Por la Tercera Ley de Kepler: $\\left(\\frac{T_2}{T_1}\\right)^2 = \\left(\\frac{4r_1}{r_1}\\right)^3 = 64$.\nTomando raíz cuadrada: $T_2 = 8\\,T_1 = 8 \\times 2{,}0\\text{ h} = 16\\text{ h}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 12 (Sec. 12.5)",
     "estado": "aprobada",
     "editada_manualmente": false
   }

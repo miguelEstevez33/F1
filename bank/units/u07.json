@@ -160,7 +160,8 @@
     "explicacion": "Para rodadura pura, $\\omega = v_{CM}/R$ y $\\alpha = a_{CM}/R$.\nEn el punto más alto:\n- Aceleración horizontal (traslación + tangencial): $a_x = a_{CM} + \\alpha R = 2a_{CM} = 4{,}0\\text{ m/s}^2$.\n- Aceleración vertical (centrípeta hacia abajo): $a_y = \\omega^2 R = \\frac{v_{CM}^2}{R} = \\frac{6{,}0^2}{0{,}40} = 90{,}0\\text{ m/s}^2$.\nMódulo total: $a = \\sqrt{4{,}0^2 + 90{,}0^2} = \\sqrt{8116} \\approx 90{,}09\\text{ m/s}^2$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.3); Nueva Guía de Física I-2024, Unidad 7",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u07_rodadura_cir_velocidades.svg"
   },
   {
     "id": "u07-prac-05",
@@ -536,6 +537,44 @@
     "pista": "Combiná perpendicularmente $a_t = \\alpha R$ y $a_n = \\omega^2 R$.",
     "explicacion": "$a_t = \\alpha R = 12 \\times 0{,}20 = 2{,}4\\text{ m/s}^2$ y $a_n = \\omega^2 R = 25 \\times 0{,}20 = 5{,}0\\text{ m/s}^2$.\nLa aceleración total resulta $a = \\sqrt{2{,}4^2 + 5{,}0^2} = \\sqrt{30{,}76} \\approx 5{,}55\\text{ m/s}^2$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 9 (Sec. 9.3)",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u07-teo-16",
+    "unidad": 7,
+    "tema": "Cinemática del sólido",
+    "tipo": "teorica",
+    "enunciado": "Para dos puntos cualesquiera $A$ y $B$ de un mismo sólido rígido vinculados por $\\vec{v}_B = \\vec{v}_A + \\vec{\\omega}\\times\\vec{r}_{B/A}$, ¿qué propiedad cumplen siempre las **proyecciones** de $\\vec{v}_A$ y $\\vec{v}_B$ sobre la recta que une $A$ y $B$?",
+    "opciones": [
+      "Son iguales entre sí, porque la distancia entre $A$ y $B$ permanece invariable.",
+      "Siempre valen cero en cualquier movimiento plano.",
+      "Tienen sentidos opuestos e igual módulo.",
+      "Su diferencia es igual a $\\omega\\cdot AB$."
+    ],
+    "correcta": 0,
+    "pista": "Hacé el producto escalar de $\\vec{v}_B - \\vec{v}_A = \\vec{\\omega}\\times\\vec{r}_{B/A}$ con el vector $\\vec{r}_{B/A}$.",
+    "explicacion": "Como $\\vec{\\omega}\\times\\vec{r}_{B/A}$ es perpendicular a $\\vec{r}_{B/A}$, se cumple $(\\vec{v}_B - \\vec{v}_A)\\cdot\\vec{r}_{B/A} = 0$, es decir, la componente de velocidad a lo largo del segmento $AB$ es idéntica para ambos puntos (condición de equiproyectividad).",
+    "fuente": "Apunte Lancioni Unidad 7; Programa Analítico UTN-FRC Unidad 7",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u07-teo-17",
+    "unidad": 7,
+    "tema": "Cinemática del sólido",
+    "tipo": "teorica",
+    "enunciado": "Una esfera avanza hacia la derecha sobre el piso ($v_{CM} > 0$) girando en sentido horario con velocidad angular $\\omega$, pero **patinando** porque $v_{CM} > \\omega R$. ¿Qué velocidad tiene el punto inferior de la esfera respecto del piso?",
+    "opciones": [
+      "Velocidad nula, porque siempre el punto inferior es el CIR.",
+      "Velocidad dirigida hacia la derecha con módulo $v_{CM} - \\omega R$.",
+      "Velocidad dirigida hacia la izquierda con módulo $\\omega R - v_{CM}$.",
+      "Velocidad dirigida verticalmente hacia arriba."
+    ],
+    "correcta": 1,
+    "pista": "Superponé la traslación hacia la derecha ($+v_{CM}$) con la rotación horaria en la base ($-\\omega R$).",
+    "explicacion": "En la base, la traslación aporta $+v_{CM}$ (derecha) y la rotación horaria aporta $-\\omega R$ (izquierda). Como $v_{CM} > \\omega R$, la resultante $v_{\\text{base}} = v_{CM} - \\omega R > 0$ apunta hacia la **derecha**.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10; Apunte Lancioni Unidad 7",
     "estado": "aprobada",
     "editada_manualmente": false
   }

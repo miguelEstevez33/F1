@@ -109,7 +109,8 @@
     "explicacion": "1) Tras incrustarse la bala, el conjunto sube $h = 0{,}10\\text{ m}$ conservando energía mecánica:\n$V = \\sqrt{2gh} = \\sqrt{2 \\times 9{,}8 \\times 0{,}10} = \\sqrt{1{,}96} = 1{,}40\\text{ m/s}$.\n2) Durante el choque plástico se conserva la cantidad de movimiento horizontal:\n$m v_0 = (m + M)V \\implies v_0 = \\frac{0{,}020 + 5{,}0}{0{,}020} \\times 1{,}40 = 251 \\times 1{,}40 = 351{,}4\\text{ m/s}$.",
     "fuente": "Examen Final Práctico Física I UTN-FRC (Data/Finales/Copia de Final (4).jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u06_pendulo_balistico.svg"
   },
   {
     "id": "u06-prac-02",
@@ -340,7 +341,8 @@
     "explicacion": "1) Choque plástico: $m + M = 0{,}015 + 2{,}985 = 3{,}00\\text{ kg}$.\n$V = \\frac{0{,}015 \\times 400}{3{,}00} = 2{,}00\\text{ m/s}$.\n2) Ascenso conservando energía mecánica:\n$h = \\frac{V^2}{2g} = \\frac{2{,}00^2}{2 \\times 9{,}8} = \\frac{4{,}0}{19{,}6} \\approx 0{,}204\\text{ m}$.",
     "fuente": "Variante péndulo balístico — Sears-Zemansky 12ª ed., Vol. 1, Cap. 8 (Sec. 8.3) y Finales UTN-FRC",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u06_pendulo_balistico.svg"
   },
   {
     "id": "u06-prac-10",
@@ -536,6 +538,42 @@
     "pista": "Hallá primero la velocidad final común por conservación de $\\vec{p}$ y luego calculá $K_i - K_f$.",
     "explicacion": "Por conservación de la cantidad de movimiento: $V_f = \\frac{4{,}0 \\times 6{,}0}{4{,}0 + 2{,}0} = 4{,}0\\text{ m/s}$.\n$K_i = \\frac{1}{2}(4{,}0)(6{,}0)^2 = 72\\text{ J}$; $K_f = \\frac{1}{2}(6{,}0)(4{,}0)^2 = 48\\text{ J}$.\nEnergía disipada: $\\Delta K_{\\text{perd}} = 72 - 48 = 24\\text{ J}$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 6; Serway 7ª ed., Cap. 9",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u06-teo-16",
+    "unidad": 6,
+    "tema": "Dinámica de los sistemas de puntos materiales",
+    "tipo": "teorica",
+    "enunciado": "En un cohete de masa instantánea $m$ que expulsa gases hacia atrás con rapidez constante $v_{\\text{escape}}$ respecto del cohete a una tasa másica $|dm/dt|$, ¿de qué depende el módulo de la **fuerza de empuje** sobre el cohete?",
+    "opciones": [
+      "Únicamente de la densidad del aire atmosférico exterior.",
+      "De la masa total del combustible dividido por el tiempo total de vuelo.",
+      "De la presión hidrostática de la atmósfera multiplicada por el largo del cohete.",
+      "Del producto entre la rapidez relativa de escape de los gases y la tasa de eyección de masa: $F_{\\text{emp}} = v_{\\text{escape}} \\left|\\frac{dm}{dt}\\right|$."
+    ],
+    "correcta": 3,
+    "pista": "Aplicá el teorema del impulso $\\Delta p = F\\,\\Delta t$ al sistema cohete + masa de gas expulsada $dm$.",
+    "explicacion": "La conservación de la cantidad de movimiento en un sistema de masa variable conduce a la ecuación del cohete: $m\\frac{dv}{dt} = F_{\\text{ext}} + v_{\\text{escape}}\\left|\\frac{dm}{dt}\\right|$, donde el término de empuje es $v_{\\text{escape}}|dm/dt|$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 8 (Sec. 8.6); Serway 7ª ed., Cap. 9",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u06-prac-16",
+    "unidad": 6,
+    "tema": "Dinámica de los sistemas de puntos materiales",
+    "tipo": "practica",
+    "enunciado": "En un cruce horizontal sin fricción, un automóvil de masa $m_1 = 1000\\text{ kg}$ que viaja hacia el Este a $12\\text{ m/s}$ choca y queda unido a una camioneta de masa $m_2 = 1500\\text{ kg}$ que viajaba hacia el Norte a $6{,}0\\text{ m/s}$. Calcule la **rapidez** del conjunto inmediatamente después del choque.",
+    "respuesta": 6,
+    "unidad_medida": "m/s",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "sqrt((1000 * 12)**2 + (1500 * 6.0)**2) / (1000 + 1500)",
+    "pista": "Conservá por separado las componentes $P_x$ (Este) y $P_y$ (Norte), luego hallá $|\\vec{P}| / (m_1 + m_2)$.",
+    "explicacion": "$P_x = 1000 \\times 12 = 12\\,000\\text{ kg}\\cdot\\text{m/s}$ y $P_y = 1500 \\times 6{,}0 = 9000\\text{ kg}\\cdot\\text{m/s}$.\nEl módulo de la cantidad de movimiento total es $P = \\sqrt{12\\,000^2 + 9000^2} = 15\\,000\\text{ kg}\\cdot\\text{m/s}$.\nLuego $V_f = \\frac{15\\,000}{1000 + 1500} = 6{,}0\\text{ m/s}$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 8; Nueva Guía de Física I-2024, Unidad 6",
     "estado": "aprobada",
     "editada_manualmente": false
   }

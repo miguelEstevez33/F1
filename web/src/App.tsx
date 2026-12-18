@@ -3,6 +3,7 @@ import { TopNav, type AppSection } from './components/TopNav';
 import { selectMatchQuestions } from './engine/gameLogic';
 import type {
   BankData,
+  CommonExercisesData,
   GameConfig,
   PlayerProfile,
   Question,
@@ -10,6 +11,7 @@ import type {
   StudyGuideData,
   SyllabusUnit,
 } from './engine/types';
+import { CommonExercisesScreen } from './screens/CommonExercisesScreen';
 import { FormulasScreen } from './screens/FormulasScreen';
 import { PlayScreen } from './screens/PlayScreen';
 import { SetupScreen } from './screens/SetupScreen';
@@ -41,7 +43,10 @@ const DEFAULT_CONFIG: GameConfig = {
 export const App: React.FC = () => {
   const [bank, setBank] = React.useState<BankData | null>(null);
   const [studyGuide, setStudyGuide] = React.useState<StudyGuideData | null>(null);
+  const [commonExercises, setCommonExercises] =
+    React.useState<CommonExercisesData | null>(null);
   const [studyError, setStudyError] = React.useState<string | null>(null);
+  const [commonError, setCommonError] = React.useState<string | null>(null);
   const [error, setError] = React.useState<string | null>(null);
   const [config, setConfig] = React.useState<GameConfig>(DEFAULT_CONFIG);
   const [usedIds, setUsedIds] = React.useState<Set<string>>(() => new Set());
@@ -92,6 +97,24 @@ export const App: React.FC = () => {
         );
       });
 
+    fetch('./common_exercises.json', { cache: 'no-cache' })
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status} al cargar common_exercises.json`);
+        return res.json() as Promise<CommonExercisesData>;
+      })
+      .then((data) => {
+        if (!active) return;
+        setCommonExercises(data);
+      })
+      .catch((err: unknown) => {
+        if (!active) return;
+        setCommonError(
+          err instanceof Error
+            ? err.message
+            : 'No se pudieron cargar los ejercicios clásicos.'
+        );
+      });
+
     return () => {
       active = false;
     };
@@ -129,7 +152,6 @@ export const App: React.FC = () => {
     setConfig((prev) => ({
       ...prev,
       selectedUnits: [unit],
-      mixMode: unit >= 11 && prev.mixMode === 'only_practica' ? 'only_teorica' : prev.mixMode,
     }));
     setScreen({ kind: 'setup' });
     setActiveTab('game');
@@ -208,6 +230,35 @@ export const App: React.FC = () => {
           />
         ) : (
           renderStudyFallback()
+        )
+      ) : activeTab === 'frecuentes' ? (
+        commonExercises ? (
+          <CommonExercisesScreen
+            syllabus={bank.syllabus}
+            exercises={commonExercises.exercises}
+            unitFilter={studyUnitFilter}
+            onUnitFilterChange={setStudyUnitFilter}
+            onGoToTheory={(unit) => {
+              setStudyUnitFilter(unit);
+              setActiveTab('teoria');
+            }}
+            onGoToFormulas={(unit) => {
+              setStudyUnitFilter(unit);
+              setActiveTab('formulas');
+            }}
+            onPracticeUnit={handlePracticeUnit}
+          />
+        ) : (
+          <div className="app-shell">
+            <div className="arena-card error-card">
+              <h1>Ejercicios clásicos no disponibles</h1>
+              <p>{commonError ?? 'Cargando ejercicios frecuentes...'}</p>
+              <p>
+                Ejecutá <code>python scripts/verify_bank.py</code> para compilar{' '}
+                <code>web/public/common_exercises.json</code>.
+              </p>
+            </div>
+          </div>
         )
       ) : screen.kind === 'setup' ? (
         <SetupScreen

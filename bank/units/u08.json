@@ -307,7 +307,8 @@
     "explicacion": "Por conservación de la energía mecánica en rodadura pura ($\\omega = v_{CM}/R$):\n$Mgh = \\frac{1}{2}M v_{CM}^2 + \\frac{1}{2}\\left(\\frac{2}{5}M R^2\\right)\\frac{v_{CM}^2}{R^2} = \\frac{7}{10}M v_{CM}^2$.\nDespejando: $v_{CM} = \\sqrt{\\frac{10 g h}{7}} = \\sqrt{\\frac{10 \\times 9{,}8 \\times 3{,}5}{7}} = \\sqrt{49} = 7{,}0\\text{ m/s}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.3); Nueva Guía de Física I-2024, Unidad 8",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u08_rodadura_plano_inclinado.svg"
   },
   {
     "id": "u08-prac-08",
@@ -358,7 +359,8 @@
     "explicacion": "Combinando la segunda ley traslacional ($Mg\\sin\\theta - f_e = M a_{CM}$) con la rotacional ($f_e R = \\frac{1}{2}MR^2\\,\\frac{a_{CM}}{R}$):\n$a_{CM} = \\frac{g\\sin 30^\\circ}{1 + 1/2} = \\frac{2}{3}(9{,}8)(0{,}50) \\approx 3{,}27\\text{ m/s}^2$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.3); Nueva Guía de Física I-2024, Unidad 8",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u08_rodadura_plano_inclinado.svg"
   },
   {
     "id": "u08-teo-11",
@@ -537,6 +539,61 @@
     "pista": "Aplicá la relación de precesión estacionaria $\\Omega = \\frac{\\tau}{L} = \\frac{mgd}{I\\omega}$.",
     "explicacion": "El torque del peso vale $\\tau = mgd = 0{,}80 \\times 9{,}8 \\times 0{,}090 = 0{,}7056\\text{ N}\\cdot\\text{m}$, y el momento angular de espín es $L = I\\omega = 0{,}012 \\times 150 = 1{,}80\\text{ kg}\\cdot\\text{m}^2/\\text{s}$.\nLuego $\\Omega = \\frac{0{,}7056}{1{,}80} = 0{,}392\\text{ rad/s}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.7); Finales Física I UTN-FRC",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u08-teo-16",
+    "unidad": 8,
+    "tema": "Dinámica del sólido",
+    "tipo": "teorica",
+    "enunciado": "Al soltar un trompo o giróscopo que gira rápidamente con su eje inclinado un ángulo $\\theta$ respecto de la vertical, además de girar horizontalmente (precesión), su eje presenta una pequeña oscilación vertical periódica de subida y bajada en $\\theta$. ¿Cómo se denomina este movimiento?",
+    "opciones": [
+      "Traslación pura.",
+      "Resonancia armónica.",
+      "Nutación.",
+      "Pivoteo estacionario."
+    ],
+    "correcta": 2,
+    "pista": "Es el cabeceo o vibración del ángulo de inclinación $\\theta$ que acompaña a la precesión.",
+    "explicacion": "La **nutación** es la oscilación periódica del ángulo de inclinación $\\theta$ (entre el eje de simetría del giróscopo y la vertical) superpuesta al movimiento de precesión.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.7); Apunte Lancioni Unidad 8",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u08-teo-17",
+    "unidad": 8,
+    "tema": "Dinámica del sólido",
+    "tipo": "teorica",
+    "enunciado": "¿Qué establece el **Teorema de los ejes perpendiculares** para una lámina plana y delgada contenida en el plano $xy$?",
+    "opciones": [
+      "Que el momento de inercia respecto de cualquier eje del plano es nulo.",
+      "Que $I_x = I_y = I_z$ para cualquier figura plana.",
+      "Que $I_z = I_x \\cdot I_y$ si el origen coincide con el centro de masa.",
+      "Que el momento de inercia respecto del eje $z$ (perpendicular a la lámina) es igual a la suma de los momentos de inercia respecto de dos ejes ortogonales $x$ e $y$ contenidos en el plano de la lámina que se cortan en $z$: $I_z = I_x + I_y$."
+    ],
+    "correcta": 3,
+    "pista": "Como $z=0$ en la lámina, la distancia al cuadrado al eje $z$ es $r^2 = x^2 + y^2$.",
+    "explicacion": "Para una lámina plana en $z = 0$, $I_z = \\int (x^2 + y^2)\\,dm = \\int y^2\\,dm + \\int x^2\\,dm = I_x + I_y$. Es muy útil para hallar el momento de inercia de un disco o placa respecto de un diámetro.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 9; Apunte Lancioni Unidad 8",
+    "estado": "aprobada",
+    "editada_manualmente": false
+  },
+  {
+    "id": "u08-prac-16",
+    "unidad": 8,
+    "tema": "Dinámica del sólido",
+    "tipo": "practica",
+    "enunciado": "Un disco plano uniforme de masa $M = 4{,}0\\text{ kg}$ y radio $R = 0{,}50\\text{ m}$ tiene momento de inercia $I_z = \\frac{1}{2}MR^2$ respecto del eje perpendicular que pasa por su centro. Aplicando el **Teorema de los ejes perpendiculares**, calcule su momento de inercia respecto de un diámetro contenido en el plano del disco.",
+    "respuesta": 0.25,
+    "unidad_medida": "kg*m^2",
+    "tolerancia": 2,
+    "tipo_tolerancia": "porcentual",
+    "verificacion_py": "0.25 * 4.0 * 0.50**2",
+    "pista": "Por simetría, dos diámetros ortogonales $x$ e $y$ tienen igual momento de inercia ($I_x = I_y$) y suman $I_z$.",
+    "explicacion": "Por simetría $I_x = I_y = I_{\\text{diám}}$ y por el teorema de los ejes perpendiculares $I_z = I_x + I_y = 2I_{\\text{diám}}$.\nLuego $I_{\\text{diám}} = \\frac{1}{2}I_z = \\frac{1}{4}MR^2 = 0{,}25 \\times 4{,}0 \\times 0{,}50^2 = 0{,}25\\text{ kg}\\cdot\\text{m}^2$.",
+    "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 9; Apunte Lancioni Unidad 8",
     "estado": "aprobada",
     "editada_manualmente": false
   }
