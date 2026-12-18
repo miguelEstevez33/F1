@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T16:40:58.468449+00:00",
+  "generated_at": "2026-12-18T12:59:04.993282+00:00",
   "syllabus": [
     {
       "unidad": 1,
@@ -1303,7 +1303,7 @@
       ],
       "correcta": 1,
       "pista": "¿Cuál es la verdadera reacción al peso $\\vec{P}$ que la Tierra ejerce sobre el libro?",
-      "explicacion": "Que $\\vec{N} = -\\vec{P}$ se debe a la Primera/Segunda Ley de Newton en equilibrio ($\n\\sum \\vec{F} = \\vec{0}$), no a la Tercera. Ambas actúan sobre el libro. La reacción al peso es la fuerza gravitatoria hacia arriba que el libro ejerce sobre la Tierra, y la reacción a la normal es la fuerza de contacto hacia abajo que el libro ejerce sobre la mesa.",
+      "explicacion": "Que $\\vec{N} = -\\vec{P}$ se debe a la Primera/Segunda Ley de Newton en equilibrio ($\\sum \\vec{F} = \\vec{0}$), no a la Tercera. Ambas actúan sobre el libro. La reacción al peso es la fuerza gravitatoria hacia arriba que el libro ejerce sobre la Tierra, y la reacción a la normal es la fuerza de contacto hacia abajo que el libro ejerce sobre la mesa.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 4 (Sec. 4.5); Serway 7ª ed., Cap. 5 (Sec. 5.6)",
       "estado": "aprobada",
       "editada_manualmente": false
@@ -1313,7 +1313,7 @@
       "unidad": 4,
       "tema": "Fundamentos de la dinámica",
       "tipo": "teorica",
-      "enunciado": "Una caja pesada apoyada sobre un piso rugoso ($\n\\mu_s = 0{,}6$, $\n\\mu_c = 0{,}4$) pesa $100\\text{ N}$ y se la empuja horizontalmente con una fuerza de $30\\text{ N}$, por lo que permanece en reposo. ¿Cuánto vale la fuerza de rozamiento estático?",
+      "enunciado": "Una caja pesada apoyada sobre un piso rugoso ($\\mu_s = 0{,}6$, $\\mu_c = 0{,}4$) pesa $100\\text{ N}$ y se la empuja horizontalmente con una fuerza de $30\\text{ N}$, por lo que permanece en reposo. ¿Cuánto vale la fuerza de rozamiento estático?",
       "opciones": [
         "$60\\text{ N}$, porque siempre vale $f_s = \\mu_s N$.",
         "$30\\text{ N}$, porque se ajusta exactamente para equilibrar la fuerza aplicada sin superar $f_{s,\\max}$.",
@@ -1707,7 +1707,7 @@
       "tolerancia": 2,
       "tipo_tolerancia": "porcentual",
       "pista": "Calculá $W_{fr} = \\Delta E_m = \\Delta U_e + \\Delta U_g$ sabiendo que $\\Delta K = 0$, la deformación pasa de $0{,}5\\text{ m}$ a $0{,}2\\text{ m}$ y el descenso sobre la rampa es $d = 1{,}0 - 0{,}3 = 0{,}7\\text{ m}$.",
-      "explicacion": "Como parte y llega al reposo, $\\Delta K = 0$.\n1) Variación de energía elástica ($\n\\Delta x_i = 1{,}0 - 0{,}5 = 0{,}5\\text{ m}$, $\\Delta x_f = 0{,}3 - 0{,}5 = -0{,}2\\text{ m}$):\n$\\Delta U_e = \\frac{1}{2}(20)(0{,}2^2 - 0{,}5^2) = 10(0{,}04 - 0{,}25) = -2{,}10\\text{ J}$.\n2) Variación de energía gravitatoria (baja $d = 0{,}7\\text{ m}$ por el plano de $20^\\circ$):\n$\\Delta U_g = -m g d\\sin 20^\\circ = -1(10)(0{,}7)\\sin 20^\\circ \\approx -2{,}394\\text{ J}$.\nLuego $W_{fr} = \\Delta U_e + \\Delta U_g = -2{,}10 - 2{,}394 \\approx -4{,}49\\text{ J}$.",
+      "explicacion": "Como parte y llega al reposo, $\\Delta K = 0$.\n1) Variación de energía elástica ($\\Delta x_i = 1{,}0 - 0{,}5 = 0{,}5\\text{ m}$, $\\Delta x_f = 0{,}3 - 0{,}5 = -0{,}2\\text{ m}$):\n$\\Delta U_e = \\frac{1}{2}(20)(0{,}2^2 - 0{,}5^2) = 10(0{,}04 - 0{,}25) = -2{,}10\\text{ J}$.\n2) Variación de energía gravitatoria (baja $d = 0{,}7\\text{ m}$ por el plano de $20^\\circ$):\n$\\Delta U_g = -m g d\\sin 20^\\circ = -1(10)(0{,}7)\\sin 20^\\circ \\approx -2{,}394\\text{ J}$.\nLuego $W_{fr} = \\Delta U_e + \\Delta U_g = -2{,}10 - 2{,}394 \\approx -4{,}49\\text{ J}$.",
       "fuente": "Examen Final Física I UTN-FRC (04/03/2024), Ej. 2a (Data/Finales/Copia de F 04.03.2024 !.jpeg)",
       "estado": "aprobada",
       "editada_manualmente": false
@@ -2965,7 +2965,7 @@
       "tolerancia": 2,
       "tipo_tolerancia": "porcentual",
       "pista": "La fricción entre discos es una fuerza interna sin torque externo neto; aplicá conservación del momento angular $I_1\\omega_1 = (I_1 + I_2)\\omega_f$.",
-      "explicacion": "Al no existir torques externos respecto del eje vertical, se conserva el momento angular total:\n$L_i = L_f \\implies I_1 \\omega_1 = (I_1 + I_2)\\omega_f$.\n$\n\\omega_f = \\frac{2{,}4 \\times 15}{2{,}4 + 1{,}6} = \\frac{36}{4{,}0} = 9{,}0\\text{ rad/s}$.",
+      "explicacion": "Al no existir torques externos respecto del eje vertical, se conserva el momento angular total:\n$L_i = L_f \\implies I_1 \\omega_1 = (I_1 + I_2)\\omega_f$.\n$\\omega_f = \\frac{2{,}4 \\times 15}{2{,}4 + 1{,}6} = \\frac{36}{4{,}0} = 9{,}0\\text{ rad/s}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.6); Apunte Lancioni Unidades 7 y 8",
       "estado": "aprobada",
       "editada_manualmente": false

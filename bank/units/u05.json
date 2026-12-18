@@ -106,7 +106,7 @@
     "tipo_tolerancia": "porcentual",
     "verificacion_py": "0.5*20*(0.2**2 - 0.5**2) - 1*10*0.7*sin(20*pi/180)",
     "pista": "Calculá $W_{fr} = \\Delta E_m = \\Delta U_e + \\Delta U_g$ sabiendo que $\\Delta K = 0$, la deformación pasa de $0{,}5\\text{ m}$ a $0{,}2\\text{ m}$ y el descenso sobre la rampa es $d = 1{,}0 - 0{,}3 = 0{,}7\\text{ m}$.",
-    "explicacion": "Como parte y llega al reposo, $\\Delta K = 0$.\n1) Variación de energía elástica ($\n\\Delta x_i = 1{,}0 - 0{,}5 = 0{,}5\\text{ m}$, $\\Delta x_f = 0{,}3 - 0{,}5 = -0{,}2\\text{ m}$):\n$\\Delta U_e = \\frac{1}{2}(20)(0{,}2^2 - 0{,}5^2) = 10(0{,}04 - 0{,}25) = -2{,}10\\text{ J}$.\n2) Variación de energía gravitatoria (baja $d = 0{,}7\\text{ m}$ por el plano de $20^\\circ$):\n$\\Delta U_g = -m g d\\sin 20^\\circ = -1(10)(0{,}7)\\sin 20^\\circ \\approx -2{,}394\\text{ J}$.\nLuego $W_{fr} = \\Delta U_e + \\Delta U_g = -2{,}10 - 2{,}394 \\approx -4{,}49\\text{ J}$.",
+    "explicacion": "Como parte y llega al reposo, $\\Delta K = 0$.\n1) Variación de energía elástica ($\\Delta x_i = 1{,}0 - 0{,}5 = 0{,}5\\text{ m}$, $\\Delta x_f = 0{,}3 - 0{,}5 = -0{,}2\\text{ m}$):\n$\\Delta U_e = \\frac{1}{2}(20)(0{,}2^2 - 0{,}5^2) = 10(0{,}04 - 0{,}25) = -2{,}10\\text{ J}$.\n2) Variación de energía gravitatoria (baja $d = 0{,}7\\text{ m}$ por el plano de $20^\\circ$):\n$\\Delta U_g = -m g d\\sin 20^\\circ = -1(10)(0{,}7)\\sin 20^\\circ \\approx -2{,}394\\text{ J}$.\nLuego $W_{fr} = \\Delta U_e + \\Delta U_g = -2{,}10 - 2{,}394 \\approx -4{,}49\\text{ J}$.",
     "fuente": "Examen Final Física I UTN-FRC (04/03/2024), Ej. 2a (Data/Finales/Copia de F 04.03.2024 !.jpeg)",
     "estado": "aprobada",
     "editada_manualmente": false

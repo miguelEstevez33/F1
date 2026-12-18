@@ -321,7 +321,7 @@
     "tipo_tolerancia": "porcentual",
     "verificacion_py": "2.4 * 15 / (2.4 + 1.6)",
     "pista": "La fricción entre discos es una fuerza interna sin torque externo neto; aplicá conservación del momento angular $I_1\\omega_1 = (I_1 + I_2)\\omega_f$.",
-    "explicacion": "Al no existir torques externos respecto del eje vertical, se conserva el momento angular total:\n$L_i = L_f \\implies I_1 \\omega_1 = (I_1 + I_2)\\omega_f$.\n$\n\\omega_f = \\frac{2{,}4 \\times 15}{2{,}4 + 1{,}6} = \\frac{36}{4{,}0} = 9{,}0\\text{ rad/s}$.",
+    "explicacion": "Al no existir torques externos respecto del eje vertical, se conserva el momento angular total:\n$L_i = L_f \\implies I_1 \\omega_1 = (I_1 + I_2)\\omega_f$.\n$\\omega_f = \\frac{2{,}4 \\times 15}{2{,}4 + 1{,}6} = \\frac{36}{4{,}0} = 9{,}0\\text{ rad/s}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.6); Apunte Lancioni Unidades 7 y 8",
     "estado": "aprobada",
     "editada_manualmente": false

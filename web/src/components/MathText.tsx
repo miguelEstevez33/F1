@@ -35,13 +35,39 @@ function parseSegments(input: string): Segment[] {
   return segments;
 }
 
+function renderInlineMarkdown(line: string, keyPrefix: string): React.ReactNode {
+  const parts: React.ReactNode[] = [];
+  const mdRegex = /\*\*(.+?)\*\*|\*([^*]+?)\*/g;
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+  let partIdx = 0;
+
+  while ((match = mdRegex.exec(line)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push(line.slice(lastIndex, match.index));
+    }
+    if (match[1] !== undefined) {
+      parts.push(<strong key={`${keyPrefix}-b-${partIdx++}`}>{match[1]}</strong>);
+    } else if (match[2] !== undefined) {
+      parts.push(<em key={`${keyPrefix}-i-${partIdx++}`}>{match[2]}</em>);
+    }
+    lastIndex = mdRegex.lastIndex;
+  }
+
+  if (parts.length === 0) return line;
+  if (lastIndex < line.length) {
+    parts.push(line.slice(lastIndex));
+  }
+  return parts;
+}
+
 function renderTextWithBreaks(text: string, keyPrefix: string): React.ReactNode {
   const lines = text.split('\n');
-  if (lines.length === 1) return text;
+  if (lines.length === 1) return renderInlineMarkdown(text, keyPrefix);
   return lines.map((line, i) => (
     <React.Fragment key={`${keyPrefix}-${i}`}>
       {i > 0 && <br />}
-      {line}
+      {renderInlineMarkdown(line, `${keyPrefix}-${i}`)}
     </React.Fragment>
   ));
 }

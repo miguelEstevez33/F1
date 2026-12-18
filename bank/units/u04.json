@@ -51,7 +51,7 @@
     ],
     "correcta": 1,
     "pista": "¿Cuál es la verdadera reacción al peso $\\vec{P}$ que la Tierra ejerce sobre el libro?",
-    "explicacion": "Que $\\vec{N} = -\\vec{P}$ se debe a la Primera/Segunda Ley de Newton en equilibrio ($\n\\sum \\vec{F} = \\vec{0}$), no a la Tercera. Ambas actúan sobre el libro. La reacción al peso es la fuerza gravitatoria hacia arriba que el libro ejerce sobre la Tierra, y la reacción a la normal es la fuerza de contacto hacia abajo que el libro ejerce sobre la mesa.",
+    "explicacion": "Que $\\vec{N} = -\\vec{P}$ se debe a la Primera/Segunda Ley de Newton en equilibrio ($\\sum \\vec{F} = \\vec{0}$), no a la Tercera. Ambas actúan sobre el libro. La reacción al peso es la fuerza gravitatoria hacia arriba que el libro ejerce sobre la Tierra, y la reacción a la normal es la fuerza de contacto hacia abajo que el libro ejerce sobre la mesa.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 4 (Sec. 4.5); Serway 7ª ed., Cap. 5 (Sec. 5.6)",
     "estado": "aprobada",
     "editada_manualmente": false
@@ -61,7 +61,7 @@
     "unidad": 4,
     "tema": "Fundamentos de la dinámica",
     "tipo": "teorica",
-    "enunciado": "Una caja pesada apoyada sobre un piso rugoso ($\n\\mu_s = 0{,}6$, $\n\\mu_c = 0{,}4$) pesa $100\\text{ N}$ y se la empuja horizontalmente con una fuerza de $30\\text{ N}$, por lo que permanece en reposo. ¿Cuánto vale la fuerza de rozamiento estático?",
+    "enunciado": "Una caja pesada apoyada sobre un piso rugoso ($\\mu_s = 0{,}6$, $\\mu_c = 0{,}4$) pesa $100\\text{ N}$ y se la empuja horizontalmente con una fuerza de $30\\text{ N}$, por lo que permanece en reposo. ¿Cuánto vale la fuerza de rozamiento estático?",
     "opciones": [
       "$60\\text{ N}$, porque siempre vale $f_s = \\mu_s N$.",
       "$30\\text{ N}$, porque se ajusta exactamente para equilibrar la fuerza aplicada sin superar $f_{s,\\max}$.",
