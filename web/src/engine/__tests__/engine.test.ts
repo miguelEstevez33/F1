@@ -68,6 +68,15 @@ describe('numericParser', () => {
     expect(wrong.value).toBeCloseTo(0.33, 6);
   });
 
+  it('supports Spanish unit aliases for acoustics and fluids', () => {
+    expect(parseNumericAnswer('83 decibeles', 'dB').status).toBe('ok');
+    expect(parseNumericAnswer('83,01 decibel', 'dB').status).toBe('ok');
+    expect(parseNumericAnswer('297,3 kilopascales', 'kPa').status).toBe('ok');
+    expect(parseNumericAnswer('3,77 litros/s', 'L/s').status).toBe('ok');
+    expect(parseNumericAnswer('12 milimetros', 'mm').status).toBe('ok');
+    expect(parseNumericAnswer('20 centimetros', 'cm').status).toBe('ok');
+  });
+
   it('handles empty and invalid text cleanly', () => {
     expect(parseNumericAnswer('   ', 'm').status).toBe('empty');
     expect(parseNumericAnswer('abc', 'm').status).toBe('invalid_number');

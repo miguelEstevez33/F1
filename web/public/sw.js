@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fisica1-duelo-v1';
+const CACHE_NAME = 'fisica1-duelo-v2';
 const PRECACHE_URLS = [
   './',
   './index.html',

@@ -26,6 +26,16 @@ const UNIT_ALIASES: Record<string, string> = {
   hertz: 'hz',
   radianes: 'rad',
   radian: 'rad',
+  decibel: 'db',
+  decibeles: 'db',
+  kilopascal: 'kpa',
+  kilopascales: 'kpa',
+  litro: 'l',
+  litros: 'l',
+  milimetro: 'mm',
+  milimetros: 'mm',
+  centimetro: 'cm',
+  centimetros: 'cm',
 };
 
 /**
