@@ -24,12 +24,12 @@
   </g>
   <text x="418.0" y="118.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">v₁ (MRU)</text>
   <rect x="42" y="178" width="596" height="122" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
-  <text x="60.0" y="200.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="start">2) Instante t = Δt  →  el auto arranca y alcanza en x_enc</text>
+  <text x="60.0" y="200.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="start">2) Instante t = Δt  →  el auto arranca y alcanza en xE</text>
   <line x1="64" y1="268.0" x2="616" y2="268.0" stroke="#2B2118" stroke-width="2.4" />
   <line x1="104.0" y1="210" x2="104.0" y2="280.0" stroke="#1D4ED8" stroke-width="1.3" stroke-dasharray="4 3" />
   <line x1="556.0" y1="204" x2="556.0" y2="280.0" stroke="#15803D" stroke-width="2" stroke-dasharray="5 3" />
   <polygon points="556.0,204 576.0,211 556.0,218" fill="#15803D" />
-  <text x="548.0" y="214.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="end">x_enc</text>
+  <text x="548.0" y="214.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="end">xE</text>
   <polygon points="70.0,262.0 74.0,246.0 88.0,244.0 96.0,232.0 120.0,232.0 128.0,245.0 138.0,248.0 138.0,262.0" fill="#DBEAFE" stroke="#2B2118" stroke-width="2.2" stroke-linejoin="round" />
   <circle cx="86.0" cy="262.0" r="6" fill="#4B3E33" stroke="#2B2118" stroke-width="1.8" />
   <circle cx="122.0" cy="262.0" r="6" fill="#4B3E33" stroke="#2B2118" stroke-width="1.8" />

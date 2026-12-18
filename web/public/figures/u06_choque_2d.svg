@@ -45,14 +45,14 @@
   </g>
   <circle cx="335.0" cy="160.0" r="11" fill="#DCFCE7" stroke="#2B2118" stroke-width="2" />
   <text x="313.0" y="142.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="end">m₁+m₂</text>
-  <text x="423.0" y="96.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">p_f = (m₁+m₂)·V_f</text>
-  <text x="348.0" y="238.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">p_fx = m₁·v₁</text>
-  <text x="243.0" y="160.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="end">p_fy = m₂·v₂</text>
+  <text x="423.0" y="96.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">pf = (m₁+m₂)·Vf</text>
+  <text x="348.0" y="238.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">pfx = m₁·v₁</text>
+  <text x="243.0" y="160.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="end">pfy = m₂·v₂</text>
   <path d="M 309.0 220.0 A 54.0 54.0 0 0 0 298.2 187.6" fill="none" stroke="#B45309" stroke-width="2.0" />
   <text x="321.0" y="204.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#B45309" text-anchor="middle">θ</text>
   <rect x="444" y="246" width="210" height="84" rx="10" fill="#FFFDF7" stroke="#655343" stroke-width="1.5" />
-  <text x="549.0" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">p_f = √(p_fx² + p_fy²)</text>
-  <text x="549.0" y="290.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">V_f = p_f / (m₁ + m₂)</text>
-  <text x="549.0" y="312.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B45309" text-anchor="middle">tan θ = p_fy / p_fx</text>
-  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">En choque plástico en 2D se conservan p_x y p_y independientemente; K disminuye</text>
+  <text x="549.0" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">pf = √(pfx² + pfy²)</text>
+  <text x="549.0" y="290.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Vf = pf / (m₁ + m₂)</text>
+  <text x="549.0" y="312.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B45309" text-anchor="middle">tan θ = pfy / pfx</text>
+  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">En choque plástico en 2D se conservan px y py independientemente; K disminuye</text>
 </svg>

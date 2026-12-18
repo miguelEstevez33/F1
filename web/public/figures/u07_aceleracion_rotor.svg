@@ -30,18 +30,18 @@
     <line x1="318.7" y1="123.3" x2="187.7" y2="133.8" stroke="#B91C1C" stroke-width="3.4" stroke-linecap="round" />
     <polygon points="180.9,134.4 190.0,129.5 190.7,137.8" fill="#B91C1C" />
   </g>
-  <text x="282.4" y="71.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">a_t = α·R</text>
-  <text x="233.2" y="206.6" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="start">a_n = ω²·R</text>
-  <text x="172.9" y="126.4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="end">a = a_t + a_n</text>
+  <text x="282.4" y="71.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">at = α·R</text>
+  <text x="233.2" y="206.6" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="start">an = ω²·R</text>
+  <text x="172.9" y="126.4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="end">a = at + an</text>
   <rect x="404" y="72" width="246" height="236" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
   <text x="527.0" y="100.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">Componentes ortogonales en P</text>
   <text x="527.0" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Tangencial (cambia rapidez):</text>
-  <text x="527.0" y="154.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#15803D" text-anchor="middle">a_t = α · R</text>
+  <text x="527.0" y="154.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#15803D" text-anchor="middle">at = α · R</text>
   <line x1="424" y1="170" x2="630" y2="170" stroke="#E5DAC3" stroke-width="1.3" />
   <text x="527.0" y="194.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Normal / centrípeta (cambia dirección):</text>
-  <text x="527.0" y="214.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1D4ED8" text-anchor="middle">a_n = v² / R = ω² · R</text>
+  <text x="527.0" y="214.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1D4ED8" text-anchor="middle">an = v² / R = ω² · R</text>
   <line x1="424" y1="230" x2="630" y2="230" stroke="#E5DAC3" stroke-width="1.3" />
   <text x="527.0" y="256.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Módulo de aceleración total:</text>
-  <text x="527.0" y="280.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#B91C1C" text-anchor="middle">|a| = √(a_t² + a_n²)</text>
-  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">Las componentes a_t y a_n son siempre perpendiculares (90°): nunca se suman como escalares</text>
+  <text x="527.0" y="280.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#B91C1C" text-anchor="middle">|a| = √(at² + an²)</text>
+  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">Las componentes at y an son siempre perpendiculares (90°): nunca se suman como escalares</text>
 </svg>

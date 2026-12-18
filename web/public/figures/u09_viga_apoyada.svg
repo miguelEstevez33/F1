@@ -24,12 +24,12 @@
     <line x1="96.0" y1="242.0" x2="96.0" y2="206.1" stroke="#1D4ED8" stroke-width="3.0" stroke-linecap="round" />
     <polygon points="96.0,200.0 99.7,208.5 92.3,208.5" fill="#1D4ED8" />
   </g>
-  <text x="84.0" y="228.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="end">R_A</text>
+  <text x="84.0" y="228.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="end">RA</text>
   <g>
     <line x1="564.0" y1="242.0" x2="564.0" y2="206.1" stroke="#15803D" stroke-width="3.0" stroke-linecap="round" />
     <polygon points="564.0,200.0 567.7,208.5 560.3,208.5" fill="#15803D" />
   </g>
-  <text x="576.0" y="228.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">R_B</text>
+  <text x="576.0" y="228.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">RB</text>
   <g>
     <line x1="252.0" y1="72.0" x2="252.0" y2="143.5" stroke="#B91C1C" stroke-width="3.2" stroke-linecap="round" />
     <polygon points="252.0,150.0 248.0,141.0 256.0,141.0" fill="#B91C1C" />
@@ -40,7 +40,7 @@
     <polygon points="330.0,150.0 326.3,141.5 333.7,141.5" fill="#B45309" />
   </g>
   <circle cx="330.0" cy="160.0" r="4" fill="#B45309" />
-  <text x="342.0" y="92.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B45309" text-anchor="start">P_v (peso viga, CM)</text>
+  <text x="342.0" y="92.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B45309" text-anchor="start">Pv (peso viga, CM)</text>
   <line x1="96.0" y1="200.0" x2="96.0" y2="302" stroke="#655343" stroke-width="1.2" stroke-dasharray="3 3" />
   <line x1="252.0" y1="170.0" x2="252.0" y2="252" stroke="#655343" stroke-width="1.2" stroke-dasharray="3 3" />
   <line x1="330.0" y1="170.0" x2="330.0" y2="278" stroke="#655343" stroke-width="1.2" stroke-dasharray="3 3" />
@@ -50,7 +50,7 @@
     <polygon points="96.0,244.0 102.5,246.7 102.5,241.3" fill="#B91C1C" />
     <polygon points="252.0,244.0 245.5,246.7 245.5,241.3" fill="#B91C1C" />
   </g>
-  <text x="174.0" y="238.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="middle">x_Q</text>
+  <text x="174.0" y="238.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="middle">xQ</text>
   <g>
     <line x1="100.5" y1="270.0" x2="325.4" y2="270.0" stroke="#B45309" stroke-width="1.7" />
     <polygon points="96.0,270.0 102.5,272.7 102.5,267.3" fill="#B45309" />
@@ -63,6 +63,6 @@
     <polygon points="564.0,296.0 557.0,298.9 557.0,293.1" fill="#2B2118" />
   </g>
   <text x="330.0" y="290.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">L</text>
-  <text x="340.0" y="336.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Στ_A = R_B·L - P_v·(L/2) - Q·x_Q = 0    |    ΣF_y = R_A + R_B - P_v - Q = 0</text>
+  <text x="340.0" y="336.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">ΣτA = RB·L - Pv·(L/2) - Q·xQ = 0    |    ΣFy = RA + RB - Pv - Q = 0</text>
   <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Tomar momentos en un apoyo (A o B) elimina su incógnita y despeja directamente la otra reacción</text>
 </svg>

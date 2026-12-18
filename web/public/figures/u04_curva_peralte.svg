@@ -13,7 +13,7 @@
     <polygon points="72.0,198.0 80.5,194.3 80.5,201.7" fill="#15803D" />
   </g>
   <text x="116.0" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#15803D" text-anchor="middle">Hacia centro O</text>
-  <text x="116.0" y="214.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">a_c = v²/R</text>
+  <text x="116.0" y="214.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">ac = v²/R</text>
   <polygon points="250.1,229.7 310.7,198.8 294.3,166.8 233.7,197.6" fill="#DBEAFE" stroke="#2B2118" stroke-width="2.3" />
   <circle cx="271.3" cy="196.5" r="4.5" fill="#2B2118" />
   <line x1="271.3" y1="66.5" x2="271.3" y2="320.7" stroke="#655343" stroke-width="1.3" stroke-dasharray="4 4" />
@@ -43,7 +43,7 @@
   <text x="283.3" y="304.7" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="start">mg</text>
   <rect x="450" y="76" width="202" height="172" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
   <text x="551.0" y="102.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">Ecuaciones de Newton</text>
-  <text x="551.0" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Eje vertical (a_y = 0):</text>
+  <text x="551.0" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Eje vertical (ay = 0):</text>
   <text x="551.0" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#6D28D9" text-anchor="middle">N·cos θ = m·g</text>
   <text x="551.0" y="184.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Eje radial (hacia O):</text>
   <text x="551.0" y="202.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="middle">N·sen θ = m·v²/R</text>

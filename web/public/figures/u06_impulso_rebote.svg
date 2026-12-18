@@ -36,15 +36,15 @@
     <line x1="266.0" y1="206.0" x2="196.5" y2="206.0" stroke="#B45309" stroke-width="3.2" stroke-linecap="round" />
     <polygon points="190.0,206.0 199.0,202.0 199.0,210.0" fill="#B45309" />
   </g>
-  <text x="224.0" y="196.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B45309" text-anchor="middle">F_med (pared)</text>
+  <text x="224.0" y="196.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B45309" text-anchor="middle">Fmed (pared)</text>
   <circle cx="195" cy="258" r="14" fill="#FEE2E2" stroke="#2B2118" stroke-width="2.2" />
   <text x="195.0" y="263.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">m</text>
   <g>
     <line x1="175.0" y1="258.0" x2="104.1" y2="258.0" stroke="#B91C1C" stroke-width="3.0" stroke-linecap="round" />
     <polygon points="98.0,258.0 106.5,254.3 106.5,261.7" fill="#B91C1C" />
   </g>
-  <text x="138.0" y="246.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="middle">v_f &lt; 0</text>
-  <text x="177.0" y="308.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">Δp = m·(v_f - vᵢ)  (¡respetar signos!)</text>
+  <text x="138.0" y="246.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="middle">vf &lt; 0</text>
+  <text x="177.0" y="308.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">Δp = m·(vf - vᵢ)  (¡respetar signos!)</text>
   <rect x="338" y="54" width="308" height="270" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
   <text x="492.0" y="78.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">Impulso gráfico J = ∫ F(t) dt</text>
   <g>
@@ -60,7 +60,7 @@
   <path d="M 424 268 C 460 268, 470 128, 498 128 C 526 128, 536 268, 572 268 Z" fill="#FDE68A" opacity="0.82" stroke="#B45309" stroke-width="3" />
   <rect x="424" y="188" width="148" height="80" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-dasharray="6 4" />
   <line x1="382" y1="188" x2="424" y2="188" stroke="#1D4ED8" stroke-width="1.5" stroke-dasharray="4 3" />
-  <text x="376.0" y="192.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#1D4ED8" text-anchor="end">F_med</text>
+  <text x="376.0" y="192.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#1D4ED8" text-anchor="end">Fmed</text>
   <g>
     <line x1="428.6" y1="286.0" x2="567.5" y2="286.0" stroke="#2B2118" stroke-width="1.8" />
     <polygon points="424.0,286.0 430.5,288.7 430.5,283.3" fill="#2B2118" />
@@ -68,5 +68,5 @@
   </g>
   <text x="498.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">Δt</text>
   <text x="498.0" y="232.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="middle">Área = J</text>
-  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">J = Δp = F_med · Δt  ⇒  |F_med| = m·(|v_f| + |vᵢ|) / Δt  (al invertir sentido)</text>
+  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">J = Δp = Fmed · Δt  ⇒  |Fmed| = m·(|vf| + |vᵢ|) / Δt  (al invertir sentido)</text>
 </svg>

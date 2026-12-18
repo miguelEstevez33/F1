@@ -37,9 +37,9 @@
     <line x1="538.0" y1="276.0" x2="547.1" y2="274.1" stroke="#15803D" stroke-width="2.2" stroke-linecap="round" />
     <polygon points="552.0,273.0 545.8,277.5 544.5,271.5" fill="#15803D" />
   </g>
-  <text x="498.0" y="308.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">ω_f = I₁·ω₁ / (I₁ + I₂)</text>
-  <text x="498.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Torque externo neto τ_ext = 0</text>
-  <text x="498.0" y="136.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">⇒ L_f = (I₁ + I₂)·ω_f = Lᵢ</text>
-  <text x="498.0" y="160.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">¡K_f &lt; Kᵢ! (fricción interna disipa ΔK)</text>
+  <text x="498.0" y="308.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">ωf = I₁·ω₁ / (I₁ + I₂)</text>
+  <text x="498.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Torque externo neto τext = 0</text>
+  <text x="498.0" y="136.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">⇒ Lf = (I₁ + I₂)·ωf = Lᵢ</text>
+  <text x="498.0" y="160.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">¡Kf &lt; Kᵢ! (fricción interna disipa ΔK)</text>
   <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">La fricción entre discos es fuerza interna: conserva L pero reduce la energía cinética rotacional</text>
 </svg>

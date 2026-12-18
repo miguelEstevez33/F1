@@ -15,14 +15,14 @@
   <rect x="96" y="122" width="72" height="44" rx="6" fill="#DBEAFE" stroke="#2B2118" stroke-width="2.4" />
   <circle cx="114" cy="167" r="4" fill="#2B2118" />
   <circle cx="150" cy="167" r="4" fill="#2B2118" />
-  <text x="132.0" y="149.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">m_A</text>
+  <text x="132.0" y="149.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">mA</text>
   <g>
     <line x1="110.0" y1="102.0" x2="152.2" y2="102.0" stroke="#15803D" stroke-width="2.6" stroke-linecap="round" />
     <polygon points="158.0,102.0 150.0,105.5 150.0,98.5" fill="#15803D" />
   </g>
   <text x="134.0" y="94.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="middle">a</text>
   <rect x="261" y="230" width="44" height="44" rx="6" fill="#FEE2E2" stroke="#2B2118" stroke-width="2.4" />
-  <text x="283.0" y="257.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">m_B</text>
+  <text x="283.0" y="257.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">mB</text>
   <g>
     <line x1="318.0" y1="232.0" x2="318.0" y2="270.2" stroke="#15803D" stroke-width="2.6" stroke-linecap="round" />
     <polygon points="318.0,276.0 314.5,268.0 321.5,268.0" fill="#15803D" />
@@ -44,10 +44,10 @@
     <polygon points="492.0,178.0 484.0,181.5 484.0,174.5" fill="#1D4ED8" />
   </g>
   <text x="442.0" y="128.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#6D28D9" text-anchor="start">N</text>
-  <text x="442.0" y="230.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="start">m_Ag</text>
+  <text x="442.0" y="230.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="start">mAg</text>
   <text x="486.0" y="168.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="middle">T</text>
   <text x="434.0" y="266.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Bloque A</text>
-  <text x="434.0" y="284.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">T = m_A·a</text>
+  <text x="434.0" y="284.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">T = mA·a</text>
   <circle cx="578" cy="178" r="7" fill="#B91C1C" />
   <g>
     <line x1="578.0" y1="178.0" x2="578.0" y2="135.8" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round" />
@@ -58,8 +58,8 @@
     <polygon points="578.0,240.0 574.5,232.0 581.5,232.0" fill="#B91C1C" />
   </g>
   <text x="588.0" y="138.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="start">T</text>
-  <text x="588.0" y="232.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="start">m_Bg</text>
+  <text x="588.0" y="232.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="start">mBg</text>
   <text x="578.0" y="266.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Bloque B</text>
-  <text x="578.0" y="284.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">m_Bg - T = m_B·a</text>
-  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">a = m_B·g / (m_A + m_B)    |    T = m_A·m_B·g / (m_A + m_B)</text>
+  <text x="578.0" y="284.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">mBg - T = mB·a</text>
+  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">a = mB·g / (mA + mB)    |    T = mA·mB·g / (mA + mB)</text>
 </svg>

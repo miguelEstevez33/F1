@@ -35,7 +35,7 @@
     <line x1="271.8" y1="95.9" x2="332.2" y2="82.3" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" />
     <polygon points="338.2,81.0 330.7,86.5 329.1,79.2" fill="#15803D" />
   </g>
-  <text x="299.1" y="74.9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="middle">v_correa = ω₁·R₁ = ω₂·R₂</text>
+  <text x="299.1" y="74.9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="middle">v(correa) = ω₁·R₁ = ω₂·R₂</text>
   <g>
     <line x1="330.4" y1="268.1" x2="275.3" y2="268.1" stroke="#15803D" stroke-width="2.4" stroke-linecap="round" />
     <polygon points="269.9,268.1 277.4,264.8 277.4,271.4" fill="#15803D" />

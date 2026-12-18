@@ -18,27 +18,27 @@
   <text x="580.0" y="136.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">k, Δx</text>
   <rect x="66" y="58.0" width="36" height="32" rx="5" fill="#DCFCE7" stroke="#2B2118" stroke-width="2.2" />
   <text x="84.0" y="79.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">m</text>
-  <text x="84.0" y="48.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">A (v_A = 0)</text>
+  <text x="84.0" y="48.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">A (vA = 0)</text>
   <circle cx="210" cy="256.0" r="4.5" fill="#B91C1C" />
   <circle cx="360" cy="256.0" r="4.5" fill="#B91C1C" />
   <text x="210.0" y="276.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">C</text>
   <text x="360.0" y="276.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">D</text>
-  <text x="285.0" y="241.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">Tramo rugoso (W_fr &lt; 0)</text>
+  <text x="285.0" y="241.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">Tramo rugoso (Wfr &lt; 0)</text>
   <g>
     <line x1="50.0" y1="94.5" x2="50.0" y2="251.4" stroke="#15803D" stroke-width="1.8" />
     <polygon points="50.0,90.0 47.3,96.5 52.7,96.5" fill="#15803D" />
     <polygon points="50.0,256.0 47.3,249.5 52.7,249.5" fill="#15803D" />
   </g>
-  <text x="44.0" y="177.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="end">h_A</text>
+  <text x="44.0" y="177.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="end">hA</text>
   <g>
     <line x1="454.0" y1="176.6" x2="454.0" y2="251.4" stroke="#B45309" stroke-width="1.8" />
     <polygon points="454.0,172.0 451.3,178.5 456.7,178.5" fill="#B45309" />
     <polygon points="454.0,256.0 451.3,249.5 456.7,249.5" fill="#B45309" />
   </g>
-  <text x="462.0" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="start">h_D</text>
+  <text x="462.0" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="start">hD</text>
   <rect x="176" y="58" width="338" height="72" rx="10" fill="#FFFDF7" stroke="#655343" stroke-width="1.5" />
   <text x="345.0" y="80.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Teorema trabajo–energía mecánica</text>
-  <text x="345.0" y="100.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">E_f - E_i = W_fr  ⇒  (mgh_D + ½kΔx²) - mgh_A = W_fr</text>
-  <text x="345.0" y="118.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">|W_fr| = energía disipada en C–D</text>
+  <text x="345.0" y="100.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">Ef - Ei = Wfr  ⇒  (mghD + ½kΔx²) - mghA = Wfr</text>
+  <text x="345.0" y="118.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">|Wfr| = energía disipada en C–D</text>
   <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">Tramos inclinados lisos conservan E; sólo el sector rugoso C–D disipa energía mecánica</text>
 </svg>

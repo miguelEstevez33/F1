@@ -74,13 +74,13 @@
   <line x1="575" y1="176" x2="575" y2="294" stroke="#B91C1C" stroke-width="1.6" stroke-dasharray="4 4" />
   <rect x="531" y="206.0" width="44" height="44" rx="5" fill="#FEE2E2" stroke="#2B2118" stroke-width="2.4" />
   <text x="553.0" y="233.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">m</text>
-  <text x="553.0" y="196.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">v_f = 0</text>
+  <text x="553.0" y="196.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">vf = 0</text>
   <g>
     <line x1="488.0" y1="228.0" x2="434.1" y2="228.0" stroke="#B91C1C" stroke-width="2.8" stroke-linecap="round" />
     <polygon points="428.0,228.0 436.5,224.3 436.5,231.7" fill="#B91C1C" />
   </g>
-  <text x="458.0" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">f_r = μ_c·m·g</text>
-  <text x="458.0" y="174.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">Tramo rugoso (μ_c)</text>
+  <text x="458.0" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">fr = μc·m·g</text>
+  <text x="458.0" y="174.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">Tramo rugoso (μc)</text>
   <g>
     <line x1="344.6" y1="286.0" x2="570.5" y2="286.0" stroke="#B91C1C" stroke-width="1.8" />
     <polygon points="340.0,286.0 346.5,288.7 346.5,283.3" fill="#B91C1C" />
@@ -92,6 +92,6 @@
   <text x="290.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">2) Suelta en tramo liso</text>
   <text x="290.0" y="94.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">½·k·Δx² = ½·m·v²</text>
   <text x="515.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">3) Frenado por fricción</text>
-  <text x="515.0" y="94.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">W_fr = -μ_c·m·g·d = -½·k·Δx²</text>
-  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">Balance energético global:  ½·k·Δx² - μ_c·m·g·d = 0</text>
+  <text x="515.0" y="94.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Wfr = -μc·m·g·d = -½·k·Δx²</text>
+  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">Balance energético global:  ½·k·Δx² - μc·m·g·d = 0</text>
 </svg>

@@ -11,9 +11,9 @@
   <line x1="502.0" y1="230.0" x2="502.0" y2="262" stroke="#B91C1C" stroke-width="1.4" stroke-dasharray="4 4" />
   <line x1="586.0" y1="230.0" x2="586.0" y2="294" stroke="#B45309" stroke-width="1.4" stroke-dasharray="4 4" />
   <text x="167.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">1) Reacción (MRU)</text>
-  <text x="167.0" y="93.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">t_r,  v = v₀ cte.</text>
+  <text x="167.0" y="93.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">tr,  v = v₀ cte.</text>
   <text x="374.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">2) Frenado (MRUV)</text>
-  <text x="374.0" y="93.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">a &lt; 0 hasta v_f = 0</text>
+  <text x="374.0" y="93.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">a &lt; 0 hasta vf = 0</text>
   <polygon points="54.0,202.0 58.0,186.0 72.0,184.0 80.0,172.0 104.0,172.0 112.0,185.0 122.0,188.0 122.0,202.0" fill="#DBEAFE" stroke="#2B2118" stroke-width="2.2" stroke-linejoin="round" />
   <circle cx="70.0" cy="202.0" r="6" fill="#4B3E33" stroke="#2B2118" stroke-width="1.8" />
   <circle cx="106.0" cy="202.0" r="6" fill="#4B3E33" stroke="#2B2118" stroke-width="1.8" />
@@ -26,7 +26,7 @@
   <polygon points="212.0,202.0 216.0,186.0 230.0,184.0 238.0,172.0 262.0,172.0 270.0,185.0 280.0,188.0 280.0,202.0" fill="#DBEAFE" stroke="#2B2118" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="5 3" />
   <circle cx="228.0" cy="202.0" r="6" fill="#4B3E33" stroke="#2B2118" stroke-width="1.8" />
   <circle cx="264.0" cy="202.0" r="6" fill="#4B3E33" stroke="#2B2118" stroke-width="1.8" />
-  <text x="246.0" y="192.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">t = t_r</text>
+  <text x="246.0" y="192.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">t = tr</text>
   <g>
     <line x1="284.0" y1="186.0" x2="336.6" y2="186.0" stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round" />
     <polygon points="342.0,186.0 334.5,189.3 334.5,182.7" fill="#1D4ED8" />
@@ -40,7 +40,7 @@
   <polygon points="468.0,202.0 472.0,186.0 486.0,184.0 494.0,172.0 518.0,172.0 526.0,185.0 536.0,188.0 536.0,202.0" fill="#FEE2E2" stroke="#2B2118" stroke-width="2.2" stroke-linejoin="round" />
   <circle cx="484.0" cy="202.0" r="6" fill="#4B3E33" stroke="#2B2118" stroke-width="1.8" />
   <circle cx="520.0" cy="202.0" r="6" fill="#4B3E33" stroke="#2B2118" stroke-width="1.8" />
-  <text x="502.0" y="192.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">v_f = 0</text>
+  <text x="502.0" y="192.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">vf = 0</text>
   <polygon points="586.0,172.0 573.0,208.0 599.0,208.0" fill="#F59E0B" stroke="#2B2118" stroke-width="2" />
   <line x1="578.0" y1="194.0" x2="594.0" y2="194.0" stroke="#FFFDF7" stroke-width="3" />
   <text x="586.0" y="162.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B45309" text-anchor="middle">Obstáculo</text>
@@ -49,19 +49,19 @@
     <polygon points="88.0,254.0 94.5,256.7 94.5,251.3" fill="#1D4ED8" />
     <polygon points="246.0,254.0 239.5,256.7 239.5,251.3" fill="#1D4ED8" />
   </g>
-  <text x="167.0" y="248.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">d_r = v₀·t_r</text>
+  <text x="167.0" y="248.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">dr = v₀·tr</text>
   <g>
     <line x1="250.6" y1="254.0" x2="497.4" y2="254.0" stroke="#B91C1C" stroke-width="1.8" />
     <polygon points="246.0,254.0 252.5,256.7 252.5,251.3" fill="#B91C1C" />
     <polygon points="502.0,254.0 495.5,256.7 495.5,251.3" fill="#B91C1C" />
   </g>
-  <text x="374.0" y="248.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">d_f = v₀² / (2|a|)</text>
+  <text x="374.0" y="248.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">df = v₀² / (2|a|)</text>
   <g>
     <line x1="92.9" y1="286.0" x2="581.1" y2="286.0" stroke="#B45309" stroke-width="1.8" />
     <polygon points="88.0,286.0 95.0,288.9 95.0,283.1" fill="#B45309" />
     <polygon points="586.0,286.0 579.0,288.9 579.0,283.1" fill="#B45309" />
   </g>
   <text x="337.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B45309" text-anchor="middle">Distancia disponible al obstáculo D</text>
-  <text x="340.0" y="336.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Distancia total de detención:  d_tot = d_r + d_f  (no choca si d_tot ≤ D)</text>
-  <text x="340.0" y="356.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">¡Pasar v₀ de km/h a m/s antes de calcular d_r y d_f!</text>
+  <text x="340.0" y="336.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Distancia total de detención:  dtot = dr + df  (no choca si dtot ≤ D)</text>
+  <text x="340.0" y="356.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">¡Pasar v₀ de km/h a m/s antes de calcular dr y df!</text>
 </svg>

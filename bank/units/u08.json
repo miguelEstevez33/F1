@@ -334,7 +334,7 @@
     "unidad": 8,
     "tema": "Dinámica del sólido",
     "tipo": "practica",
-    "enunciado": "Un disco uniforme de masa $m = 30\\text{ kg}$ y radio $r = 50\\text{ cm}$ ($I = \\frac{1}{2}mr^2$) acelera hasta alcanzar una frecuencia de rotación de $f = 20\\text{ rev/s}$. Calcule la energía cinética rotacional $K_{\\text{rot}}$ del disco en ese instante, expresada en kilojoules ($\text{kJ}$).",
+    "enunciado": "Un disco uniforme de masa $m = 30\\text{ kg}$ y radio $r = 50\\text{ cm}$ ($I = \\frac{1}{2}mr^2$) acelera hasta alcanzar una frecuencia de rotación de $f = 20\\text{ rev/s}$. Calcule la energía cinética rotacional $K_{\\text{rot}}$ del disco en ese instante, expresada en kilojoules ($\\text{kJ}$).",
     "respuesta": 29.61,
     "unidad_medida": "kJ",
     "tolerancia": 2,

@@ -14,7 +14,7 @@
   <line x1="568.0" y1="100" x2="568.0" y2="278" stroke="#B91C1C" stroke-width="1.4" stroke-dasharray="4 4" />
   <line x1="340.0" y1="86" x2="340.0" y2="204.0" stroke="#15803D" stroke-width="2.2" stroke-dasharray="5 4" />
   <polygon points="340.0,86 364.0,94 340.0,102" fill="#15803D" />
-  <text x="340.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">Punto de encuentro (x_enc)</text>
+  <text x="340.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">Punto de encuentro (xE)</text>
   <polygon points="78.0,198.0 82.0,182.0 96.0,180.0 104.0,168.0 128.0,168.0 136.0,181.0 146.0,184.0 146.0,198.0" fill="#DBEAFE" stroke="#2B2118" stroke-width="2.2" stroke-linejoin="round" />
   <circle cx="94.0" cy="198.0" r="6" fill="#4B3E33" stroke="#2B2118" stroke-width="1.8" />
   <circle cx="130.0" cy="198.0" r="6" fill="#4B3E33" stroke="#2B2118" stroke-width="1.8" />
@@ -27,14 +27,14 @@
     <line x1="154.0" y1="182.0" x2="227.5" y2="182.0" stroke="#1D4ED8" stroke-width="3.0" stroke-linecap="round" />
     <polygon points="234.0,182.0 225.0,186.0 225.0,178.0" fill="#1D4ED8" />
   </g>
-  <text x="194.0" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">v_A (MRU)</text>
-  <text x="112.0" y="90.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">x_0A = 0</text>
+  <text x="194.0" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">vA (MRU)</text>
+  <text x="112.0" y="90.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">x₀A = 0</text>
   <g>
     <line x1="526.0" y1="182.0" x2="452.5" y2="182.0" stroke="#B91C1C" stroke-width="3.0" stroke-linecap="round" />
     <polygon points="446.0,182.0 455.0,178.0 455.0,186.0" fill="#B91C1C" />
   </g>
-  <text x="486.0" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">a_B (hacia -x)</text>
-  <text x="568.0" y="90.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">x_0B = d  (v_0B = 0)</text>
+  <text x="486.0" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">aB (hacia -x)</text>
+  <text x="568.0" y="90.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">x₀B = d  (v₀B = 0)</text>
   <g>
     <line x1="116.9" y1="266.0" x2="563.1" y2="266.0" stroke="#2B2118" stroke-width="1.8" />
     <polygon points="112.0,266.0 119.0,268.9 119.0,263.1" fill="#2B2118" />
@@ -42,6 +42,6 @@
   </g>
   <text x="340.0" y="286.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">Separación inicial d</text>
   <rect x="46" y="302" width="588" height="58" rx="10" fill="#FFFDF7" stroke="#655343" stroke-width="1.5" />
-  <text x="340.0" y="325.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">x_A(t) = v_A·t     |     x_B(t) = d - ½·|a_B|·t²</text>
-  <text x="340.0" y="347.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">Condición de encuentro:  x_A(t) = x_B(t)  ⇒  elegir raíz t &gt; 0</text>
+  <text x="340.0" y="325.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">xA(t) = vA·t     |     xB(t) = d - ½·|aB|·t²</text>
+  <text x="340.0" y="347.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">Condición de encuentro:  xA(t) = xB(t)  ⇒  elegir raíz t &gt; 0</text>
 </svg>

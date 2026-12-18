@@ -42,6 +42,6 @@
   <text x="497.0" y="120.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="start">F₁ (+, antihoraria)</text>
   <text x="512.0" y="184.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B45309" text-anchor="start">F₂ (0°, colineal)</text>
   <text x="402.0" y="286.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="start">F₃ (-, horaria)</text>
-  <text x="340.0" y="326.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">τ_A = Σ ± Fᵢ · d · sen φᵢ  (F₂ pasa por A ⇒ φ₂ = 0° ⇒ τ₂ = 0)</text>
+  <text x="340.0" y="326.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">τA = Σ ± Fᵢ · d · sen φᵢ  (F₂ pasa por A ⇒ φ₂ = 0° ⇒ τ₂ = 0)</text>
   <text x="340.0" y="354.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">Convención usual: giro antihorario (+) y giro horario (-); calcular signo de cada torque antes de sumar</text>
 </svg>
