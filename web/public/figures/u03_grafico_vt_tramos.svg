@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-labelledby="title desc">
+  <title id="title">Gráfico velocidad-tiempo por tramos</title>
+  <desc id="desc">Gráfico v(t) dividido en aceleración inicial de 20 a 50 m/s, velocidad constante hasta 45 s y frenado hasta 10 m/s a los 50 s.</desc>
+  <rect x="3" y="3" width="674" height="374" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <text x="340.0" y="28.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">Gráfico velocidad–tiempo v(t) por tramos (Final UTN-FRC)</text>
+  <line x1="96.0" y1="314.0" x2="96.0" y2="72.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="148.0" y1="314.0" x2="148.0" y2="72.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="200.0" y1="314.0" x2="200.0" y2="72.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="252.0" y1="314.0" x2="252.0" y2="72.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="304.0" y1="314.0" x2="304.0" y2="72.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="356.0" y1="314.0" x2="356.0" y2="72.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="408.0" y1="314.0" x2="408.0" y2="72.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="460.0" y1="314.0" x2="460.0" y2="72.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="512.0" y1="314.0" x2="512.0" y2="72.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="564.0" y1="314.0" x2="564.0" y2="72.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="616.0" y1="314.0" x2="616.0" y2="72.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="96.0" y1="270.0" x2="636.8" y2="270.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="96.0" y1="226.0" x2="636.8" y2="226.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="96.0" y1="182.0" x2="636.8" y2="182.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="96.0" y1="138.0" x2="636.8" y2="138.0" stroke="#E5DAC3" stroke-width="1" />
+  <line x1="96.0" y1="94.0" x2="636.8" y2="94.0" stroke="#E5DAC3" stroke-width="1" />
+  <polygon points="96.0,314.0 96.0,226.0 304.0,94.0 304.0,314.0" fill="#DBEAFE" opacity="0.72" />
+  <polygon points="304.0,314.0 304.0,94.0 564.0,94.0 564.0,314.0" fill="#DCFCE7" opacity="0.72" />
+  <polygon points="564.0,314.0 564.0,94.0 616.0,270.0 616.0,314.0" fill="#FEE2E2" opacity="0.78" />
+  <line x1="304.0" y1="94.0" x2="304.0" y2="314.0" stroke="#655343" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="564.0" y1="94.0" x2="564.0" y2="314.0" stroke="#655343" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="616.0" y1="270.0" x2="616.0" y2="314.0" stroke="#655343" stroke-width="1.5" stroke-dasharray="4 4" />
+  <line x1="96.0" y1="94.0" x2="304.0" y2="94.0" stroke="#655343" stroke-width="1.4" stroke-dasharray="4 4" />
+  <line x1="96.0" y1="270.0" x2="616.0" y2="270.0" stroke="#655343" stroke-width="1.4" stroke-dasharray="4 4" />
+  <g>
+    <line x1="96.0" y1="314.0" x2="646.3" y2="314.0" stroke="#2B2118" stroke-width="2.4" stroke-linecap="round" />
+    <polygon points="652.4,314.0 643.9,317.7 643.9,310.3" fill="#2B2118" />
+  </g>
+  <g>
+    <line x1="96.0" y1="314.0" x2="96.0" y2="69.3" stroke="#2B2118" stroke-width="2.4" stroke-linecap="round" />
+    <polygon points="96.0,63.2 99.7,71.7 92.3,71.7" fill="#2B2118" />
+  </g>
+  <line x1="96.0" y1="314.0" x2="96.0" y2="320.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="96.0" y="335.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">0</text>
+  <line x1="200.0" y1="314.0" x2="200.0" y2="320.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="200.0" y="335.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">10</text>
+  <line x1="304.0" y1="314.0" x2="304.0" y2="320.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="304.0" y="335.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">20</text>
+  <line x1="408.0" y1="314.0" x2="408.0" y2="320.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="408.0" y="335.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">30</text>
+  <line x1="512.0" y1="314.0" x2="512.0" y2="320.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="512.0" y="335.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">40</text>
+  <line x1="564.0" y1="314.0" x2="564.0" y2="320.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="564.0" y="335.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">45</text>
+  <line x1="616.0" y1="314.0" x2="616.0" y2="320.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="616.0" y="335.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="middle">50</text>
+  <line x1="90.0" y1="270.0" x2="96.0" y2="270.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="85.0" y="274.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="end">10</text>
+  <line x1="90.0" y1="226.0" x2="96.0" y2="226.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="85.0" y="230.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="end">20</text>
+  <line x1="90.0" y1="182.0" x2="96.0" y2="182.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="85.0" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="end">30</text>
+  <line x1="90.0" y1="138.0" x2="96.0" y2="138.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="85.0" y="142.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="end">40</text>
+  <line x1="90.0" y1="94.0" x2="96.0" y2="94.0" stroke="#2B2118" stroke-width="1.8" />
+  <text x="85.0" y="98.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#2B2118" text-anchor="end">50</text>
+  <text x="652.4" y="338.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="end">t (s)</text>
+  <text x="84.0" y="67.2" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="end">v (m/s)</text>
+  <line x1="96.0" y1="226.0" x2="304.0" y2="94.0" stroke="#1D4ED8" stroke-width="3.6" stroke-linecap="round" />
+  <line x1="304.0" y1="94.0" x2="564.0" y2="94.0" stroke="#15803D" stroke-width="3.6" stroke-linecap="round" />
+  <line x1="564.0" y1="94.0" x2="616.0" y2="270.0" stroke="#B91C1C" stroke-width="3.6" stroke-linecap="round" />
+  <circle cx="96.0" cy="226.0" r="4.5" fill="#2B2118" />
+  <circle cx="304.0" cy="94.0" r="4.5" fill="#2B2118" />
+  <circle cx="564.0" cy="94.0" r="4.5" fill="#2B2118" />
+  <circle cx="616.0" cy="270.0" r="4.5" fill="#2B2118" />
+  <text x="163.6" y="124.8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">Tramo I (a &gt; 0)</text>
+  <text x="434.0" y="80.8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">Tramo II (MRU, a = 0)</text>
+  <text x="620.8" y="164.4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="start">Tramo III</text>
+  <text x="620.8" y="186.4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="start">(a &lt; 0)</text>
+  <text x="200.0" y="252.4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">Área A₁</text>
+  <text x="434.0" y="212.8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">Área A₂</text>
+  <text x="590.0" y="274.4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="middle">A₃</text>
+  <text x="340.0" y="360.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">Pendiente = aceleración instantánea a  |  Área bajo v(t) = desplazamiento Δx</text>
+</svg>

@@ -179,7 +179,8 @@
     "explicacion": "Calculamos cada torque respecto de $A$ ($r = 0{,}30\\text{ m}$):\n- $\\tau_1 = +0{,}30 \\times 100\\sin 30^\\circ = +15\\text{ N}\\cdot\\text{m}$ (antihorario).\n- $\\tau_2 = 0{,}30 \\times 100\\sin 0^\\circ = 0$.\n- $\\tau_3 = -0{,}30 \\times 100\\sin 90^\\circ = -30\\text{ N}\\cdot\\text{m}$ (horario).\nResultante: $\\tau_{\\text{neto}} = 15 - 30 = -15\\text{ N}\\cdot\\text{m}$, por lo que su módulo es $15\\text{ N}\\cdot\\text{m}$.",
     "fuente": "Examen Final Física I UTN-FRC (04/07/2022), Ej. 4a (Data/Finales/Copia de F 04.07. 2022.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u09_llave_torques.svg"
   },
   {
     "id": "u09-teo-06",
@@ -489,7 +490,8 @@
     "explicacion": "Tomando momentos respecto de $A$ ($\\sum \\tau_A = 0$):\n$R_B \\cdot 6{,}0 - P_v \\cdot 3{,}0 - Q \\cdot 2{,}0 = 0 \\Rightarrow R_B = \\frac{600(3{,}0) + 900(2{,}0)}{6{,}0} = \\frac{3600}{6{,}0} = 600\\text{ N}$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 9; Sears-Zemansky 12ª ed., Cap. 11",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u09_viga_apoyada.svg"
   },
   {
     "id": "u09-prac-13",

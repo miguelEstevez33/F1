@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T17:12:31.194208+00:00",
+  "generated_at": "2026-12-18T17:53:57.439221+00:00",
   "syllabus": [
     {
       "unidad": 1,
@@ -1271,7 +1271,8 @@
       "explicacion": "La distancia focal es $f = R/2 = 20\\text{ cm}$.\nPor la ecuación de Gauss para espejos: $\\frac{1}{q} = \\frac{1}{f} - \\frac{1}{p} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60}\\text{ cm}^{-1}$, de donde $q = 60\\text{ cm}$ (imagen real e invertida).",
       "fuente": "Nueva Guía de Física I-2024, Unidad 2; Serway 7ª ed., Cap. 36",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u02_espejo_concavo_rayos.svg"
     },
     {
       "id": "u02-prac-15",
@@ -1645,7 +1646,8 @@
       "explicacion": "Para cruzar perpendicularmente a la orilla, la componente paralela a la corriente debe compensar al río ($v_{bx} = -6\\text{ m/s}$).\nLa componente perpendicular que cruza el río es:\n$v_y = \\sqrt{v_b^2 - v_r^2} = \\sqrt{10^2 - 6^2} = \\sqrt{64} = 8\\text{ m/s}$.\nEl tiempo de cruce es:\n$t = \\frac{d}{v_y} = \\frac{260\\text{ m}}{8\\text{ m/s}} = 32{,}5\\text{ s}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 3, Movimiento Relativo, Ej. 22c, pág. 46",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u03_movimiento_relativo_rio.svg"
     },
     {
       "id": "u03-prac-06",
@@ -1931,7 +1933,8 @@
       "explicacion": "Las distancias recorridas suman $200\\text{ m}$:\n$10t + \\frac{1}{2}(2{,}0)t^2 = 200 \\Rightarrow t^2 + 10t - 200 = 0$.\nFactorizando $(t - 10)(t + 20) = 0$, la solución física positiva es $t = 10\\text{ s}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 3 (Encuentro)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u03_encuentro_frontal_autos.svg"
     },
     {
       "id": "u03-prac-12",
@@ -2142,7 +2145,8 @@
       "explicacion": "La aceleración del sistema es:\n$a = \\frac{(m_p - m_L)g}{m_p + m_L} = \\frac{(56{,}0 - 30{,}0)(9{,}8)}{56{,}0 + 30{,}0} = \\frac{254{,}8}{86{,}0} \\approx 2{,}963\\text{ m/s}^2$.\nReemplazando en la ecuación de la carga que sube ($T - m_L g = m_L a$):\n$T = m_L(g + a) = 30{,}0(9{,}8 + 2{,}963) \\approx 382{,}88\\text{ N}$.",
       "fuente": "Examen Final Física I UTN-FRC (04/07/2022), Ej. 2b (Data/Finales/Copia de F 04.07. 2022.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u04_maquina_atwood.svg"
     },
     {
       "id": "u04-prac-02",
@@ -2317,7 +2321,8 @@
       "explicacion": "1) Aceleración del sistema: $a = \\frac{m_B g}{m_A + m_B} = \\frac{4{,}0 \\times 9{,}8}{6{,}0 + 4{,}0} = 3{,}92\\text{ m/s}^2$.\n2) Tensión sobre el carrito: $T = m_A a = 6{,}0 \\times 3{,}92 = 23{,}52\\text{ N}$.",
       "fuente": "Variante numérica de Examen Final Física I UTN-FRC (2023), Problema 4d (Data/Finales/Copia de F 2023.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u04_mesa_polea_bloques.svg"
     },
     {
       "id": "u04-prac-07",
@@ -2349,7 +2354,8 @@
       "explicacion": "La fuerza motriz neta es $(m_2 - m_1)g$ sobre la masa total $(m_1 + m_2)$:\n$a = \\frac{(20{,}0 - 12{,}0)(9{,}8)}{20{,}0 + 12{,}0} = \\frac{8{,}0 \\times 9{,}8}{32{,}0} = 2{,}45\\text{ m/s}^2$.",
       "fuente": "Variante numérica de Examen Final Física I UTN-FRC (04/07/2022), Ej. 2b (Data/Finales/Copia de F 04.07. 2022.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u04_maquina_atwood.svg"
     },
     {
       "id": "u04-prac-09",
@@ -2541,7 +2547,8 @@
       "explicacion": "Dividiendo ambas ecuaciones de equilibrio vertical y dinámica radial: $\\tan\\theta = \\frac{v^2}{gR} = \\frac{400}{9{,}8 \\times 80} \\approx 0{,}5102$.\nPor lo tanto, $\\theta = \\arctan(0{,}5102) \\approx 27{,}03^\\circ$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 (Sec. 5.4); Serway 7ª ed., Cap. 6",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u04_curva_peralte.svg"
     },
     {
       "id": "u04-prac-15",
@@ -2806,7 +2813,8 @@
       "explicacion": "En el tramo liso horizontal antes de ingresar a la zona rugosa, la energía mecánica se conserva:\n$\\frac{1}{2}k x^2 = \\frac{1}{2}m v^2 \\implies v = x\\sqrt{\\frac{k}{m}}$.\nReemplazando: $v = 0{,}20\\sqrt{\\frac{100}{0{,}50}} = 0{,}20\\sqrt{200} \\approx 2{,}83\\text{ m/s}$.",
       "fuente": "Examen Final Física I UTN-FRC (04/07/2022), Ej. 3c (Data/Finales/Copia de F 04.07. 2022.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u05_resorte_tramo_rugoso.svg"
     },
     {
       "id": "u05-teo-06",
@@ -2917,7 +2925,8 @@
       "explicacion": "1) Energía mecánica inicial en $A$: $E_A = mgh_A = 4{,}0 \\times 9{,}8 \\times 3{,}0 = 117{,}6\\text{ J}$.\n2) Energía mecánica en $E$ (en reposo sobre la meseta):\n$E_E = mgh_D + \\frac{1}{2}kx^2 = 4{,}0(9{,}8)(1{,}5) + \\frac{1}{2}(1000)(0{,}30)^2 = 58{,}8 + 45{,}0 = 103{,}8\\text{ J}$.\n3) Energía disipada por roce: $E_{\\text{perdida}} = 117{,}6 - 103{,}8 = 13{,}8\\text{ J}$.",
       "fuente": "Examen Final Física I UTN-FRC, Ej. 2a (Data/Finales/Copia de Final aa.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u05_toboganes_meseta.svg"
     },
     {
       "id": "u05-prac-07",
@@ -2933,7 +2942,8 @@
       "explicacion": "La energía mecánica al despegar de $E$ es $E_E = 103{,}8\\text{ J}$.\nTras perder nuevamente $13{,}8\\text{ J}$ en el tramo rugoso $D\\to C$, llega a la rampa lisa con $E_B = 103{,}8 - 13{,}8 = 90{,}0\\text{ J}$.\nIgualando a $m g h_f$: $h_f = \\frac{90{,}0}{4{,}0 \\times 9{,}8} = \\frac{90{,}0}{39{,}2} \\approx 2{,}30\\text{ m}$.",
       "fuente": "Examen Final Física I UTN-FRC, Ej. 2b (Data/Finales/Copia de Final aa.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u05_toboganes_meseta.svg"
     },
     {
       "id": "u05-prac-08",
@@ -3124,7 +3134,8 @@
       "explicacion": "En la cima, $mg = m v_{\\text{cima}}^2 / R \\Rightarrow v_{\\text{cima}}^2 = gR$.\nPor conservación de la energía mecánica entre la base y la cima ($\\Delta h = 2R$):\n$\\frac{1}{2}mv_{\\text{base}}^2 = \\frac{1}{2}m(gR) + mg(2R) = \\frac{5}{2}mgR \\Rightarrow v_{\\text{base}} = \\sqrt{5gR} = \\sqrt{5 \\cdot 9{,}8 \\cdot 2{,}5} \\approx 11{,}07\\text{ m/s}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 7; Nueva Guía de Física I-2024, Unidad 5",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u05_rizo_vertical.svg"
     },
     {
       "id": "u05-prac-14",
@@ -3635,7 +3646,8 @@
       "explicacion": "Tomando el sentido de rebote como positivo ($v_i = -20\\text{ m/s}$, $v_f = +16\\text{ m/s}$):\n$J = \\Delta p = m(v_f - v_i) = 0{,}25 \\times (16 - (-20)) = 9{,}0\\text{ N}\\cdot\\text{s}$.\nLa fuerza media es $F_{\\text{med}} = \\frac{J}{\\Delta t} = \\frac{9{,}0}{0{,}015} = 600\\text{ N}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 8; Nueva Guía de Física I-2024, Unidad 6",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u06_impulso_rebote.svg"
     },
     {
       "id": "u06-prac-13",
@@ -3667,7 +3679,8 @@
       "explicacion": "Aplicando la fórmula de choque elástico unidimensional con $v_{2i} = 0$:\n$v_{1f} = \\frac{1{,}5 - 4{,}5}{1{,}5 + 4{,}5}(8{,}0) = -\\frac{3{,}0}{6{,}0}(8{,}0) = -4{,}0\\text{ m/s}$.\nPor lo tanto, rebota con rapidez $4{,}0\\text{ m/s}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 8 (Sec. 8.4)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u06_choque_elastico_1d.svg"
     },
     {
       "id": "u06-prac-15",
@@ -3718,7 +3731,8 @@
       "explicacion": "$P_x = 1000 \\times 12 = 12\\,000\\text{ kg}\\cdot\\text{m/s}$ y $P_y = 1500 \\times 6{,}0 = 9000\\text{ kg}\\cdot\\text{m/s}$.\nEl módulo de la cantidad de movimiento total es $P = \\sqrt{12\\,000^2 + 9000^2} = 15\\,000\\text{ kg}\\cdot\\text{m/s}$.\nLuego $V_f = \\frac{15\\,000}{1000 + 1500} = 6{,}0\\text{ m/s}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 8; Nueva Guía de Física I-2024, Unidad 6",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u06_choque_2d.svg"
     },
     {
       "id": "u07-teo-01",
@@ -3845,7 +3859,8 @@
       "explicacion": "El desplazamiento angular total es $\\theta = 12 \\times 2\\pi = 24\\pi\\text{ rad}$.\nComo parte del reposo con aceleración angular constante:\n$\\omega_f = \\frac{2\\theta}{t} = \\frac{48\\pi}{9{,}8} \\approx 15{,}39\\text{ rad/s}$.\nLa aceleración centrípeta final en el borde es:\n$a_c = \\omega_f^2 r = (15{,}39)^2 \\times 0{,}025 \\approx 5{,}92\\text{ m/s}^2$.",
       "fuente": "Examen Final Física I UTN-FRC, Ej. 4d (Data/Finales/Copia de Final aa (2).jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u07_carrete_pesa.svg"
     },
     {
       "id": "u07-prac-03",
@@ -3894,7 +3909,8 @@
       "explicacion": "Igualando aceleraciones tangenciales en la correa: $\\alpha_2 = \\alpha_1 \\frac{r_1}{r_2} = 6{,}0 \\times \\frac{0{,}15}{0{,}45} = 2{,}0\\text{ rad/s}^2$.\nEl ángulo girado por la polea mayor en $10\\text{ s}$ desde el reposo es:\n$\\theta_2 = \\frac{1}{2}\\alpha_2 t^2 = \\frac{1}{2}(2{,}0)(10)^2 = 100\\text{ rad}$.\nPasando a vueltas: $N_2 = \\frac{100}{2\\pi} \\approx 15{,}92\\text{ vueltas}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 7; Sears-Zemansky 12ª ed., Vol. 1, Cap. 9",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u07_poleas_correa.svg"
     },
     {
       "id": "u07-teo-06",
@@ -4021,7 +4037,8 @@
       "explicacion": "1) Desplazamiento angular: $\\theta = \\frac{1}{2}(8{,}0)(5{,}0)^2 = 100\\text{ rad}$.\n2) Longitud desenrollada: $s = \\theta r = 100 \\times 0{,}050 = 5{,}0\\text{ m}$.",
       "fuente": "Variante Final Física I UTN-FRC (Data/Finales/Copia de Final aa (2).jpeg, Ej. 4)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u07_carrete_pesa.svg"
     },
     {
       "id": "u07-prac-08",
@@ -4196,7 +4213,8 @@
       "explicacion": "Al no deslizar la correa, todos sus puntos tienen la misma rapidez tangencial $v = \\omega_1 R_1 = \\omega_2 R_2$.\nDespejando: $\\omega_2 = \\omega_1 \\frac{R_1}{R_2} = 120 \\times \\frac{0{,}10}{0{,}25} = 48\\text{ rad/s}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 7",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u07_poleas_correa.svg"
     },
     {
       "id": "u07-prac-13",
@@ -4244,7 +4262,8 @@
       "explicacion": "$a_t = \\alpha R = 12 \\times 0{,}20 = 2{,}4\\text{ m/s}^2$ y $a_n = \\omega^2 R = 25 \\times 0{,}20 = 5{,}0\\text{ m/s}^2$.\nLa aceleración total resulta $a = \\sqrt{2{,}4^2 + 5{,}0^2} = \\sqrt{30{,}76} \\approx 5{,}55\\text{ m/s}^2$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 9 (Sec. 9.3)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u07_aceleracion_rotor.svg"
     },
     {
       "id": "u07-teo-16",
@@ -4569,7 +4588,8 @@
       "explicacion": "1) Masa de la pesa: $m = 98 / 9{,}8 = 10\\text{ kg}$.\n2) Aceleración de descenso: $h = \\frac{1}{2}a t^2 \\implies a = \\frac{2(1{,}8)}{6{,}0^2} = 0{,}10\\text{ m/s}^2$.\n3) Tensión en la cuerda: $T = m(g - a) = 10(9{,}8 - 0{,}10) = 97\\text{ N}$.\n4) Aceleración angular: $\\alpha = \\frac{a}{R} = \\frac{0{,}10}{0{,}10} = 1{,}0\\text{ rad/s}^2$.\n5) Momento de inercia: $I = \\frac{T R}{\\alpha} = \\frac{97 \\times 0{,}10}{1{,}0} = 9{,}7\\text{ kg}\\cdot\\text{m}^2$.",
       "fuente": "Examen Final Física I UTN-FRC, Problema 4c (Data/Finales/Copia de WhatsApp Image 2025-07-14 at 17.28.02 (1).jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u08_polea_masiva_pesa.svg"
     },
     {
       "id": "u08-prac-07",
@@ -4602,7 +4622,8 @@
       "explicacion": "Al no existir torques externos respecto del eje vertical, se conserva el momento angular total:\n$L_i = L_f \\implies I_1 \\omega_1 = (I_1 + I_2)\\omega_f$.\n$\\omega_f = \\frac{2{,}4 \\times 15}{2{,}4 + 1{,}6} = \\frac{36}{4{,}0} = 9{,}0\\text{ rad/s}$.",
       "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.6); Apunte Lancioni Unidades 7 y 8",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u08_discos_momento_angular.svg"
     },
     {
       "id": "u08-prac-09",
@@ -4794,7 +4815,8 @@
       "explicacion": "Por conservación del momento angular: $L_i = L_f \\Rightarrow I_p\\omega_i = (I_p + I_d)\\omega_f$.\nDespejando: $\\omega_f = \\frac{4{,}0 \\times 3{,}0}{4{,}0 + 2{,}0} = \\frac{12}{6{,}0} = 2{,}0\\text{ rad/s}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 8; Serway 7ª ed., Cap. 11",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u08_discos_momento_angular.svg"
     },
     {
       "id": "u08-prac-15",
@@ -5041,7 +5063,8 @@
       "explicacion": "Calculamos cada torque respecto de $A$ ($r = 0{,}30\\text{ m}$):\n- $\\tau_1 = +0{,}30 \\times 100\\sin 30^\\circ = +15\\text{ N}\\cdot\\text{m}$ (antihorario).\n- $\\tau_2 = 0{,}30 \\times 100\\sin 0^\\circ = 0$.\n- $\\tau_3 = -0{,}30 \\times 100\\sin 90^\\circ = -30\\text{ N}\\cdot\\text{m}$ (horario).\nResultante: $\\tau_{\\text{neto}} = 15 - 30 = -15\\text{ N}\\cdot\\text{m}$, por lo que su módulo es $15\\text{ N}\\cdot\\text{m}$.",
       "fuente": "Examen Final Física I UTN-FRC (04/07/2022), Ej. 4a (Data/Finales/Copia de F 04.07. 2022.jpeg)",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u09_llave_torques.svg"
     },
     {
       "id": "u09-teo-06",
@@ -5344,7 +5367,8 @@
       "explicacion": "Tomando momentos respecto de $A$ ($\\sum \\tau_A = 0$):\n$R_B \\cdot 6{,}0 - P_v \\cdot 3{,}0 - Q \\cdot 2{,}0 = 0 \\Rightarrow R_B = \\frac{600(3{,}0) + 900(2{,}0)}{6{,}0} = \\frac{3600}{6{,}0} = 600\\text{ N}$.",
       "fuente": "Nueva Guía de Física I-2024, Unidad 9; Sears-Zemansky 12ª ed., Cap. 11",
       "estado": "aprobada",
-      "editada_manualmente": false
+      "editada_manualmente": false,
+      "imagen": "figures/u09_viga_apoyada.svg"
     },
     {
       "id": "u09-prac-13",

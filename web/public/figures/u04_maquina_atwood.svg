@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-labelledby="title desc">
+  <title id="title">Máquina de Atwood y diagramas de cuerpo libre</title>
+  <desc id="desc">Dos masas colgadas de una polea ideal con sus diagramas de cuerpo libre mostrando tensión, pesos y aceleración común.</desc>
+  <rect x="3" y="3" width="674" height="374" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <text x="340.0" y="28.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">Máquina de Atwood y diagramas de cuerpo libre (m₂ &gt; m₁)</text>
+  <line x1="88" y1="56" x2="252" y2="56" stroke="#2B2118" stroke-width="2.5" />
+  <line x1="94" y1="56" x2="87" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="108" y1="56" x2="101" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="122" y1="56" x2="115" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="136" y1="56" x2="129" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="150" y1="56" x2="143" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="164" y1="56" x2="157" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="178" y1="56" x2="171" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="192" y1="56" x2="185" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="206" y1="56" x2="199" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="220" y1="56" x2="213" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="234" y1="56" x2="227" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="170.0" y1="56" x2="170.0" y2="106.0" stroke="#2B2118" stroke-width="4" />
+  <circle cx="170.0" cy="106.0" r="30.0" fill="#E7D8B9" stroke="#2B2118" stroke-width="2.6" />
+  <circle cx="170.0" cy="106.0" r="5" fill="#2B2118" />
+  <line x1="140.0" y1="106.0" x2="140.0" y2="210" stroke="#2B2118" stroke-width="2.4" />
+  <line x1="200.0" y1="106.0" x2="200.0" y2="246" stroke="#2B2118" stroke-width="2.4" />
+  <rect x="118.0" y="210" width="44" height="38" rx="6" fill="#DBEAFE" stroke="#2B2118" stroke-width="2.4" />
+  <text x="140.0" y="234.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">m₁</text>
+  <rect x="174.0" y="246" width="52" height="48" rx="6" fill="#FEE2E2" stroke="#2B2118" stroke-width="2.4" />
+  <text x="200.0" y="275.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">m₂</text>
+  <g>
+    <line x1="102.0" y1="242.0" x2="102.0" y2="203.8" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="102.0,198.0 105.5,206.0 98.5,206.0" fill="#15803D" />
+  </g>
+  <text x="94.0" y="224.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#15803D" text-anchor="end">a</text>
+  <g>
+    <line x1="242.0" y1="246.0" x2="242.0" y2="288.2" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="242.0,294.0 238.5,286.0 245.5,286.0" fill="#15803D" />
+  </g>
+  <text x="250.0" y="274.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#15803D" text-anchor="start">a</text>
+  <line x1="305" y1="56" x2="305" y2="328" stroke="#D5C7AE" stroke-width="1.6" stroke-dasharray="5 4" />
+  <rect x="328" y="58" width="320" height="270" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
+  <text x="488.0" y="84.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">Diagramas de Cuerpo Libre (polea ideal)</text>
+  <circle cx="410" cy="192" r="7" fill="#1D4ED8" />
+  <g>
+    <line x1="410.0" y1="192.0" x2="410.0" y2="120.1" stroke="#1D4ED8" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="410.0,114.0 413.7,122.5 406.3,122.5" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="410.0" y1="192.0" x2="410.0" y2="239.9" stroke="#B91C1C" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="410.0,246.0 406.3,237.5 413.7,237.5" fill="#B91C1C" />
+  </g>
+  <g>
+    <line x1="370.0" y1="212.0" x2="370.0" y2="173.4" stroke="#15803D" stroke-width="2.4" stroke-linecap="round" />
+    <polygon points="370.0,168.0 373.3,175.5 366.7,175.5" fill="#15803D" />
+  </g>
+  <text x="420.0" y="128.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="start">T</text>
+  <text x="420.0" y="242.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="start">m₁g</text>
+  <text x="362.0" y="192.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="end">a</text>
+  <text x="410.0" y="272.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">DCL m₁ (sube)</text>
+  <text x="410.0" y="290.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#1D4ED8" text-anchor="middle">T - m₁g = m₁a</text>
+  <circle cx="568" cy="182" r="7" fill="#B91C1C" />
+  <g>
+    <line x1="568.0" y1="182.0" x2="568.0" y2="130.1" stroke="#1D4ED8" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="568.0,124.0 571.7,132.5 564.3,132.5" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="568.0" y1="182.0" x2="568.0" y2="253.9" stroke="#B91C1C" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="568.0,260.0 564.3,251.5 571.7,251.5" fill="#B91C1C" />
+  </g>
+  <g>
+    <line x1="612.0" y1="160.0" x2="612.0" y2="200.6" stroke="#15803D" stroke-width="2.4" stroke-linecap="round" />
+    <polygon points="612.0,206.0 608.7,198.5 615.3,198.5" fill="#15803D" />
+  </g>
+  <text x="578.0" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="start">T</text>
+  <text x="578.0" y="250.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="start">m₂g</text>
+  <text x="620.0" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">a</text>
+  <text x="568.0" y="278.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">DCL m₂ (baja)</text>
+  <text x="568.0" y="296.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">m₂g - T = m₂a</text>
+  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">a = (m₂ - m₁)g / (m₁ + m₂)    |    T = 2·m₁·m₂·g / (m₁ + m₂)</text>
+</svg>

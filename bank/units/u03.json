@@ -179,7 +179,8 @@
     "explicacion": "Para cruzar perpendicularmente a la orilla, la componente paralela a la corriente debe compensar al río ($v_{bx} = -6\\text{ m/s}$).\nLa componente perpendicular que cruza el río es:\n$v_y = \\sqrt{v_b^2 - v_r^2} = \\sqrt{10^2 - 6^2} = \\sqrt{64} = 8\\text{ m/s}$.\nEl tiempo de cruce es:\n$t = \\frac{d}{v_y} = \\frac{260\\text{ m}}{8\\text{ m/s}} = 32{,}5\\text{ s}$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 3, Movimiento Relativo, Ej. 22c, pág. 46",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u03_movimiento_relativo_rio.svg"
   },
   {
     "id": "u03-prac-06",
@@ -471,7 +472,8 @@
     "explicacion": "Las distancias recorridas suman $200\\text{ m}$:\n$10t + \\frac{1}{2}(2{,}0)t^2 = 200 \\Rightarrow t^2 + 10t - 200 = 0$.\nFactorizando $(t - 10)(t + 20) = 0$, la solución física positiva es $t = 10\\text{ s}$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 3 (Encuentro)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u03_encuentro_frontal_autos.svg"
   },
   {
     "id": "u03-prac-12",

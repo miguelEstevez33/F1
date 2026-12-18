@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-labelledby="title desc">
+  <title id="title">Choque elástico unidimensional</title>
+  <desc id="desc">Comparación antes y después de una colisión elástica frontal entre un cuerpo menor incidente y otro mayor en reposo.</desc>
+  <rect x="3" y="3" width="674" height="374" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <text x="340.0" y="28.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">Choque elástico frontal en 1D (conservación de p y K)</text>
+  <rect x="42" y="52" width="596" height="122" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
+  <text x="62.0" y="76.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="start">Antes del choque</text>
+  <line x1="70" y1="152" x2="610" y2="152" stroke="#2B2118" stroke-width="2.4" />
+  <rect x="130" y="114" width="46" height="38" rx="6" fill="#DBEAFE" stroke="#2B2118" stroke-width="2.2" />
+  <text x="153.0" y="138.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">m₁</text>
+  <g>
+    <line x1="184.0" y1="133.0" x2="265.5" y2="133.0" stroke="#1D4ED8" stroke-width="3.0" stroke-linecap="round" />
+    <polygon points="272.0,133.0 263.0,137.0 263.0,129.0" fill="#1D4ED8" />
+  </g>
+  <text x="228.0" y="122.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="middle">v₁ᵢ &gt; 0</text>
+  <rect x="380" y="100" width="76" height="52" rx="6" fill="#FEE2E2" stroke="#2B2118" stroke-width="2.2" />
+  <text x="418.0" y="131.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">m₂</text>
+  <text x="495.0" y="131.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#655343" text-anchor="start">v₂ᵢ = 0 (reposo)</text>
+  <rect x="42" y="190" width="596" height="126" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
+  <text x="62.0" y="214.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">Después del choque (si m₁ &lt; m₂)</text>
+  <line x1="70" y1="294" x2="610" y2="294" stroke="#2B2118" stroke-width="2.4" />
+  <rect x="220" y="256" width="46" height="38" rx="6" fill="#DBEAFE" stroke="#2B2118" stroke-width="2.2" />
+  <text x="243.0" y="280.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">m₁</text>
+  <g>
+    <line x1="212.0" y1="275.0" x2="148.5" y2="275.0" stroke="#B91C1C" stroke-width="3.0" stroke-linecap="round" />
+    <polygon points="142.0,275.0 151.0,271.0 151.0,279.0" fill="#B91C1C" />
+  </g>
+  <text x="176.0" y="264.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="middle">v₁f &lt; 0</text>
+  <rect x="406" y="242" width="76" height="52" rx="6" fill="#FEE2E2" stroke="#2B2118" stroke-width="2.2" />
+  <text x="444.0" y="273.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">m₂</text>
+  <g>
+    <line x1="490.0" y1="268.0" x2="553.5" y2="268.0" stroke="#15803D" stroke-width="3.0" stroke-linecap="round" />
+    <polygon points="560.0,268.0 551.0,272.0 551.0,264.0" fill="#15803D" />
+  </g>
+  <text x="525.0" y="257.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="middle">v₂f &gt; 0</text>
+  <g>
+    <line x1="560.0" y1="74.0" x2="610.0" y2="74.0" stroke="#2B2118" stroke-width="2.0" stroke-linecap="round" />
+    <polygon points="615.0,74.0 608.0,77.1 608.0,70.9" fill="#2B2118" />
+  </g>
+  <text x="618.0" y="78.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="start">+x</text>
+  <text x="340.0" y="344.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">m₁·v₁ᵢ = m₁·v₁f + m₂·v₂f    |    e = (v₂f - v₁f) / (v₁ᵢ - v₂ᵢ) = 1    |    ΔK = 0</text>
+  <text x="340.0" y="363.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Caso v₂ᵢ = 0:   v₁f = [(m₁ - m₂)/(m₁ + m₂)]·v₁ᵢ   y   v₂f = [2·m₁/(m₁ + m₂)]·v₁ᵢ</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-labelledby="title desc">
+  <title id="title">Carrete desenrollando hilo con pesa</title>
+  <desc id="desc">Carrete cilíndrico de radio r cuyo hilo desenrolla bajando una pesa con vínculo angular-lineal h=theta*r.</desc>
+  <rect x="3" y="3" width="674" height="374" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <text x="340.0" y="28.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">Carrete desenrollando hilo con pesa colgante (vínculo cinemático)</text>
+  <line x1="144" y1="56" x2="276" y2="56" stroke="#2B2118" stroke-width="2.5" />
+  <line x1="150" y1="56" x2="143" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="164" y1="56" x2="157" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="178" y1="56" x2="171" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="192" y1="56" x2="185" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="206" y1="56" x2="199" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="220" y1="56" x2="213" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="234" y1="56" x2="227" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="248" y1="56" x2="241" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="262" y1="56" x2="255" y2="65" stroke="#655343" stroke-width="1.3" />
+  <line x1="210.0" y1="56" x2="210.0" y2="146.0" stroke="#655343" stroke-width="5" />
+  <circle cx="210.0" cy="146.0" r="74.0" fill="#E7D8B9" stroke="#2B2118" stroke-width="3" />
+  <circle cx="210.0" cy="146.0" r="10" fill="#FFFDF7" stroke="#2B2118" stroke-width="2.4" />
+  <circle cx="210.0" cy="146.0" r="4" fill="#2B2118" />
+  <g>
+    <line x1="210.0" y1="146.0" x2="149.4" y2="178.2" stroke="#655343" stroke-width="2.0" stroke-linecap="round" />
+    <polygon points="144.7,180.7 149.7,174.3 152.8,180.1" fill="#655343" />
+  </g>
+  <text x="172.0" y="158.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">r</text>
+  <g>
+    <path d="M 180.4 110.8 A 46.0 46.0 0 0 1 247.7 119.6" fill="none" stroke="#1D4ED8" stroke-width="2.6" stroke-linecap="round" />
+    <polygon points="247.7,119.6 240.7,115.4 246.1,111.6" fill="#1D4ED8" />
+  </g>
+  <text x="216.0" y="118.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="middle">ω, α</text>
+  <line x1="284.0" y1="146.0" x2="284.0" y2="274" stroke="#2B2118" stroke-width="2.6" />
+  <circle cx="284.0" cy="146.0" r="4.8" fill="#B91C1C" />
+  <text x="294.0" y="138.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="start">P</text>
+  <g>
+    <line x1="284.0" y1="146.0" x2="284.0" y2="202.2" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="284.0,208.0 280.5,200.0 287.5,200.0" fill="#15803D" />
+  </g>
+  <text x="294.0" y="194.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="start">a_t = α·r</text>
+  <g>
+    <line x1="284.0" y1="146.0" x2="243.8" y2="146.0" stroke="#6D28D9" stroke-width="2.6" stroke-linecap="round" />
+    <polygon points="238.0,146.0 246.0,142.5 246.0,149.5" fill="#6D28D9" />
+  </g>
+  <text x="252.0" y="162.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#6D28D9" text-anchor="middle">a_c = ω²·r</text>
+  <rect x="262.0" y="274" width="44" height="40" rx="6" fill="#DBEAFE" stroke="#2B2118" stroke-width="2.4" />
+  <text x="284.0" y="299.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">m</text>
+  <g>
+    <line x1="320.0" y1="266.0" x2="320.0" y2="308.2" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="320.0,314.0 316.5,306.0 323.5,306.0" fill="#15803D" />
+  </g>
+  <text x="328.0" y="294.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="start">a = α·r</text>
+  <line x1="230" y1="226" x2="262" y2="226" stroke="#655343" stroke-width="1.2" stroke-dasharray="3 3" />
+  <rect x="400" y="64" width="248" height="252" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
+  <text x="524.0" y="92.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">Vínculo sin deslizamiento</text>
+  <text x="524.0" y="122.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Longitud desenrollada:</text>
+  <text x="524.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">h = Δθ · r   (1 vuelta = 2π rad)</text>
+  <line x1="420" y1="156" x2="628" y2="156" stroke="#E5DAC3" stroke-width="1.3" />
+  <text x="524.0" y="180.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Cinemática angular (MCUV):</text>
+  <text x="524.0" y="200.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">Δθ = ½·α·t²    |    ω = α·t</text>
+  <line x1="420" y1="216" x2="628" y2="216" stroke="#E5DAC3" stroke-width="1.3" />
+  <text x="524.0" y="240.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Aceleraciones en el borde P:</text>
+  <text x="524.0" y="260.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">a_t = α·r  (= a de la pesa)</text>
+  <text x="524.0" y="282.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#6D28D9" text-anchor="middle">a_c = ω²·r  (hacia el centro)</text>
+  <text x="524.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">a_tot = √(a_t² + a_c²)</text>
+  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">Cada metro que baja la pesa gira un ángulo Δθ = h/r; distinguir siempre a_t de a_c</text>
+</svg>

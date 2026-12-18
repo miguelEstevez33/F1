@@ -488,7 +488,8 @@
     "explicacion": "Tomando el sentido de rebote como positivo ($v_i = -20\\text{ m/s}$, $v_f = +16\\text{ m/s}$):\n$J = \\Delta p = m(v_f - v_i) = 0{,}25 \\times (16 - (-20)) = 9{,}0\\text{ N}\\cdot\\text{s}$.\nLa fuerza media es $F_{\\text{med}} = \\frac{J}{\\Delta t} = \\frac{9{,}0}{0{,}015} = 600\\text{ N}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 8; Nueva Guía de Física I-2024, Unidad 6",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u06_impulso_rebote.svg"
   },
   {
     "id": "u06-prac-13",
@@ -522,7 +523,8 @@
     "explicacion": "Aplicando la fórmula de choque elástico unidimensional con $v_{2i} = 0$:\n$v_{1f} = \\frac{1{,}5 - 4{,}5}{1{,}5 + 4{,}5}(8{,}0) = -\\frac{3{,}0}{6{,}0}(8{,}0) = -4{,}0\\text{ m/s}$.\nPor lo tanto, rebota con rapidez $4{,}0\\text{ m/s}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 8 (Sec. 8.4)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u06_choque_elastico_1d.svg"
   },
   {
     "id": "u06-prac-15",
@@ -575,6 +577,7 @@
     "explicacion": "$P_x = 1000 \\times 12 = 12\\,000\\text{ kg}\\cdot\\text{m/s}$ y $P_y = 1500 \\times 6{,}0 = 9000\\text{ kg}\\cdot\\text{m/s}$.\nEl módulo de la cantidad de movimiento total es $P = \\sqrt{12\\,000^2 + 9000^2} = 15\\,000\\text{ kg}\\cdot\\text{m/s}$.\nLuego $V_f = \\frac{15\\,000}{1000 + 1500} = 6{,}0\\text{ m/s}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 8; Nueva Guía de Física I-2024, Unidad 6",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u06_choque_2d.svg"
   }
 ]

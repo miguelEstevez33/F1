@@ -523,7 +523,8 @@
     "explicacion": "La distancia focal es $f = R/2 = 20\\text{ cm}$.\nPor la ecuación de Gauss para espejos: $\\frac{1}{q} = \\frac{1}{f} - \\frac{1}{p} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60}\\text{ cm}^{-1}$, de donde $q = 60\\text{ cm}$ (imagen real e invertida).",
     "fuente": "Nueva Guía de Física I-2024, Unidad 2; Serway 7ª ed., Cap. 36",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u02_espejo_concavo_rayos.svg"
   },
   {
     "id": "u02-prac-15",

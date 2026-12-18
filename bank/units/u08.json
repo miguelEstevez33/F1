@@ -290,7 +290,8 @@
     "explicacion": "1) Masa de la pesa: $m = 98 / 9{,}8 = 10\\text{ kg}$.\n2) Aceleración de descenso: $h = \\frac{1}{2}a t^2 \\implies a = \\frac{2(1{,}8)}{6{,}0^2} = 0{,}10\\text{ m/s}^2$.\n3) Tensión en la cuerda: $T = m(g - a) = 10(9{,}8 - 0{,}10) = 97\\text{ N}$.\n4) Aceleración angular: $\\alpha = \\frac{a}{R} = \\frac{0{,}10}{0{,}10} = 1{,}0\\text{ rad/s}^2$.\n5) Momento de inercia: $I = \\frac{T R}{\\alpha} = \\frac{97 \\times 0{,}10}{1{,}0} = 9{,}7\\text{ kg}\\cdot\\text{m}^2$.",
     "fuente": "Examen Final Física I UTN-FRC, Problema 4c (Data/Finales/Copia de WhatsApp Image 2025-07-14 at 17.28.02 (1).jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u08_polea_masiva_pesa.svg"
   },
   {
     "id": "u08-prac-07",
@@ -325,7 +326,8 @@
     "explicacion": "Al no existir torques externos respecto del eje vertical, se conserva el momento angular total:\n$L_i = L_f \\implies I_1 \\omega_1 = (I_1 + I_2)\\omega_f$.\n$\\omega_f = \\frac{2{,}4 \\times 15}{2{,}4 + 1{,}6} = \\frac{36}{4{,}0} = 9{,}0\\text{ rad/s}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 10 (Sec. 10.6); Apunte Lancioni Unidades 7 y 8",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u08_discos_momento_angular.svg"
   },
   {
     "id": "u08-prac-09",
@@ -523,7 +525,8 @@
     "explicacion": "Por conservación del momento angular: $L_i = L_f \\Rightarrow I_p\\omega_i = (I_p + I_d)\\omega_f$.\nDespejando: $\\omega_f = \\frac{4{,}0 \\times 3{,}0}{4{,}0 + 2{,}0} = \\frac{12}{6{,}0} = 2{,}0\\text{ rad/s}$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 8; Serway 7ª ed., Cap. 11",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u08_discos_momento_angular.svg"
   },
   {
     "id": "u08-prac-15",

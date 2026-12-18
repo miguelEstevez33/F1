@@ -178,7 +178,8 @@
     "explicacion": "En el tramo liso horizontal antes de ingresar a la zona rugosa, la energía mecánica se conserva:\n$\\frac{1}{2}k x^2 = \\frac{1}{2}m v^2 \\implies v = x\\sqrt{\\frac{k}{m}}$.\nReemplazando: $v = 0{,}20\\sqrt{\\frac{100}{0{,}50}} = 0{,}20\\sqrt{200} \\approx 2{,}83\\text{ m/s}$.",
     "fuente": "Examen Final Física I UTN-FRC (04/07/2022), Ej. 3c (Data/Finales/Copia de F 04.07. 2022.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u05_resorte_tramo_rugoso.svg"
   },
   {
     "id": "u05-teo-06",
@@ -290,7 +291,8 @@
     "explicacion": "1) Energía mecánica inicial en $A$: $E_A = mgh_A = 4{,}0 \\times 9{,}8 \\times 3{,}0 = 117{,}6\\text{ J}$.\n2) Energía mecánica en $E$ (en reposo sobre la meseta):\n$E_E = mgh_D + \\frac{1}{2}kx^2 = 4{,}0(9{,}8)(1{,}5) + \\frac{1}{2}(1000)(0{,}30)^2 = 58{,}8 + 45{,}0 = 103{,}8\\text{ J}$.\n3) Energía disipada por roce: $E_{\\text{perdida}} = 117{,}6 - 103{,}8 = 13{,}8\\text{ J}$.",
     "fuente": "Examen Final Física I UTN-FRC, Ej. 2a (Data/Finales/Copia de Final aa.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u05_toboganes_meseta.svg"
   },
   {
     "id": "u05-prac-07",
@@ -307,7 +309,8 @@
     "explicacion": "La energía mecánica al despegar de $E$ es $E_E = 103{,}8\\text{ J}$.\nTras perder nuevamente $13{,}8\\text{ J}$ en el tramo rugoso $D\\to C$, llega a la rampa lisa con $E_B = 103{,}8 - 13{,}8 = 90{,}0\\text{ J}$.\nIgualando a $m g h_f$: $h_f = \\frac{90{,}0}{4{,}0 \\times 9{,}8} = \\frac{90{,}0}{39{,}2} \\approx 2{,}30\\text{ m}$.",
     "fuente": "Examen Final Física I UTN-FRC, Ej. 2b (Data/Finales/Copia de Final aa.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u05_toboganes_meseta.svg"
   },
   {
     "id": "u05-prac-08",
@@ -504,7 +507,8 @@
     "explicacion": "En la cima, $mg = m v_{\\text{cima}}^2 / R \\Rightarrow v_{\\text{cima}}^2 = gR$.\nPor conservación de la energía mecánica entre la base y la cima ($\\Delta h = 2R$):\n$\\frac{1}{2}mv_{\\text{base}}^2 = \\frac{1}{2}m(gR) + mg(2R) = \\frac{5}{2}mgR \\Rightarrow v_{\\text{base}} = \\sqrt{5gR} = \\sqrt{5 \\cdot 9{,}8 \\cdot 2{,}5} \\approx 11{,}07\\text{ m/s}$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 7; Nueva Guía de Física I-2024, Unidad 5",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u05_rizo_vertical.svg"
   },
   {
     "id": "u05-prac-14",

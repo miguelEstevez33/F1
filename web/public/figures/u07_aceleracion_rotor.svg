@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-labelledby="title desc">
+  <title id="title">Aceleración lineal total en rotor MCUV</title>
+  <desc id="desc">Volante de radio R mostrando en un punto del borde los vectores ortogonales a_t tangencial, a_n centrípeta hacia O y su suma vectorial a.</desc>
+  <rect x="3" y="3" width="674" height="374" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <text x="340.0" y="28.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">Aceleración lineal total en el borde de un volante (MCUV)</text>
+  <circle cx="220.0" cy="195.0" r="122.0" fill="#FEF3C7" opacity="0.55" stroke="#2B2118" stroke-width="3" />
+  <circle cx="220.0" cy="195.0" r="5" fill="#2B2118" />
+  <text x="208.0" y="200.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="end">O</text>
+  <line x1="220.0" y1="195.0" x2="318.7" y2="123.3" stroke="#655343" stroke-width="1.6" stroke-dasharray="4 4" />
+  <text x="262.0" y="179.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">R</text>
+  <g>
+    <path d="M 173.2 222.0 A 54.0 54.0 0 0 1 201.5 144.3" fill="none" stroke="#B45309" stroke-width="2.4" stroke-linecap="round" />
+    <polygon points="201.5,144.3 195.6,149.9 193.4,143.7" fill="#B45309" />
+  </g>
+  <text x="154.0" y="169.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="end">ω, α</text>
+  <circle cx="318.7" cy="123.3" r="5.5" fill="#2B2118" />
+  <text x="330.7" y="129.3" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="start">P</text>
+  <polyline points="311.1,112.8 300.5,120.4 308.2,130.9" fill="none" stroke="#2B2118" stroke-width="1.5" />
+  <line x1="276.4" y1="65.0" x2="180.9" y2="134.4" stroke="#655343" stroke-width="1.4" stroke-dasharray="4 4" />
+  <line x1="223.2" y1="192.6" x2="180.9" y2="134.4" stroke="#655343" stroke-width="1.4" stroke-dasharray="4 4" />
+  <g>
+    <line x1="318.7" y1="123.3" x2="280.0" y2="70.0" stroke="#15803D" stroke-width="3.0" stroke-linecap="round" />
+    <polygon points="276.4,65.0 284.4,69.7 278.3,74.1" fill="#15803D" />
+  </g>
+  <g>
+    <line x1="318.7" y1="123.3" x2="228.2" y2="189.1" stroke="#1D4ED8" stroke-width="3.0" stroke-linecap="round" />
+    <polygon points="223.2,192.6 227.9,184.6 232.3,190.7" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="318.7" y1="123.3" x2="187.7" y2="133.8" stroke="#B91C1C" stroke-width="3.4" stroke-linecap="round" />
+    <polygon points="180.9,134.4 190.0,129.5 190.7,137.8" fill="#B91C1C" />
+  </g>
+  <text x="282.4" y="71.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">a_t = α·R</text>
+  <text x="233.2" y="206.6" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="start">a_n = ω²·R</text>
+  <text x="172.9" y="126.4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="end">a = a_t + a_n</text>
+  <rect x="404" y="72" width="246" height="236" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
+  <text x="527.0" y="100.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">Componentes ortogonales en P</text>
+  <text x="527.0" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Tangencial (cambia rapidez):</text>
+  <text x="527.0" y="154.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#15803D" text-anchor="middle">a_t = α · R</text>
+  <line x1="424" y1="170" x2="630" y2="170" stroke="#E5DAC3" stroke-width="1.3" />
+  <text x="527.0" y="194.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Normal / centrípeta (cambia dirección):</text>
+  <text x="527.0" y="214.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1D4ED8" text-anchor="middle">a_n = v² / R = ω² · R</text>
+  <line x1="424" y1="230" x2="630" y2="230" stroke="#E5DAC3" stroke-width="1.3" />
+  <text x="527.0" y="256.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Módulo de aceleración total:</text>
+  <text x="527.0" y="280.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#B91C1C" text-anchor="middle">|a| = √(a_t² + a_n²)</text>
+  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">Las componentes a_t y a_n son siempre perpendiculares (90°): nunca se suman como escalares</text>
+</svg>

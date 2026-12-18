@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-labelledby="title desc">
+  <title id="title">Curva con peralte ideal</title>
+  <desc id="desc">Corte transversal de carretera inclinada un ángulo theta mostrando la descomposición de la normal en vertical y radial centrípeta.</desc>
+  <rect x="3" y="3" width="674" height="374" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <text x="340.0" y="28.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">Curva circular con peralte ideal (sin rozamiento lateral)</text>
+  <polygon points="120.0,296.0 414.0,146.2 414.0,296.0" fill="#E7D8B9" opacity="0.7" />
+  <line x1="90" y1="296.0" x2="455" y2="296.0" stroke="#2B2118" stroke-width="2.2" />
+  <line x1="120.0" y1="296.0" x2="414.0" y2="146.2" stroke="#2B2118" stroke-width="3" />
+  <path d="M 176.0 296.0 A 56.0 56.0 0 0 0 169.9 270.6" fill="none" stroke="#B45309" stroke-width="2.0" />
+  <text x="190.0" y="285.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#B45309" text-anchor="middle">θ</text>
+  <g>
+    <line x1="165.0" y1="198.0" x2="78.1" y2="198.0" stroke="#15803D" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="5 3" />
+    <polygon points="72.0,198.0 80.5,194.3 80.5,201.7" fill="#15803D" />
+  </g>
+  <text x="116.0" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#15803D" text-anchor="middle">Hacia centro O</text>
+  <text x="116.0" y="214.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">a_c = v²/R</text>
+  <polygon points="250.1,229.7 310.7,198.8 294.3,166.8 233.7,197.6" fill="#DBEAFE" stroke="#2B2118" stroke-width="2.3" />
+  <circle cx="271.3" cy="196.5" r="4.5" fill="#2B2118" />
+  <line x1="271.3" y1="66.5" x2="271.3" y2="320.7" stroke="#655343" stroke-width="1.3" stroke-dasharray="4 4" />
+  <g>
+    <line x1="271.3" y1="196.5" x2="217.0" y2="90.0" stroke="#1D4ED8" stroke-width="3.0" stroke-linecap="round" />
+    <polygon points="214.1,84.2 221.7,90.4 214.7,94.0" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="271.3" y1="196.5" x2="271.3" y2="89.6" stroke="#6D28D9" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 3" />
+    <polygon points="271.3,84.2 274.6,91.7 268.0,91.7" fill="#6D28D9" />
+  </g>
+  <g>
+    <line x1="271.3" y1="196.5" x2="219.9" y2="196.5" stroke="#15803D" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="5 3" />
+    <polygon points="214.1,196.5 222.1,192.9 222.1,200.0" fill="#15803D" />
+  </g>
+  <line x1="214.1" y1="84.2" x2="271.3" y2="84.2" stroke="#655343" stroke-width="1.2" stroke-dasharray="3 3" />
+  <line x1="214.1" y1="84.2" x2="214.1" y2="196.5" stroke="#655343" stroke-width="1.2" stroke-dasharray="3 3" />
+  <path d="M 271.3 154.5 A 42.0 42.0 0 0 0 252.2 159.0" fill="none" stroke="#B45309" stroke-width="1.8" />
+  <text x="257.3" y="146.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="middle">θ</text>
+  <g>
+    <line x1="271.3" y1="196.5" x2="271.3" y2="302.2" stroke="#B91C1C" stroke-width="3.0" stroke-linecap="round" />
+    <polygon points="271.3,308.7 267.3,299.7 275.3,299.7" fill="#B91C1C" />
+  </g>
+  <text x="206.1" y="76.2" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#1D4ED8" text-anchor="end">N</text>
+  <text x="281.3" y="88.2" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#6D28D9" text-anchor="start">N·cos θ</text>
+  <text x="206.1" y="200.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="end">N·sen θ</text>
+  <text x="283.3" y="304.7" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="start">mg</text>
+  <rect x="450" y="76" width="202" height="172" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
+  <text x="551.0" y="102.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">Ecuaciones de Newton</text>
+  <text x="551.0" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Eje vertical (a_y = 0):</text>
+  <text x="551.0" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#6D28D9" text-anchor="middle">N·cos θ = m·g</text>
+  <text x="551.0" y="184.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">Eje radial (hacia O):</text>
+  <text x="551.0" y="202.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="middle">N·sen θ = m·v²/R</text>
+  <text x="551.0" y="232.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#B45309" text-anchor="middle">tan θ = v² / (R·g)</text>
+  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">La componente horizontal N·sen θ aporta toda la fuerza centrípeta sin depender de μ</text>
+</svg>

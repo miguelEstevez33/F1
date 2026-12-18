@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T17:12:31.206716+00:00",
+  "generated_at": "2026-12-18T17:53:57.449223+00:00",
   "exercises": [
     {
       "id": "ej-u01-01",
@@ -99,6 +99,104 @@
       "imagen": "figures/u02_snell_reflexion_total.svg"
     },
     {
+      "id": "ej-u02-03",
+      "unidad": 2,
+      "titulo": "Lente divergente con imagen virtual derecha (Final UTN-FRC)",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Final 04/08/2025 (Ej. 2), Finales 2024–2025",
+      "por_que_se_toma": "A diferencia de la lente convergente clásica, aquí suelen darte la distancia entre objeto e imagen en el diagrama y exigir que deduzcas $p$, el signo de $q$ y la distancia focal negativa.",
+      "enunciado_modelo": "Un objeto real de altura $h = 5\\text{ mm}$ se encuentra separado una distancia $a = 6\\text{ cm}$ de su imagen derecha formada del mismo lado de la lente. Si dicha imagen está a $b = 2\\text{ cm}$ de la lente, calcule la distancia focal $f$ y el tamaño $y'$ de la imagen.",
+      "estrategia_pasos": [
+        "Leé en el esquema geométrico de qué lado está cada elemento: si la imagen está del mismo lado que el objeto y más cerca de la lente, entonces $p = a + b$ (objeto real, positivo).",
+        "Asigná el signo de $q$ según la convención de lentes: al formarse del mismo lado que el objeto real, la imagen es virtual y $q = -b < 0$.",
+        "Aplicá $\\frac{1}{p} + \\frac{1}{q} = \\frac{1}{f}$ para obtener $f$ (resultará negativa, lente divergente).",
+        "Calculá el aumento $m = -\\frac{q}{p}$ y la altura $y' = m\\cdot h$ (positiva, derecha y menor)."
+      ],
+      "resolucion_resumida": "Del esquema: $p = 6 + 2 = 8{,}0\\text{ cm}$ y $q = -2{,}0\\text{ cm}$ (imagen virtual).\n$\\frac{1}{f} = \\frac{1}{8} + \\frac{1}{-2} = -\\frac{3}{8}\\text{ cm}^{-1} \\implies f = -\\frac{8}{3} \\approx -2{,}67\\text{ cm}$ (lente divergente).\nAumento: $m = -\\frac{-2}{8} = +0{,}25 \\implies y' = 0{,}25 \\times 5\\text{ mm} = +1{,}25\\text{ mm}$.",
+      "errores_tipicos": [
+        "Tomar $p = a = 6\\text{ cm}$ olvidando que $a$ es la distancia entre el objeto y la imagen, no entre el objeto y la lente.",
+        "Poner $q = +2\\text{ cm}$ sin el signo menos que corresponde a una imagen virtual del mismo lado del objeto."
+      ],
+      "formulas_clave": [
+        "\\frac{1}{p} + \\frac{1}{q} = \\frac{1}{f}",
+        "p = a + b,\\quad q = -b\\text{ (imagen virtual derecha)}",
+        "m = -\\frac{q}{p} = \\frac{y'}{y}"
+      ],
+      "ids_relacionados": [
+        "u02-prac-01",
+        "u02-prac-12",
+        "u02-teo-11"
+      ],
+      "imagen": "figures/u02_lente_040825.svg"
+    },
+    {
+      "id": "ej-u02-04",
+      "unidad": 2,
+      "titulo": "Prisma compuesto con reflexión total y desvío de 90°",
+      "frecuencia": "alta",
+      "tipo_examen": "Final (problema de desarrollo)",
+      "referencias_finales": "Final 2023 (Problema 1)",
+      "por_que_se_toma": "Evalúa en un mismo gráfico la Ley de Snell en la entrada/salida, geometría de ángulos en triángulos y la verificación del ángulo crítico para reflexión total interna.",
+      "enunciado_modelo": "El índice de refracción del prisma de la figura es $n = 1{,}56$ (rodeado de aire, $n_{\\text{aire}} = 1{,}00$). Un rayo monocromático incide y se refracta recorriendo el tramo horizontal $a\\text{–}b$ paralelo a la cara inferior $c\\text{–}d$. Determine si ocurre reflexión total interna en las caras inclinadas y halle el ángulo entre las direcciones inicial y final del rayo en el aire.",
+      "estrategia_pasos": [
+        "Calculá el ángulo crítico vidrio–aire con $\\operatorname{sen}\\theta_c = \\frac{n_{\\text{aire}}}{n}$.",
+        "Usá la geometría de ángulos internos (caras a $60^\\circ, 45^\\circ, 30^\\circ$) y las normales perpendiculares a cada cara para hallar el ángulo de incidencia $\\theta_i$ sobre la cara inclinada a $45^\\circ$.",
+        "Compará $\\theta_i$ con $\\theta_c$: como $\\theta_i = 45^\\circ > \\theta_c$, el rayo se refleja totalmente sin salir por la cara superior.",
+        "Trazá el rayo reflejado en el prisma inferior y aplicá la simetría/Snell en la entrada y salida para obtener la desviación total entre rayo incidente y emergente."
+      ],
+      "resolucion_resumida": "Ángulo crítico: $\\theta_c = \\operatorname{arcsen}\\left(\\frac{1{,}00}{1{,}56}\\right) \\approx 39{,}87^\\circ$.\nSobre la cara inclinada a $45^\\circ$, el rayo horizontal $a\\text{–}b$ incide con $\\theta_i = 45^\\circ > 39{,}87^\\circ$, por lo que sufre reflexión total interna y desciende verticalmente.\nAl atravesar la cara de salida simétrica, el rayo emergente en el aire forma exactamente $90^\\circ$ respecto de la dirección inicial de incidencia.",
+      "errores_tipicos": [
+        "Medir el ángulo de incidencia respecto de la superficie del prisma en lugar de medirlo respecto de la normal a la cara.",
+        "Asumir que hay refracción al aire cuando en realidad $\\theta_i > \\theta_c$."
+      ],
+      "formulas_clave": [
+        "n_1\\operatorname{sen}\\theta_1 = n_2\\operatorname{sen}\\theta_2",
+        "\\operatorname{sen}\\theta_c = \\frac{n_2}{n_1}\\quad (n_1 > n_2)",
+        "\\theta_{\\text{inc}} > \\theta_c \\implies \\text{reflexión total interna}"
+      ],
+      "ids_relacionados": [
+        "u02-prac-03",
+        "u02-prac-09",
+        "u02-teo-01",
+        "u02-teo-15"
+      ],
+      "imagen": "figures/u02_prisma_2023.svg"
+    },
+    {
+      "id": "ej-u02-05",
+      "unidad": 2,
+      "titulo": "Espejo esférico cóncavo: distancia focal, imagen y trazado",
+      "frecuencia": "alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 2, Parciales 1",
+      "por_que_se_toma": "Mide si distinguís correctamente la convención de signos de espejos esféricos frente a la de lentes y sabés relacionar el radio de curvatura $R$ con $f$.",
+      "enunciado_modelo": "Un espejo esférico cóncavo tiene un radio de curvatura $R = 40\\text{ cm}$. Si se coloca un objeto real de altura $y = 3{,}0\\text{ cm}$ a $p = 30\\text{ cm}$ del vértice, determine la distancia focal $f$, la posición $q$ de la imagen, su aumento lateral $m$ y sus características.",
+      "estrategia_pasos": [
+        "Calculá la distancia focal del espejo con $f = \\frac{R}{2}$ (positiva en cóncavos, negativa en convexos).",
+        "Ubicá conceptualmente el objeto respecto de $C = 2f$ y $F$: como $f < p < 2f$, ya sabés de antemano que la imagen será real, invertida y aumentada más allá de $C$.",
+        "Despejá $q$ de $\\frac{1}{p} + \\frac{1}{q} = \\frac{1}{f}$ (en espejos, $q > 0$ implica imagen real delante del espejo).",
+        "Calculá $m = -\\frac{q}{p}$ y confirmá gráficamente trazando los rayos paralelo-foco, foco-paralelo y al vértice."
+      ],
+      "resolucion_resumida": "Para espejo cóncavo: $f = +\\frac{R}{2} = +20\\text{ cm}$.\nEcuación de los espejos: $\\frac{1}{q} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60}\\text{ cm}^{-1} \\implies q = +60\\text{ cm}$ (real, delante del espejo).\nAumento: $m = -\\frac{60}{30} = -2{,}0 \\implies y' = -6{,}0\\text{ cm}$ (imagen real, invertida y duplicada).",
+      "errores_tipicos": [
+        "Usar $f = R$ en lugar de $f = R/2$.",
+        "Confundir el lado de la imagen real: en un espejo, la luz se refleja hacia el mismo lado del objeto ($q > 0$ delante del espejo)."
+      ],
+      "formulas_clave": [
+        "f = \\frac{R}{2}\\quad (R > 0\\text{ cóncavo},\\; R < 0\\text{ convexo})",
+        "\\frac{1}{p} + \\frac{1}{q} = \\frac{1}{f}",
+        "m = -\\frac{q}{p}"
+      ],
+      "ids_relacionados": [
+        "u02-prac-14",
+        "u02-prac-05",
+        "u02-teo-08",
+        "u02-teo-13"
+      ],
+      "imagen": "figures/u02_espejo_concavo_rayos.svg"
+    },
+    {
       "id": "ej-u03-01",
       "unidad": 3,
       "titulo": "Encuentro y persecución MRU + MRUV",
@@ -161,6 +259,231 @@
       "imagen": "figures/u03_tiro_oblicuo_parabola.svg"
     },
     {
+      "id": "ej-u03-03",
+      "unidad": 3,
+      "titulo": "Tiro horizontal desde acantilado sobre una presa",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Final",
+      "referencias_finales": "Final 2023 (Problema 3), Finales 2022–2024",
+      "por_que_se_toma": "Evalúa movimiento compuesto en 2D con dos puntos clave de la trayectoria: una cota intermedia a sortear (la presa) y el impacto final en un nivel inferior.",
+      "enunciado_modelo": "Un peñasco rueda horizontalmente hacia el borde de un acantilado situado a $20\\text{ m}$ por encima de la superficie de un lago. El tope de una presa vertical de concreto está a $100\\text{ m}$ del pie del acantilado y al ras del nivel del agua, y al otro lado hay una llanura situada $25\\text{ m}$ por debajo del tope de la presa ($g = 9{,}8\\text{ m/s}^2$). ¿Cuál debe ser la rapidez mínima $v_0$ al dejar el acantilado para no chocar con la presa y a qué distancia del pie de la presa cae en la llanura?",
+      "estrategia_pasos": [
+        "Colocá el origen en el borde del acantilado ($x_0 = 0, y_0 = 0$, $v_{0y} = 0$, eje $+y$ hacia abajo).",
+        "Usá la caída vertical de $h_1 = 20\\text{ m}$ para hallar el tiempo mínimo $t_1$ en que llega a la línea de la presa.",
+        "Imponé $x(t_1) = 100\\text{ m}$ para despejar la rapidez horizontal mínima $v_{0,\\min} = \\frac{100}{t_1}$.",
+        "Calculá el tiempo total de vuelo $t_{\\text{tot}}$ hasta $h_{\\text{tot}} = 20 + 25 = 45\\text{ m}$, obtené $x_{\\text{tot}} = v_0 t_{\\text{tot}}$ y restale los $100\\text{ m}$ de distancia a la presa."
+      ],
+      "resolucion_resumida": "Para rozar el borde de la presa ($h_1 = 20\\text{ m}$):\n$t_1 = \\sqrt{\\frac{2(20)}{9{,}8}} \\approx 2{,}02\\text{ s} \\implies v_{0,\\min} = \\frac{100}{2{,}020} \\approx 49{,}50\\text{ m/s}$.\nHasta la llanura ($h_{\\text{tot}} = 45\\text{ m}$):\n$t_{\\text{tot}} = \\sqrt{\\frac{2(45)}{9{,}8}} \\approx 3{,}03\\text{ s} \\implies x_{\\text{tot}} = 49{,}497 \\times 3{,}030 = 150{,}0\\text{ m}$.\nDistancia desde el pie de la presa: $d = 150 - 100 = 50{,}0\\text{ m}$.",
+      "errores_tipicos": [
+        "Olvidar sumar los $20\\text{ m}$ del acantilado a los $25\\text{ m}$ de la presa para la caída total ($45\\text{ m}$).",
+        "Responder $x_{\\text{tot}} = 150\\text{ m}$ cuando la pregunta pide la distancia desde la presa ($50\\text{ m}$)."
+      ],
+      "formulas_clave": [
+        "x(t) = v_0\\,t",
+        "\\Delta y = \\frac{1}{2} g t^2\\quad (\\text{tiro horizontal } v_{0y}=0)",
+        "t = \\sqrt{\\frac{2h}{g}}"
+      ],
+      "ids_relacionados": [
+        "u03-prac-01",
+        "u03-prac-08",
+        "u03-teo-14"
+      ],
+      "imagen": "figures/u03_acantilado_presa.svg"
+    },
+    {
+      "id": "ej-u03-04",
+      "unidad": 3,
+      "titulo": "Análisis de gráfico v(t) por tramos (aceleración y área)",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Final 2023 (Problema 2), Parciales 1",
+      "por_que_se_toma": "Mide lectura gráfica directa sin fórmulas memorizadas: distinguir pendiente (aceleración en cada intervalo) de área bajo la curva (desplazamiento total).",
+      "enunciado_modelo": "El gráfico muestra la velocidad $v(t)$ de un móvil en movimiento rectilíneo: acelera uniformemente desde $20\\text{ m/s}$ en $t=0$ hasta $50\\text{ m/s}$ en $t=20\\text{ s}$; mantiene rapidez constante hasta $t=45\\text{ s}$; y frena uniformemente hasta $10\\text{ m/s}$ en $t=50\\text{ s}$. Calcule la aceleración en cada tramo y la distancia total recorrida.",
+      "estrategia_pasos": [
+        "Identificá cada tramo según su pendiente: recta creciente ($a > 0$), horizontal ($a = 0$) y recta decreciente ($a < 0$).",
+        "Calculá la aceleración en cada tramo como la pendiente $a_i = \\frac{\\Delta v_i}{\\Delta t_i}$.",
+        "Descomponé el área bajo la curva $v(t)$ en figuras simples (trapecios y rectángulos) como $A_1$, $A_2$ y $A_3$.",
+        "Sumá las áreas ($v \\ge 0$ en todo el recorrido) para hallar el desplazamiento total $\\Delta x$."
+      ],
+      "resolucion_resumida": "Aceleraciones (pendientes):\n- Tramo I ($0\\text{–}20\\text{ s}$): $a_1 = \\frac{50 - 20}{20} = +1{,}5\\text{ m/s}^2$.\n- Tramo II ($20\\text{–}45\\text{ s}$): $a_2 = 0\\text{ m/s}^2$.\n- Tramo III ($45\\text{–}50\\text{ s}$): $a_3 = \\frac{10 - 50}{5} = -8{,}0\\text{ m/s}^2$.\nÁreas (desplazamiento): $A_1 = \\frac{20+50}{2}\\cdot 20 = 700\\text{ m}$, $A_2 = 50\\cdot 25 = 1250\\text{ m}$, $A_3 = \\frac{50+10}{2}\\cdot 5 = 150\\text{ m}$.\nDistancia total: $d = 700 + 1250 + 150 = 2100\\text{ m}$.",
+      "errores_tipicos": [
+        "Calcular las áreas como triángulos sin base inferior ($\\frac{1}{2} b\\cdot h$), perdiendo el rectángulo de velocidad inicial no nula.",
+        "Omitir el signo negativo de la aceleración en el tramo de frenado."
+      ],
+      "formulas_clave": [
+        "a = \\frac{\\Delta v}{\\Delta t}\\text{ (pendiente de } v(t)\\text{)}",
+        "\\Delta x = \\int v(t)\\,dt = \\text{Área bajo } v(t)",
+        "A_{\\text{trapecio}} = \\frac{v_i + v_f}{2}\\,\\Delta t"
+      ],
+      "ids_relacionados": [
+        "u03-teo-06",
+        "u03-teo-11",
+        "u03-prac-09"
+      ],
+      "imagen": "figures/u03_grafico_vt_tramos.svg"
+    },
+    {
+      "id": "ej-u03-05",
+      "unidad": 3,
+      "titulo": "Movimiento relativo en cruce perpendicular de un río",
+      "frecuencia": "alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 3, Finales regulares",
+      "por_que_se_toma": "Evalúa composición vectorial de velocidades ($\\vec{v}_{B/T} = \\vec{v}_{B/A} + \\vec{v}_{A/T}$) diferenciando el rumbo de la proa de la trayectoria resultante respecto de tierra.",
+      "enunciado_modelo": "Un barco puede navegar a $v_{B/A} = 10\\text{ m/s}$ respecto del agua y debe cruzar en línea recta perpendicular a las orillas un río de ancho $L = 260\\text{ m}$ cuya corriente fluye a $v_{A/T} = 6{,}0\\text{ m/s}$. Calcule el ángulo $\\theta$ aguas arriba al que debe apuntar la proa, la rapidez resultante $v_{B/T}$ respecto de tierra y el tiempo de cruce.",
+      "estrategia_pasos": [
+        "Planteá la suma vectorial $\\vec{v}_{B/T} = \\vec{v}_{B/A} + \\vec{v}_{A/T}$ y dibujá el triángulo rectángulo donde $\\vec{v}_{B/T}$ es perpendicular a las orillas.",
+        "Notá que el vector $\\vec{v}_{B/A}$ es la **hipotenusa** porque debe compensar la corriente $\\vec{v}_{A/T}$.",
+        "Igualá la componente paralela al río a cero: $v_{B/A}\\operatorname{sen}\\theta = v_{A/T}$ para hallar $\\theta$.",
+        "Calculá $v_{B/T} = \\sqrt{v_{B/A}^2 - v_{A/T}^2}$ y luego el tiempo $t = \\frac{L}{v_{B/T}}$."
+      ],
+      "resolucion_resumida": "Para anular la deriva: $\\operatorname{sen}\\theta = \\frac{v_{A/T}}{v_{B/A}} = \\frac{6{,}0}{10} = 0{,}60 \\implies \\theta \\approx 36{,}87^\\circ$ río arriba respecto de la perpendicular.\nRapidez resultante perpendicular: $v_{B/T} = \\sqrt{10^2 - 6^2} = 8{,}0\\text{ m/s}$.\nTiempo de cruce: $t = \\frac{L}{v_{B/T}} = \\frac{260}{8{,}0} = 32{,}5\\text{ s}$.",
+      "errores_tipicos": [
+        "Sumar $\\sqrt{10^2 + 6^2}$ poniendo a $v_{B/T}$ como hipotenusa en lugar de cateto (eso ocurriría si apuntara perpendicular y fuese arrastrado).",
+        "Dividir $L$ por $10\\text{ m/s}$ en lugar de usar la componente efectiva $v_{B/T} = 8{,}0\\text{ m/s}$."
+      ],
+      "formulas_clave": [
+        "\\vec{v}_{B/T} = \\vec{v}_{B/A} + \\vec{v}_{A/T}",
+        "\\operatorname{sen}\\theta = \\frac{v_{A/T}}{v_{B/A}},\\quad v_{B/T} = \\sqrt{v_{B/A}^2 - v_{A/T}^2}",
+        "t = \\frac{L}{v_{B/T}}"
+      ],
+      "ids_relacionados": [
+        "u03-prac-05",
+        "u03-prac-15",
+        "u03-teo-05",
+        "u03-teo-15"
+      ],
+      "imagen": "figures/u03_movimiento_relativo_rio.svg"
+    },
+    {
+      "id": "ej-u03-06",
+      "unidad": 3,
+      "titulo": "Encuentro frontal de dos vehículos (MRU vs MRUV en sentidos opuestos)",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Final 04/07/2022 (Ej. 1), Guía 2024 Unidad 3, Parciales 1",
+      "por_que_se_toma": "Obliga a fijar un eje único con signos coherentes de posición inicial, velocidad y aceleración cuando dos autos viajan en sentido contrario.",
+      "enunciado_modelo": "Dos vehículos separados inicialmente por $d = 200\\text{ m}$ en una ruta recta avanzan uno al encuentro del otro. El auto $A$ (en $x = 0$) circula con MRU a $v_A = +10\\text{ m/s}$ hacia la derecha, mientras que el auto $B$ (en $x = 200\\text{ m}$) parte del reposo hacia la izquierda con aceleración constante de módulo $2{,}0\\text{ m/s}^2$. Halle el instante de encuentro, la posición $x_{\\text{enc}}$ y la velocidad de $B$ en ese momento.",
+      "estrategia_pasos": [
+        "Elegí un único eje $+x$ (por ejemplo hacia la derecha, con origen en la posición inicial de $A$): así $x_{0A} = 0$, $v_A = +10\\text{ m/s}$, $x_{0B} = +200\\text{ m}$ y $a_B = -2{,}0\\text{ m/s}^2$.",
+        "Escribí ambas ecuaciones horarias: $x_A(t) = 10\\,t$ y $x_B(t) = 200 - t^2$.",
+        "Igualá $x_A(t) = x_B(t)$ y resolvé la ecuación cuadrática descartando la raíz negativa.",
+        "Reemplazá $t_{\\text{enc}}$ en $x_A(t)$ y en $v_B(t) = a_B\\,t$."
+      ],
+      "resolucion_resumida": "Ecuaciones horarias: $x_A(t) = 10\\,t$ y $x_B(t) = 200 - \\frac{1}{2}(2{,}0)t^2 = 200 - t^2$.\nEncuentro ($x_A = x_B$): $t^2 + 10\\,t - 200 = 0 \\implies t = \\frac{-10 \\pm \\sqrt{100 + 800}}{2} = 10{,}0\\text{ s}$ (se descarta $t = -20\\text{ s}$).\nPosición: $x_{\\text{enc}} = 10 \\times 10{,}0 = 100\\text{ m}$. Rapidez de $B$: $|v_B| = 2{,}0 \\times 10{,}0 = 20\\text{ m/s}$ hacia la izquierda.",
+      "errores_tipicos": [
+        "Poner $x_B(t) = 200 + t^2$ con signo positivo cuando $B$ acelera en sentido contrario al eje $+x$.",
+        "Usar $t_{\\text{enc}} = d / v_A$ ignorando que $B$ también recorre distancia hacia $A$."
+      ],
+      "formulas_clave": [
+        "x_A(t) = v_A\\,t",
+        "x_B(t) = d - \\frac{1}{2}|a_B|\\,t^2\\quad (\\text{parte del reposo hacia } -x)",
+        "x_A(t_{\\text{enc}}) = x_B(t_{\\text{enc}})"
+      ],
+      "ids_relacionados": [
+        "u03-prac-11",
+        "u03-prac-09",
+        "u03-teo-13"
+      ],
+      "imagen": "figures/u03_encuentro_frontal_autos.svg"
+    },
+    {
+      "id": "ej-u03-07",
+      "unidad": 3,
+      "titulo": "Frenado de emergencia con tiempo de reacción (MRU + MRUV)",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 3, Parciales 1",
+      "por_que_se_toma": "Combina dos etapas secuenciales de un mismo vehículo (MRU durante la reacción del conductor y MRUV de desaceleración hasta detenerse) junto con conversión de $\\text{km/h}$ a $\\text{m/s}$.",
+      "enunciado_modelo": "Un automóvil viaja a $90\\text{ km/h}$ cuando el conductor divisa un obstáculo a $D = 70\\text{ m}$ adelante. Su tiempo de reacción es $t_r = 0{,}60\\text{ s}$ antes de pisar el freno, logrando luego una desaceleración constante de módulo $6{,}25\\text{ m/s}^2$. Determine la distancia recorrida durante la reacción, la distancia de frenado y si alcanza a detenerse antes del obstáculo.",
+      "estrategia_pasos": [
+        "Convertí la rapidez inicial al SI: $v_0 = \\frac{90}{3{,}6} = 25\\text{ m/s}$.",
+        "Tramo 1 (reacción, MRU con $a = 0$): calculá $d_r = v_0\\,t_r$.",
+        "Tramo 2 (frenado, MRUV con $v_f = 0$ y $a = -6{,}25\\text{ m/s}^2$): usá $v_f^2 = v_0^2 + 2 a\\,d_f$ para despejar $d_f = \\frac{v_0^2}{2|a|}$.",
+        "Sumá $d_{\\text{tot}} = d_r + d_f$ y compará con la distancia disponible $D = 70\\text{ m}$."
+      ],
+      "resolucion_resumida": "Rapidez inicial: $v_0 = 90 / 3{,}6 = 25{,}0\\text{ m/s}$.\nDurante la reacción (MRU): $d_r = 25{,}0 \\times 0{,}60 = 15{,}0\\text{ m}$.\nDurante el frenado (MRUV): $d_f = \\frac{25{,}0^2}{2 \\times 6{,}25} = \\frac{625}{12{,}5} = 50{,}0\\text{ m}$ (en $t_f = \\frac{25{,}0}{6{,}25} = 4{,}0\\text{ s}$).\nDistancia total de detención: $d_{\\text{tot}} = 15{,}0 + 50{,}0 = 65{,}0\\text{ m} < 70\\text{ m}$ (frena $5{,}0\\text{ m}$ antes del obstáculo, sin chocar).",
+      "errores_tipicos": [
+        "Olvidar la distancia recorrida durante el tiempo de reacción ($15\\text{ m}$) y responder solo $50\\text{ m}$.",
+        "Mezclar $\\text{km/h}$ con $\\text{m/s}^2$ sin dividir por $3{,}6$."
+      ],
+      "formulas_clave": [
+        "d_r = v_0\\,t_r\\quad (\\text{etapa MRU})",
+        "d_f = \\frac{v_0^2}{2|a|}\\quad (\\text{etapa MRUV hasta } v_f = 0)",
+        "d_{\\text{tot}} = d_r + d_f"
+      ],
+      "ids_relacionados": [
+        "u03-prac-09",
+        "u03-teo-13",
+        "u03-teo-06"
+      ],
+      "imagen": "figures/u03_frenado_reaccion_auto.svg"
+    },
+    {
+      "id": "ej-u03-08",
+      "unidad": 3,
+      "titulo": "Persecución con partida diferida (desfasaje temporal Δt)",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Finales regulares UTN-FRC, Guía 2024 Unidad 3",
+      "por_que_se_toma": "Evalúa el manejo correcto del parámetro temporal $(t - \\Delta t)$ cuando un vehículo parte más tarde y obliga a interpretar físicamente las dos raíces positivas de la cuadrática.",
+      "enunciado_modelo": "Un camión pasa por un peaje ($x = 0$) en $t = 0$ con velocidad constante de $72\\text{ km/h}$ ($20\\text{ m/s}$). Un automóvil que estaba detenido en el peaje arranca $\\Delta t = 5{,}0\\text{ s}$ después desde el reposo con aceleración constante $a_2 = 2{,}5\\text{ m/s}^2$ en el mismo sentido. ¿En qué instante $t$ (medido desde el paso del camión) y a qué distancia del peaje lo alcanza?",
+      "estrategia_pasos": [
+        "Expresá ambas posiciones con el **mismo reloj** $t$ (origen $t = 0$ cuando pasa el camión): $x_1(t) = 20\\,t$.",
+        "Para el automóvil que arranca en $t_0 = 5{,}0\\text{ s}$, reemplazá el tiempo transcurrido por $(t - 5{,}0)$: $x_2(t) = \\frac{1}{2}a_2(t - 5{,}0)^2$, válida para $t \\ge 5{,}0\\text{ s}$.",
+        "Igualá $x_1(t) = x_2(t)$ y ordená la cuadrática $t^2 - 26\\,t + 25 = 0$.",
+        "Notá que aparecen **dos raíces positivas** ($t = 1{,}0\\text{ s}$ y $t = 25\\text{ s}$): debés descartar $t = 1{,}0\\text{ s}$ porque es anterior al arranque del auto ($t < 5{,}0\\text{ s}$)."
+      ],
+      "resolucion_resumida": "Ecuaciones horarias: $x_1(t) = 20\\,t$ y $x_2(t) = 1{,}25\\,(t - 5{,}0)^2$ ($t \\ge 5{,}0\\text{ s}$).\nIgualando: $20\\,t = 1{,}25\\,(t^2 - 10\\,t + 25) \\implies t^2 - 26\\,t + 25 = 0 \\implies (t - 25)(t - 1) = 0$.\nSe descarta $t = 1{,}0\\text{ s} < 5{,}0\\text{ s}$; el alcance ocurre en $t = 25{,}0\\text{ s}$ (a los $20{,}0\\text{ s}$ de haber arrancado el auto).\nDistancia desde el peaje: $x_{\\text{enc}} = 20 \\times 25{,}0 = 500\\text{ m}$ (rapidez del auto: $v_2 = 2{,}5 \\times 20 = 50\\text{ m/s}$).",
+      "errores_tipicos": [
+        "Escribir $\\frac{1}{2}a_2(t + 5)^2$ o usar $t$ sin restar $\\Delta t$.",
+        "Aceptar la raíz espuria $t = 1{,}0\\text{ s}$ sin verificar que $t \\ge \\Delta t$."
+      ],
+      "formulas_clave": [
+        "x_1(t) = v_1\\,t",
+        "x_2(t) = \\frac{1}{2}a_2(t - \\Delta t)^2\\quad (t \\ge \\Delta t)",
+        "\\text{Requisito físico: } t_{\\text{enc}} \\ge \\Delta t"
+      ],
+      "ids_relacionados": [
+        "u03-prac-09",
+        "u03-prac-11",
+        "u03-teo-13"
+      ],
+      "imagen": "figures/u03_partida_diferida_autos.svg"
+    },
+    {
+      "id": "ej-u03-09",
+      "unidad": 3,
+      "titulo": "Distancia mínima de frenado para evitar colisión por alcance",
+      "frecuencia": "alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 3, Parciales 1",
+      "por_que_se_toma": "Pone a prueba la comprensión cinemática de velocidad relativa: para no chocar a un vehículo delantero en movimiento, no hace falta frenar a cero, sino igualar su velocidad antes de alcanzarlo.",
+      "enunciado_modelo": "Un automóvil circula por una autopista a $v_{0A} = 108\\text{ km/h}$ ($30\\text{ m/s}$) detrás de un camión que marcha en el mismo sentido con velocidad constante $v_B = 54\\text{ km/h}$ ($15\\text{ m/s}$). Si el auto aplica los frenos logrando una desaceleración constante de $a_A = -3{,}0\\text{ m/s}^2$, ¿cuál es la separación mínima $d_{\\min}$ que debía existir al iniciar la frenada para evitar el choque?",
+      "estrategia_pasos": [
+        "Pasá ambas rapideces a $\\text{m/s}$ ($v_{0A} = 30\\text{ m/s}$, $v_B = 15\\text{ m/s}$).",
+        "Identificá la condición límite de no colisión: mientras $v_A > v_B$ se acercan; la distancia deja de achicarse exactamente en el instante $t^*$ en que $v_A(t^*) = v_B$.",
+        "Calculá $t^*$ con $v_{0A} + a_A\\,t^* = v_B$.",
+        "Calculá $\\Delta x_A(t^*)$ y $\\Delta x_B(t^*)$; la separación mínima inicial es $d_{\\min} = \\Delta x_A(t^*) - \\Delta x_B(t^*)$."
+      ],
+      "resolucion_resumida": "Instante crítico ($v_A = v_B$): $30 - 3{,}0\\,t^* = 15 \\implies t^* = \\frac{15}{3{,}0} = 5{,}0\\text{ s}$.\nDesplazamientos hasta $t^* = 5{,}0\\text{ s}$:\n- Auto $A$: $\\Delta x_A = 30(5{,}0) - \\frac{1}{2}(3{,}0)(5{,}0)^2 = 150 - 37{,}5 = 112{,}5\\text{ m}$.\n- Camión $B$: $\\Delta x_B = 15(5{,}0) = 75{,}0\\text{ m}$.\nSeparación mínima: $d_{\\min} = 112{,}5 - 75{,}0 = 37{,}5\\text{ m}$ (equivale a $\\frac{(v_{0A}-v_B)^2}{2|a_A|}$).",
+      "errores_tipicos": [
+        "Frenar al auto hasta $v_A = 0$ (exigiría $150\\text{ m}$ de frenado en lugar de igualar los $15\\text{ m/s}$ del camión).",
+        "Olvidar restar la distancia $\\Delta x_B$ que sigue avanzando el camión mientras el auto frena."
+      ],
+      "formulas_clave": [
+        "v_A(t^*) = v_B \\implies t^* = \\frac{v_{0A} - v_B}{|a_A|}",
+        "d_{\\min} = \\Delta x_A(t^*) - \\Delta x_B(t^*)",
+        "d_{\\min} = \\frac{(v_{0A} - v_B)^2}{2|a_A|}"
+      ],
+      "ids_relacionados": [
+        "u03-prac-09",
+        "u03-teo-05",
+        "u03-teo-13"
+      ],
+      "imagen": "figures/u03_alcance_frenado_autos.svg"
+    },
+    {
       "id": "ej-u04-01",
       "unidad": 4,
       "titulo": "Plano inclinado con rozamiento y cuerpos vinculados",
@@ -191,6 +514,103 @@
         "u04-prac-15"
       ],
       "imagen": "figures/u04_plano_inclinado_dcl.svg"
+    },
+    {
+      "id": "ej-u04-02",
+      "unidad": 4,
+      "titulo": "Máquina de Atwood (dos masas ligadas por polea ideal)",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Final 04/07/2022 (Ej. 2), Guía 2024 Unidad 4",
+      "por_que_se_toma": "Es el ejercicio prototipo de dinámica con vínculos: exige aislar dos cuerpos, elegir ejes consistentes con el sentido de aceleración y no asumir que $T = mg$.",
+      "enunciado_modelo": "En una máquina de Atwood ideal sin rozamiento ni masa en la polea cuelgan una carga de ladrillos $m_1 = 30{,}0\\text{ kg}$ y un contrapeso $m_2 = 56{,}0\\text{ kg}$ ($g = 9{,}8\\text{ m/s}^2$). Al liberar el sistema desde el reposo, calcule el módulo de la aceleración $a$ y la tensión $T$ en la cuerda.",
+      "estrategia_pasos": [
+        "Identificá el sentido del movimiento: como $m_2 > m_1$, $m_2$ baja y $m_1$ sube con la misma magnitud de aceleración $a$.",
+        "Dibujá el DCL de cada bloque por separado (no mezcles fuerzas sobre cuerpos distintos).",
+        "Planteá la 2.ª Ley de Newton en el eje del movimiento para cada masa: $T - m_1 g = m_1 a$ y $m_2 g - T = m_2 a$.",
+        "Sumá miembro a miembro para eliminar $T$ y despejar $a$, luego sustituí en cualquiera de las dos para hallar $T$ (siempre $m_1 g < T < m_2 g$)."
+      ],
+      "resolucion_resumida": "Sumando ambas ecuaciones: $(m_2 - m_1)g = (m_1 + m_2)a$.\n$a = \\frac{56{,}0 - 30{,}0}{56{,}0 + 30{,}0} \\cdot 9{,}8 = \\frac{26}{86}\\cdot 9{,}8 \\approx 2{,}96\\text{ m/s}^2$.\nTensión: $T = m_1(g + a) = 30{,}0\\,(9{,}8 + 2{,}9628) \\approx 382{,}88\\text{ N}$.",
+      "errores_tipicos": [
+        "Escribir $T = m_1 g$ o $T = m_2 g$ como si el sistema estuviera en equilibrio.",
+        "Usar signos de $a$ opuestos respecto de la cuerda, restando aceleraciones en lugar de sumar las masas totales."
+      ],
+      "formulas_clave": [
+        "a = \\frac{m_2 - m_1}{m_1 + m_2}\\,g",
+        "T = \\frac{2 m_1 m_2}{m_1 + m_2}\\,g",
+        "m_1 g < T < m_2 g"
+      ],
+      "ids_relacionados": [
+        "u04-prac-01",
+        "u04-prac-08",
+        "u04-teo-01"
+      ],
+      "imagen": "figures/u04_maquina_atwood.svg"
+    },
+    {
+      "id": "ej-u04-03",
+      "unidad": 4,
+      "titulo": "Carrito en mesa horizontal lisa ligado a masa colgante",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Final 2023 (Problema 4), Parciales 1",
+      "por_que_se_toma": "Evalúa cómo una sola fuerza motriz ($m_B g$) debe acelerar la inercia conjunta ($m_A + m_B$) aunque el bloque $A$ no tenga componente de peso en dirección del movimiento.",
+      "enunciado_modelo": "Un carrito de masa $m_A = 6{,}0\\text{ kg}$ apoyado sobre una mesa horizontal sin rozamiento está unido mediante un hilo inextensible que pasa por una polea ideal a una masa colgante $m_B = 4{,}0\\text{ kg}$ ($g = 9{,}8\\text{ m/s}^2$). Al soltar el sistema desde el reposo, halle la aceleración $a$ y la tensión $T$ del hilo.",
+      "estrategia_pasos": [
+        "Dibujá el DCL de $A$ sobre la mesa: $N = m_A g$ en vertical y únicamente $T$ en horizontal (si no hay fricción).",
+        "Dibujá el DCL de $B$ colgante: $T$ hacia arriba y $m_B g$ hacia abajo, con $a$ dirigida hacia abajo.",
+        "Escribí $T = m_A a$ y $m_B g - T = m_B a$.",
+        "Despejá $a = \\frac{m_B g}{m_A + m_B}$ y verificá que $T = m_A a < m_B g$."
+      ],
+      "resolucion_resumida": "Sumando las ecuaciones de vínculo ($T = m_A a$ y $m_B g - T = m_B a$):\n$a = \\frac{4{,}0 \\times 9{,}8}{6{,}0 + 4{,}0} = \\frac{39{,}2}{10{,}0} = 3{,}92\\text{ m/s}^2$.\nTensión en el hilo: $T = m_A \\cdot a = 6{,}0 \\times 3{,}92 = 23{,}52\\text{ N}$ (menor que $m_B g = 39{,}2\\text{ N}$).",
+      "errores_tipicos": [
+        "Tomar $T = m_B g = 39{,}2\\text{ N}$, error gravísimo porque entonces $m_B$ no tendría aceleración.",
+        "Dividir $m_B g$ solo por $m_A$ olvidando que $m_B$ también tiene masa e inercia que acelerar."
+      ],
+      "formulas_clave": [
+        "T = m_A a,\\quad m_B g - T = m_B a",
+        "a = \\frac{m_B\\,g}{m_A + m_B}",
+        "T = \\frac{m_A m_B\\,g}{m_A + m_B}"
+      ],
+      "ids_relacionados": [
+        "u04-prac-06",
+        "u04-prac-04",
+        "u04-prac-15"
+      ],
+      "imagen": "figures/u04_mesa_polea_bloques.svg"
+    },
+    {
+      "id": "ej-u04-04",
+      "unidad": 4,
+      "titulo": "Dinámica circular: curva con peralte ideal (sin rozamiento)",
+      "frecuencia": "alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 4, Finales regulares",
+      "por_que_se_toma": "Mide un error conceptual muy frecuente: en una curva peraltada se elige el eje vertical (donde $a_y = 0$) y el eje **horizontal radial** (donde está $\\vec{a}_c$), ¡NO los ejes rotados del plano inclinado!",
+      "enunciado_modelo": "Se diseña el peralte de una curva circular horizontal de radio $R = 80\\text{ m}$ para que un vehículo que circula a $v = 20\\text{ m/s}$ pueda tomarla sin depender de la fuerza de rozamiento lateral ($g = 9{,}8\\text{ m/s}^2$). Calcule el ángulo de peralte $\\theta$.",
+      "estrategia_pasos": [
+        "Ubicá el centro de curvatura $O$ horizontalmente hacia el interior de la curva: la aceleración centrípeta $\\vec{a}_c$ apunta **horizontalmente**, no paralela a la calzada.",
+        "Usá ejes horizontal (radial hacia $O$) y vertical ($+y$ arriba).",
+        "Descomponé la normal $\\vec{N}$: $N\\cos\\theta = mg$ (equilibrio vertical) y $N\\operatorname{sen}\\theta = m\\frac{v^2}{R}$ (fuerza centrípeta).",
+        "Dividí ambas ecuaciones miembro a miembro para eliminar $m$ y $N$: $\\tan\\theta = \\frac{v^2}{Rg}$."
+      ],
+      "resolucion_resumida": "De $\\sum F_y = 0 \\implies N\\cos\\theta = mg$ y de $\\sum F_r = m a_c \\implies N\\operatorname{sen}\\theta = m\\frac{v^2}{R}$.\nDividiendo: $\\tan\\theta = \\frac{v^2}{R g} = \\frac{20^2}{80 \\times 9{,}8} = \\frac{400}{784} \\approx 0{,}5102$.\nLuego $\\theta = \\arctan(0{,}5102) \\approx 27{,}03^\\circ$ (independiente de la masa del vehículo).",
+      "errores_tipicos": [
+        "Descomponer $mg$ sobre el eje paralelo al plano como si el auto deslizara por una rampa recta (olvidando que $a_c$ es horizontal).",
+        "Creer que $N = mg\\cos\\theta$: aquí $N = \\frac{mg}{\\cos\\theta} > mg$."
+      ],
+      "formulas_clave": [
+        "N\\cos\\theta = mg",
+        "N\\operatorname{sen}\\theta = m\\frac{v^2}{R}",
+        "\\tan\\theta = \\frac{v^2}{R g}"
+      ],
+      "ids_relacionados": [
+        "u04-prac-14",
+        "u04-prac-13",
+        "u04-teo-07",
+        "u04-teo-13"
+      ],
+      "imagen": "figures/u04_curva_peralte.svg"
     },
     {
       "id": "ej-u05-01",
@@ -256,6 +676,104 @@
       "imagen": "figures/u05_curva_energia_potencial.svg"
     },
     {
+      "id": "ej-u05-03",
+      "unidad": 5,
+      "titulo": "Resorte horizontal, tramo liso y frenado en superficie rugosa",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Final 04/07/2022 (Ej. 3), Guía 2024 Unidad 5",
+      "por_que_se_toma": "Integra energía potencial elástica, energía cinética máxima en el despegue y trabajo negativo de la fuerza de rozamiento en un tramo plano.",
+      "enunciado_modelo": "Un bloque de masa $m = 0{,}50\\text{ kg}$ se empuja contra un resorte horizontal ideal ($k = 100\\text{ N/m}$) comprimido $\\Delta x = 0{,}20\\text{ m}$. Al soltarlo, recorre un tramo liso y luego entra en una superficie horizontal rugosa donde se detiene tras avanzar $d = 1{,}00\\text{ m}$ ($g = 9{,}8\\text{ m/s}^2$). Calcule la rapidez al soltar el resorte, el trabajo del rozamiento y el coeficiente de rozamiento cinético $\\mu_c$.",
+      "estrategia_pasos": [
+        "Calculá la energía mecánica inicial almacenada en el resorte: $E_1 = \\frac{1}{2}k(\\Delta x)^2$.",
+        "En el tramo liso toda esa energía pasa a cinética: $\\frac{1}{2}m v^2 = \\frac{1}{2}k(\\Delta x)^2$, de donde despejás $v$.",
+        "En el tramo rugoso hasta detenerse ($K_f = 0$), el teorema trabajo–energía da $W_{f_r} = \\Delta E_{\\text{mec}} = -E_1$.",
+        "Igualá $|W_{f_r}| = f_r d = \\mu_c m g d$ para despejar $\\mu_c$."
+      ],
+      "resolucion_resumida": "Energía elástica inicial: $U_e = \\frac{1}{2}(100)(0{,}20)^2 = 2{,}00\\text{ J}$.\nRapidez tras soltar el resorte: $v = \\sqrt{\\frac{2(2{,}00)}{0{,}50}} = \\sqrt{8} \\approx 2{,}83\\text{ m/s}$.\nTrabajo del rozamiento: $W_{f_r} = 0 - 2{,}00 = -2{,}00\\text{ J}$.\nComo $W_{f_r} = -\\mu_c m g d$: $\\mu_c = \\frac{2{,}00}{0{,}50 \\times 9{,}8 \\times 1{,}00} \\approx 0{,}41$.",
+      "errores_tipicos": [
+        "Olvidar elevar al cuadrado $\\Delta x$ en $\\frac{1}{2}k\\Delta x^2$.",
+        "Informar $W_{f_r}$ positivo siendo que la fricción cinética se opone al desplazamiento ($W_{f_r} < 0$)."
+      ],
+      "formulas_clave": [
+        "U_e = \\frac{1}{2}k(\\Delta x)^2",
+        "\\frac{1}{2}m v^2 = \\frac{1}{2}k(\\Delta x)^2",
+        "W_{f_r} = -\\mu_c m g d = \\Delta E_{\\text{mec}}"
+      ],
+      "ids_relacionados": [
+        "u05-prac-05",
+        "u05-prac-08",
+        "u05-teo-01",
+        "u05-teo-04"
+      ],
+      "imagen": "figures/u05_resorte_tramo_rugoso.svg"
+    },
+    {
+      "id": "ej-u05-04",
+      "unidad": 5,
+      "titulo": "Rizo circular vertical sin rozamiento (condición de no despegue)",
+      "frecuencia": "alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 5, Parciales 2",
+      "por_que_se_toma": "Combina dinámica circular en el punto más alto ($N + mg = mv^2/R$) con conservación de energía mecánica; el error clásico es pedir $v_{\\text{cima}} = 0$.",
+      "enunciado_modelo": "Una bolita desliza sin rozamiento por el interior de un rizo circular vertical de radio $R = 2{,}5\\text{ m}$ ($g = 9{,}8\\text{ m/s}^2$). Calcule la rapidez mínima en la cima para no despegarse y la rapidez mínima con que debe entrar por la base del rizo.",
+      "estrategia_pasos": [
+        "Hacé el DCL en la cima $B$ ($h = 2R$): tanto el peso $mg$ como la fuerza normal $N$ del riel apuntan verticalmente **hacia abajo** (hacia el centro $O$).",
+        "Planteá la 2.ª Ley radial en $B$: $N + mg = m\\frac{v_B^2}{R}$. La condición límite de contacto es $N \\to 0$, lo que da $v_{B,\\min} = \\sqrt{gR}$.",
+        "Aplicá conservación de la energía mecánica entre la base $A$ ($h = 0$) y la cima $B$ ($h = 2R$).",
+        "Sustituí $v_B^2 = gR$ para despejar $v_{A,\\min} = \\sqrt{5gR}$."
+      ],
+      "resolucion_resumida": "En la cima $B$ ($N = 0$): $mg = m\\frac{v_B^2}{R} \\implies v_{B,\\min} = \\sqrt{9{,}8 \\times 2{,}5} = \\sqrt{24{,}5} \\approx 4{,}95\\text{ m/s}$.\nPor conservación de energía ($A \\to B$):\n$\\frac{1}{2}m v_A^2 = \\frac{1}{2}m v_B^2 + mg(2R) = \\frac{1}{2}mgR + 2mgR = \\frac{5}{2}mgR$.\nLuego $v_{A,\\min} = \\sqrt{5gR} = \\sqrt{122{,}5} \\approx 11{,}07\\text{ m/s}$.",
+      "errores_tipicos": [
+        "Suponer que en la cima $v_B = 0$: si llegara con velocidad nula caería por gravedad mucho antes de completar el círculo.",
+        "Usar $h = R$ en lugar de $h = 2R$ para la altura de la cima respecto de la base."
+      ],
+      "formulas_clave": [
+        "N + mg = m\\frac{v_B^2}{R}\\implies v_{B,\\min} = \\sqrt{gR}",
+        "\\frac{1}{2}m v_A^2 = \\frac{1}{2}m v_B^2 + mg(2R)",
+        "v_{A,\\min} = \\sqrt{5gR}"
+      ],
+      "ids_relacionados": [
+        "u05-prac-13",
+        "u05-teo-03",
+        "u05-teo-13"
+      ],
+      "imagen": "figures/u05_rizo_vertical.svg"
+    },
+    {
+      "id": "ej-u05-05",
+      "unidad": 5,
+      "titulo": "Circuito con desniveles, tramo rugoso C–D y resorte en meseta",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 5, Finales regulares",
+      "por_que_se_toma": "Evalúa el balance global $E_f - E_i = W_{\\text{no cons}}$ en múltiples tramos con alturas distintas, resorte final y disipación localizada sin necesidad de conocer la forma curva de las rampas.",
+      "enunciado_modelo": "Un bloque de masa $m = 4{,}0\\text{ kg}$ parte del reposo en $A$ ($h_A = 3{,}0\\text{ m}$), desciende por una rampa lisa, cruza un tramo horizontal rugoso $C\\text{–}D$ y sube por otra rampa lisa hasta una meseta a $h_D = 1{,}5\\text{ m}$, donde se detiene instantáneamente comprimiendo $\\Delta x = 0{,}30\\text{ m}$ un resorte de constante $k = 1000\\text{ N/m}$ ($g = 9{,}8\\text{ m/s}^2$). Calcule la energía disipada por rozamiento en $C\\text{–}D$.",
+      "estrategia_pasos": [
+        "Fijá el nivel de referencia $h = 0$ en el tramo horizontal $C\\text{–}D$.",
+        "Calculá la energía mecánica inicial en $A$ ($K_A = 0$): $E_i = m g h_A$.",
+        "Calculá la energía mecánica final en la meseta en máxima compresión ($K_f = 0$): $E_f = m g h_D + \\frac{1}{2}k(\\Delta x)^2$.",
+        "Aplicá $W_{f_r} = E_f - E_i$ (negativo) y expresá la energía perdida como $|W_{f_r}|$."
+      ],
+      "resolucion_resumida": "Energía inicial: $E_i = 4{,}0 \\times 9{,}8 \\times 3{,}0 = 117{,}6\\text{ J}$.\nEnergía final en meseta: $E_f = 4{,}0 \\times 9{,}8 \\times 1{,}5 + \\frac{1}{2}(1000)(0{,}30)^2 = 58{,}8 + 45{,}0 = 103{,}8\\text{ J}$.\nTrabajo de fricción: $W_{f_r} = 103{,}8 - 117{,}6 = -13{,}8\\text{ J}$ (se disiparon $13{,}8\\text{ J}$ en $C\\text{–}D$).",
+      "errores_tipicos": [
+        "Olvidar sumar la energía potencial gravitatoria $m g h_D$ en la meseta elevada.",
+        "Intentar calcular velocidades intermedias en $C$ y $D$ cuando el balance directo $E_i \\to E_f$ resuelve el problema en dos renglones."
+      ],
+      "formulas_clave": [
+        "E_{\\text{mec}} = K + U_g + U_e",
+        "W_{\\text{no cons}} = E_f - E_i",
+        "\\Delta E = (mgh_D + \\frac{1}{2}k\\Delta x^2) - mgh_A"
+      ],
+      "ids_relacionados": [
+        "u05-prac-06",
+        "u05-prac-07",
+        "u05-prac-14",
+        "u05-teo-04"
+      ],
+      "imagen": "figures/u05_toboganes_meseta.svg"
+    },
+    {
       "id": "ej-u06-01",
       "unidad": 6,
       "titulo": "Centro de masa de sistema discreto e impulso externo",
@@ -317,6 +835,104 @@
       "imagen": "figures/u06_pendulo_balistico.svg"
     },
     {
+      "id": "ej-u06-03",
+      "unidad": 6,
+      "titulo": "Choque elástico frontal en 1D (conservación de p y K)",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 6, Parciales 2",
+      "por_que_se_toma": "Verifica si el estudiante sabe plantear simultáneamente conservación de cantidad de movimiento y condición elástica ($e = 1$ o $\\Delta K = 0$) con signos vectoriales coherentes.",
+      "enunciado_modelo": "Un disco de masa $m_1 = 1{,}5\\text{ kg}$ desliza sobre hielo sin rozamiento a $v_{1i} = +8{,}0\\text{ m/s}$ y choca elásticamente de frente contra otro disco de masa $m_2 = 4{,}5\\text{ kg}$ inicialmente en reposo. Calcule las velocidades finales $v_{1f}$ y $v_{2f}$ de ambos discos.",
+      "estrategia_pasos": [
+        "Elegí un eje $+x$ en la dirección de incidencia ($v_{1i} = +8{,}0\\text{ m/s}$, $v_{2i} = 0$).",
+        "Planteá conservación de momento lineal: $m_1 v_{1i} = m_1 v_{1f} + m_2 v_{2f}$.",
+        "Para choque elástico ($e = 1$), usá la relación lineal de velocidades relativas $v_{1i} - v_{2i} = v_{2f} - v_{1f}$ (mucho más simple que resolver una cuadrática de $K$).",
+        "Resolvé el sistema $2\\times 2$: como $m_1 < m_2$, verificá que $v_{1f} < 0$ (rebota hacia atrás)."
+      ],
+      "resolucion_resumida": "Con $v_{2i} = 0$ en choque elástico 1D:\n$v_{1f} = \\frac{m_1 - m_2}{m_1 + m_2}\\,v_{1i} = \\frac{1{,}5 - 4{,}5}{1{,}5 + 4{,}5}(+8{,}0) = -4{,}0\\text{ m/s}$ (rebota en sentido opuesto).\n$v_{2f} = \\frac{2 m_1}{m_1 + m_2}\\,v_{1i} = \\frac{3{,}0}{6{,}0}(+8{,}0) = +4{,}0\\text{ m/s}$.\nVerificación: $K_i = K_f = 48\\text{ J}$ y $e = \\frac{4 - (-4)}{8 - 0} = 1$.",
+      "errores_tipicos": [
+        "Igualar las velocidades finales como si fuese un choque plástico.",
+        "Equivocar el signo de $v_{1f}$ al aplicar la fórmula o al reemplazar en el balance de momentos."
+      ],
+      "formulas_clave": [
+        "m_1 v_{1i} + m_2 v_{2i} = m_1 v_{1f} + m_2 v_{2f}",
+        "e = \\frac{v_{2f} - v_{1f}}{v_{1i} - v_{2i}} = 1\\quad (\\text{elástico})",
+        "v_{1f} = \\frac{m_1 - m_2}{m_1 + m_2}v_{1i},\\quad v_{2f} = \\frac{2m_1}{m_1 + m_2}v_{1i}\\;\\;(v_{2i}=0)"
+      ],
+      "ids_relacionados": [
+        "u06-prac-14",
+        "u06-prac-10",
+        "u06-teo-03",
+        "u06-teo-13"
+      ],
+      "imagen": "figures/u06_choque_elastico_1d.svg"
+    },
+    {
+      "id": "ej-u06-04",
+      "unidad": 6,
+      "titulo": "Choque plástico bidimensional (cruce perpendicular)",
+      "frecuencia": "alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 6, Finales regulares",
+      "por_que_se_toma": "Comprueba que la conservación de $\\vec{p}$ es una ecuación **vectorial** por componentes ($p_x$ y $p_y$ por separado) y no una suma escalar de rapideces.",
+      "enunciado_modelo": "En un cruce horizontal sin fricción, un automóvil de masa $m_1 = 1000\\text{ kg}$ que viaja hacia el Este a $12\\text{ m/s}$ choca y queda unido a una camioneta de masa $m_2 = 1500\\text{ kg}$ que viajaba hacia el Norte a $6{,}0\\text{ m/s}$. Determine el módulo y la dirección de la velocidad conjunta inmediatamente después del impacto.",
+      "estrategia_pasos": [
+        "Fijá $+x$ hacia el Este y $+y$ hacia el Norte; identificá las componentes iniciales $p_{xi} = m_1 v_1$ y $p_{yi} = m_2 v_2$.",
+        "Conservá por separado ambos ejes: $(m_1 + m_2)V_{fx} = p_{xi}$ y $(m_1 + m_2)V_{fy} = p_{yi}$.",
+        "Obtené el módulo del momento total $p_f = \\sqrt{p_{xi}^2 + p_{yi}^2}$ y luego $V_f = \\frac{p_f}{m_1 + m_2}$.",
+        "Calculá el ángulo al Noreste con $\\tan\\theta = \\frac{p_{yi}}{p_{xi}}$."
+      ],
+      "resolucion_resumida": "Componentes iniciales: $p_x = 1000\\times 12 = 12\\,000\\text{ kg}\\cdot\\text{m/s}$; $p_y = 1500\\times 6{,}0 = 9000\\text{ kg}\\cdot\\text{m/s}$.\nMódulo: $p_f = \\sqrt{12000^2 + 9000^2} = 15\\,000\\text{ kg}\\cdot\\text{m/s}$.\nRapidez final: $V_f = \\frac{15\\,000}{1000 + 1500} = 6{,}0\\text{ m/s}$.\nDirección: $\\theta = \\arctan\\left(\\frac{9000}{12000}\\right) \\approx 36{,}87^\\circ$ al Norte del Este.",
+      "errores_tipicos": [
+        "Sumar escalarmente $m_1 v_1 + m_2 v_2$ sin usar Pitágoras para componentes ortogonales.",
+        "Calcular $\\tan\\theta = v_2/v_1$ olvidando ponderar cada velocidad por su masa ($m_2 v_2 / m_1 v_1$)."
+      ],
+      "formulas_clave": [
+        "\\vec{p}_f = \\vec{p}_1 + \\vec{p}_2",
+        "V_f = \\frac{\\sqrt{(m_1 v_1)^2 + (m_2 v_2)^2}}{m_1 + m_2}",
+        "\\tan\\theta = \\frac{m_2 v_2}{m_1 v_1}"
+      ],
+      "ids_relacionados": [
+        "u06-prac-16",
+        "u06-prac-06",
+        "u06-teo-02"
+      ],
+      "imagen": "figures/u06_choque_2d.svg"
+    },
+    {
+      "id": "ej-u06-05",
+      "unidad": 6,
+      "titulo": "Teorema impulso–cantidad de movimiento y fuerza media en rebote",
+      "frecuencia": "alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 6, Parciales 2",
+      "por_que_se_toma": "Evalúa el carácter vectorial del impulso $\\vec{J} = \\Delta\\vec{p}$ en un rebote: restar módulos en lugar de sumar cuando cambia el sentido es el error típico.",
+      "enunciado_modelo": "Una pelota de masa $m = 0{,}25\\text{ kg}$ impacta perpendicularmente contra un frontón vertical a $20\\text{ m/s}$ y rebota en sentido contrario a $16\\text{ m/s}$. Si el contacto dura $\\Delta t = 0{,}015\\text{ s}$, determine el módulo del impulso recibido y el módulo de la fuerza media ejercida por la pared.",
+      "estrategia_pasos": [
+        "Definí un eje $+x$ claro (por ejemplo hacia la pared): entonces $v_i = +20\\text{ m/s}$ y $v_f = -16\\text{ m/s}$.",
+        "Calculá la variación de cantidad de movimiento respetando signos: $\\Delta p = m(v_f - v_i)$.",
+        "Relacioná con el impulso gráfico $J = F_{\\text{med}}\\,\\Delta t = \\Delta p$.",
+        "Despejá $F_{\\text{med}} = \\frac{\\Delta p}{\\Delta t}$ (su signo negativo indica que apunta alejándose de la pared)."
+      ],
+      "resolucion_resumida": "Tomando $+x$ hacia la pared: $v_i = +20\\text{ m/s}$ y $v_f = -16\\text{ m/s}$.\nImpulso: $J = \\Delta p = 0{,}25(-16 - 20) = -9{,}0\\text{ N}\\cdot\\text{s}$ ($|J| = 9{,}0\\text{ N}\\cdot\\text{s}$).\nFuerza media: $|F_{\\text{med}}| = \\frac{9{,}0}{0{,}015} = 600\\text{ N}$ (hacia afuera de la pared).",
+      "errores_tipicos": [
+        "Hacer $\\Delta v = 16 - 20 = -4\\text{ m/s}$ sin invertir el signo tras el rebote, subestimando 9 veces la fuerza.",
+        "Usar gramos sin pasar a kilogramos cuando se trabaja con Newtons y segundos."
+      ],
+      "formulas_clave": [
+        "\\vec{J} = \\int_{t_i}^{t_f} \\vec{F}(t)\\,dt = \\vec{F}_{\\text{med}}\\,\\Delta t = \\Delta\\vec{p}",
+        "|\\Delta p| = m\\,(|v_f| + |v_i|)\\quad (\\text{rebote frontal})",
+        "|F_{\\text{med}}| = \\frac{|J|}{\\Delta t}"
+      ],
+      "ids_relacionados": [
+        "u06-prac-12",
+        "u06-teo-04",
+        "u06-teo-10",
+        "u06-teo-14"
+      ],
+      "imagen": "figures/u06_impulso_rebote.svg"
+    },
+    {
       "id": "ej-u07-01",
       "unidad": 7,
       "titulo": "Rodadura sin deslizamiento, CIR y transmisión por correa",
@@ -347,6 +963,104 @@
         "u07-prac-11"
       ],
       "imagen": "figures/u07_rodadura_cir_velocidades.svg"
+    },
+    {
+      "id": "ej-u07-02",
+      "unidad": 7,
+      "titulo": "Carrete desenrollando hilo con pesa (MCUV y aceleración en el borde)",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 7, Finales regulares",
+      "por_que_se_toma": "Vincula cinemática angular (vueltas en radianes, $\\alpha$, $\\omega$) con cinemática lineal de la pesa colgante y exige distinguir $a_c = \\omega^2 r$ de $a_t = \\alpha r$.",
+      "enunciado_modelo": "Una pesa cuelga de un hilo arrollado en un carrete cilíndrico de radio $r = 0{,}025\\text{ m}$. Al soltarla desde el reposo, desciende durante $t = 9{,}8\\text{ s}$ haciendo girar al carrete exactamente $12$ vueltas con aceleración angular constante sin que el hilo patine. Calcule $\\alpha$, $\\omega(t)$ y la aceleración centrípeta $a_c$ de un punto del borde al final de los $9{,}8\\text{ s}$.",
+      "estrategia_pasos": [
+        "Convertí las revoluciones a radianes: $\\Delta\\theta = 2\\pi N$ ($12\\text{ vueltas} = 24\\pi\\text{ rad}$).",
+        "Usá la ecuación horaria del MCUV desde el reposo ($\\omega_0 = 0$): $\\Delta\\theta = \\frac{1}{2}\\alpha t^2 \\implies \\alpha = \\frac{2\\Delta\\theta}{t^2}$.",
+        "Calculá la velocidad angular final $\\omega = \\alpha t$.",
+        "Obtené la aceleración centrípeta $a_c = \\omega^2 r$ (y si te piden aceleración tangencial o lineal de la pesa, $a_t = \\alpha r$)."
+      ],
+      "resolucion_resumida": "Ángulo girado: $\\Delta\\theta = 12 \\times 2\\pi = 24\\pi \\approx 75{,}40\\text{ rad}$.\n$\\alpha = \\frac{2\\Delta\\theta}{t^2} = \\frac{48\\pi}{9{,}8^2} \\approx 1{,}57\\text{ rad/s}^2$.\nVelocidad angular final: $\\omega = \\alpha t = \\frac{48\\pi}{9{,}8} \\approx 15{,}39\\text{ rad/s}$.\nAceleración centrípeta en el borde: $a_c = \\omega^2 r = (15{,}39)^2 \\times 0{,}025 \\approx 5{,}92\\text{ m/s}^2$ (mientras $a_t = \\alpha r \\approx 0{,}039\\text{ m/s}^2$).",
+      "errores_tipicos": [
+        "Usar directamente el número de vueltas ($12$) en lugar de pasarlo a radianes ($24\\pi$).",
+        "Confundir aceleración centrípeta ($a_c = \\omega^2 r$) con aceleración tangencial ($a_t = \\alpha r$)."
+      ],
+      "formulas_clave": [
+        "\\Delta\\theta = 2\\pi N = \\omega_0 t + \\frac{1}{2}\\alpha t^2",
+        "\\omega = \\omega_0 + \\alpha t",
+        "a_c = \\omega^2 r,\\quad a_t = \\alpha r,\\quad h = \\Delta\\theta\\cdot r"
+      ],
+      "ids_relacionados": [
+        "u07-prac-02",
+        "u07-prac-07",
+        "u03-prac-04",
+        "u07-teo-02"
+      ],
+      "imagen": "figures/u07_carrete_pesa.svg"
+    },
+    {
+      "id": "ej-u07-03",
+      "unidad": 7,
+      "titulo": "Transmisión por poleas acopladas mediante correa inextensible",
+      "frecuencia": "alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 7, Parciales 2",
+      "por_que_se_toma": "Evalúa la condición cinemática fundamental de transmisiones por correa o engranajes: igualdad de rapidez tangencial periférica ($\\omega_1 R_1 = \\omega_2 R_2$), no de velocidades angulares.",
+      "enunciado_modelo": "Dos poleas de radios $R_1 = 0{,}10\\text{ m}$ y $R_2 = 0{,}25\\text{ m}$ están vinculadas mediante una correa inextensible que no desliza. Si la polea menor gira a $\\omega_1 = 120\\text{ rad/s}$, calcule la rapidez lineal de la correa y la velocidad angular $\\omega_2$ de la polea mayor.",
+      "estrategia_pasos": [
+        "Identificá el vínculo físico: cada punto de la correa tiene la misma rapidez $v$ que los puntos de tangencia en ambas poleas.",
+        "Calculá la rapidez de la correa a partir de la polea conocida: $v = \\omega_1 R_1$.",
+        "Igualá $\\omega_2 R_2 = v$ para despejar $\\omega_2 = \\omega_1 \\frac{R_1}{R_2}$.",
+        "Verificá el sentido físico: la polea más grande gira más lento ($\\omega_2 < \\omega_1$)."
+      ],
+      "resolucion_resumida": "Rapidez tangencial de la correa: $v = \\omega_1 R_1 = 120 \\times 0{,}10 = 12{,}0\\text{ m/s}$.\nComo la correa no patina: $\\omega_2 = \\frac{v}{R_2} = \\frac{12{,}0}{0{,}25} = 48{,}0\\text{ rad/s}$.\n(Análogamente, si hay aceleración angular, $\\alpha_1 R_1 = \\alpha_2 R_2$).",
+      "errores_tipicos": [
+        "Suponer que ambas poleas tienen la misma velocidad angular $\\omega$ (eso solo pasa cuando comparten el mismo eje rígido).",
+        "Invertir la relación de radios dando una $\\omega_2 > \\omega_1$ para la polea más grande."
+      ],
+      "formulas_clave": [
+        "v_{\\text{correa}} = \\omega_1 R_1 = \\omega_2 R_2",
+        "a_t = \\alpha_1 R_1 = \\alpha_2 R_2",
+        "\\frac{\\omega_2}{\\omega_1} = \\frac{R_1}{R_2}"
+      ],
+      "ids_relacionados": [
+        "u07-prac-12",
+        "u07-prac-05",
+        "u07-prac-09"
+      ],
+      "imagen": "figures/u07_poleas_correa.svg"
+    },
+    {
+      "id": "ej-u07-04",
+      "unidad": 7,
+      "titulo": "Aceleración lineal total en el borde de un rotor en MCUV",
+      "frecuencia": "alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 7, Parciales 2",
+      "por_que_se_toma": "Mide si el alumno comprende que la aceleración total de un punto de un sólido en rotación no uniforme es la suma vectorial ortogonal $\\vec{a} = \\vec{a}_t + \\vec{a}_n$.",
+      "enunciado_modelo": "Un disco de radio $R = 0{,}20\\text{ m}$ gira alrededor de su eje central fijo. En cierto instante su velocidad angular es $\\omega = 5{,}0\\text{ rad/s}$ y su aceleración angular es $\\alpha = 12\\text{ rad/s}^2$. Calcule las componentes tangencial y normal de aceleración de un punto en el borde y el módulo de su aceleración lineal total.",
+      "estrategia_pasos": [
+        "Calculá la componente tangencial (paralela al borde): $a_t = \\alpha R$.",
+        "Calculá la componente normal/centrípeta (hacia el eje $O$): $a_n = \\omega^2 R$.",
+        "Como $\\vec{a}_t \\perp \\vec{a}_n$ ($90^\\circ$), aplicá Pitágoras: $|a| = \\sqrt{a_t^2 + a_n^2}$.",
+        "Si piden el ángulo respecto del radio, usá $\\tan\\phi = \\frac{a_t}{a_n}$."
+      ],
+      "resolucion_resumida": "Aceleración tangencial: $a_t = \\alpha R = 12 \\times 0{,}20 = 2{,}4\\text{ m/s}^2$.\nAceleración normal: $a_n = \\omega^2 R = (5{,}0)^2 \\times 0{,}20 = 5{,}0\\text{ m/s}^2$.\nMódulo total: $|a| = \\sqrt{2{,}4^2 + 5{,}0^2} = \\sqrt{30{,}76} \\approx 5{,}55\\text{ m/s}^2$.",
+      "errores_tipicos": [
+        "Sumar escalarmente $a_t + a_n = 7{,}4\\text{ m/s}^2$ olvidando que son vectores perpendiculares.",
+        "Confundir aceleración angular $\\alpha$ ($\\text{rad/s}^2$) con aceleración lineal total $a$ ($\\text{m/s}^2$)."
+      ],
+      "formulas_clave": [
+        "a_t = \\alpha R,\\quad a_n = \\omega^2 R",
+        "\\vec{a} = \\vec{a}_t + \\vec{a}_n \\implies |\\vec{a}| = \\sqrt{a_t^2 + a_n^2}",
+        "\\vec{a}_t \\perp \\vec{a}_n"
+      ],
+      "ids_relacionados": [
+        "u07-prac-15",
+        "u07-prac-03",
+        "u07-prac-10",
+        "u07-teo-12"
+      ],
+      "imagen": "figures/u07_aceleracion_rotor.svg"
     },
     {
       "id": "ej-u08-01",
@@ -412,6 +1126,104 @@
       "imagen": "figures/u08_rodadura_plano_inclinado.svg"
     },
     {
+      "id": "ej-u08-03",
+      "unidad": 8,
+      "titulo": "Polea doble concéntrica con dos masas colgantes",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Final",
+      "referencias_finales": "Finales UTN-FRC (2022–2025), Guía 2024 Unidad 8",
+      "por_que_se_toma": "Es uno de los clásicos más exigentes de dinámica rotacional: cada cuerda tiene tensión distinta ($T_1 \\ne T_2$) y cada masa tiene distinta aceleración lineal ($a_1 = \\alpha R_1 \\ne a_2 = \\alpha R_2$).",
+      "enunciado_modelo": "Una polea escalonada de momento de inercia $I = 1{,}5\\text{ kg}\\cdot\\text{m}^2$ tiene dos radios de enrollamiento: en $R_1 = 50\\text{ cm}$ cuelga $m_1 = 2{,}0\\text{ kg}$ y en $R_2 = 20\\text{ cm}$ cuelga $m_2 = 1{,}5\\text{ kg}$ en sentidos opuestos de giro ($g = 9{,}8\\text{ m/s}^2$). Al soltar desde el reposo, calcule el módulo de la aceleración angular $\\alpha$ y las tensiones $T_1$ y $T_2$.",
+      "estrategia_pasos": [
+        "Convertí los radios a metros ($R_1 = 0{,}50\\text{ m}$, $R_2 = 0{,}20\\text{ m}$) y compará los torques estáticos ($m_1 g R_1$ vs $m_2 g R_2$) para saber hacia qué lado gira.",
+        "Planteá la 2.ª Ley traslacional para cada masa: si gira hacia $m_1$, $m_1$ baja ($m_1 g - T_1 = m_1 a_1$) y $m_2$ sube ($T_2 - m_2 g = m_2 a_2$).",
+        "Escribí los vínculos cinemáticos $a_1 = \\alpha R_1$ y $a_2 = \\alpha R_2$ (¡son distintas!).",
+        "Planteá la dinámica rotacional $\\tau_{\\text{neto}} = T_1 R_1 - T_2 R_2 = I\\alpha$ y sustituí $T_1, T_2$ para despejar $\\alpha$."
+      ],
+      "resolucion_resumida": "Como $m_1 R_1 = 1{,}00 > m_2 R_2 = 0{,}30$, $m_1$ baja y $m_2$ sube.\nSustituyendo $T_1 = m_1(g - \\alpha R_1)$ y $T_2 = m_2(g + \\alpha R_2)$ en $T_1 R_1 - T_2 R_2 = I\\alpha$:\n$\\alpha = \\frac{(m_1 R_1 - m_2 R_2)g}{I + m_1 R_1^2 + m_2 R_2^2} = \\frac{(1{,}00 - 0{,}30)\\cdot 9{,}8}{1{,}5 + 2{,}0(0{,}25) + 1{,}5(0{,}04)} = \\frac{6{,}86}{2{,}06} \\approx 3{,}33\\text{ rad/s}^2$.\nTensiones: $T_1 = 2{,}0(9{,}8 - 3{,}33\\cdot 0{,}50) \\approx 16{,}27\\text{ N}$; $T_2 = 1{,}5(9{,}8 + 3{,}33\\cdot 0{,}20) \\approx 15{,}70\\text{ N}$.",
+      "errores_tipicos": [
+        "Asignar el mismo valor de aceleración lineal $a$ a ambas masas cuando cuelgan de radios distintos.",
+        "Suponer $T_1 = T_2$: si fuesen iguales, no coincidiría el sentido del torque neto con el signo correcto."
+      ],
+      "formulas_clave": [
+        "T_1 R_1 - T_2 R_2 = I\\alpha",
+        "a_1 = \\alpha R_1,\\quad a_2 = \\alpha R_2",
+        "\\alpha = \\frac{(m_1 R_1 - m_2 R_2)g}{I + m_1 R_1^2 + m_2 R_2^2}"
+      ],
+      "ids_relacionados": [
+        "u08-prac-02",
+        "u08-teo-05",
+        "u08-teo-09"
+      ],
+      "imagen": "figures/u08_polea_doble.svg"
+    },
+    {
+      "id": "ej-u08-04",
+      "unidad": 8,
+      "titulo": "Conservación del momento angular en acoplamiento de discos coaxiales",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 8, Parciales 2 y Finales",
+      "por_que_se_toma": "Evalúa conservación de $\\vec{L}$ frente a torques internos de rozamiento y exige comprobar que la energía cinética rotacional **disminuye** aunque $\\vec{L}$ se conserve.",
+      "enunciado_modelo": "Un disco horizontal de momento de inercia $I_1 = 2{,}4\\text{ kg}\\cdot\\text{m}^2$ gira libremente sin rozamiento en el eje a $\\omega_1 = 15\\text{ rad/s}$. Se deja caer coaxialmente sobre él otro disco inicialmente en reposo de momento de inercia $I_2 = 1{,}6\\text{ kg}\\cdot\\text{m}^2$ hasta acoplarse por fricción interna. Calcule la velocidad angular final $\\omega_f$ y la variación de energía cinética $\\Delta K$.",
+      "estrategia_pasos": [
+        "Verificá que no hay torques externos respecto del eje de giro ($\\tau_{\\text{ext}} = 0 \\implies L_i = L_f$); la fricción entre ambos discos es una fuerza interna.",
+        "Planteá $I_1 \\omega_1 + I_2(0) = (I_1 + I_2)\\omega_f$ y despejá $\\omega_f$.",
+        "Calculá por separado $K_i = \\frac{1}{2}I_1\\omega_1^2$ y $K_f = \\frac{1}{2}(I_1 + I_2)\\omega_f^2$.",
+        "Hallá $\\Delta K = K_f - K_i$ (negativo, energía disipada en calor por el deslizamiento hasta igualar velocidades)."
+      ],
+      "resolucion_resumida": "Conservación de momento angular: $2{,}4 \\times 15 = (2{,}4 + 1{,}6)\\omega_f \\implies \\omega_f = \\frac{36}{4{,}0} = 9{,}0\\text{ rad/s}$.\nEnergía inicial: $K_i = \\frac{1}{2}(2{,}4)(15)^2 = 270\\text{ J}$.\nEnergía final: $K_f = \\frac{1}{2}(4{,}0)(9{,}0)^2 = 162\\text{ J}$.\nVariación: $\\Delta K = 162 - 270 = -108\\text{ J}$ (se disipó el $40\\%$).",
+      "errores_tipicos": [
+        "Intentar despejar $\\omega_f$ conservando energía cinética ($\\frac{1}{2}I_1\\omega_1^2 = \\frac{1}{2}(I_1+I_2)\\omega_f^2$): el acoplamiento con fricción es un choque rotacional totalmente inelástico.",
+        "Sumar mal el momento de inercia final o dividir solo por $I_2$."
+      ],
+      "formulas_clave": [
+        "\\tau_{\\text{ext}} = 0 \\implies L_i = L_f",
+        "\\omega_f = \\frac{I_1 \\omega_1}{I_1 + I_2}",
+        "\\Delta K = \\frac{1}{2}(I_1+I_2)\\omega_f^2 - \\frac{1}{2}I_1\\omega_1^2 < 0"
+      ],
+      "ids_relacionados": [
+        "u08-prac-08",
+        "u08-prac-14",
+        "u08-teo-04",
+        "u08-teo-14"
+      ],
+      "imagen": "figures/u08_discos_momento_angular.svg"
+    },
+    {
+      "id": "ej-u08-05",
+      "unidad": 8,
+      "titulo": "Pesa colgante acoplada a volante con momento de inercia",
+      "frecuencia": "alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 8, Finales regulares",
+      "por_que_se_toma": "Conecta cinemática traslacional de la pesa ($h = \\frac{1}{2}at^2$), DCL de la pesa ($T = m(g-a)$) y ecuación rotacional del volante ($TR = I\\alpha$) para determinar experimentalmente $I$.",
+      "enunciado_modelo": "Una pesa de peso $P = 98\\text{ N}$ ($g = 9{,}8\\text{ m/s}^2$) cuelga de una cuerda ligera enrollada en el eje de radio $R = 10\\text{ cm}$ de un volante libre de fricción. Al soltarla desde el reposo, desciende $h = 1{,}8\\text{ m}$ en $t = 6{,}0\\text{ s}$. Calcule el momento de inercia $I$ del volante respecto de su eje.",
+      "estrategia_pasos": [
+        "Obtené la masa de la pesa $m = P/g$ y pasá el radio a metros ($R = 0{,}10\\text{ m}$).",
+        "Usá la cinemática de descenso desde el reposo ($h = \\frac{1}{2}at^2$) para despejar $a$, y el vínculo $\\alpha = a/R$.",
+        "Del DCL de la pesa: $mg - T = ma \\implies T = m(g - a)$.",
+        "Del torque sobre el volante: $T R = I \\alpha \\implies I = \\frac{T R}{\\alpha}$."
+      ],
+      "resolucion_resumida": "Masa: $m = 98/9{,}8 = 10{,}0\\text{ kg}$.\nAceleración lineal y angular: $a = \\frac{2h}{t^2} = \\frac{2(1{,}8)}{6{,}0^2} = 0{,}10\\text{ m/s}^2$; $\\alpha = \\frac{0{,}10}{0{,}10} = 1{,}0\\text{ rad/s}^2$.\nTensión: $T = 10{,}0(9{,}8 - 0{,}10) = 97{,}0\\text{ N}$.\nMomento de inercia: $I = \\frac{T R}{\\alpha} = \\frac{97{,}0 \\times 0{,}10}{1{,}0} = 9{,}7\\text{ kg}\\cdot\\text{m}^2$.",
+      "errores_tipicos": [
+        "Usar $T = P = 98\\text{ N}$ sin restar $ma$, o confundir el peso $98\\text{ N}$ con la masa en $\\text{kg}$.",
+        "Olvidar convertir $R = 10\\text{ cm}$ a $0{,}10\\text{ m}$."
+      ],
+      "formulas_clave": [
+        "h = \\frac{1}{2}a t^2,\\quad \\alpha = \\frac{a}{R}",
+        "T = m(g - a)",
+        "T R = I\\alpha \\implies I = m R^2\\left(\\frac{g}{a} - 1\\right)"
+      ],
+      "ids_relacionados": [
+        "u08-prac-06",
+        "u08-prac-01",
+        "u08-prac-09",
+        "u08-teo-05"
+      ],
+      "imagen": "figures/u08_polea_masiva_pesa.svg"
+    },
+    {
       "id": "ej-u09-01",
       "unidad": 9,
       "titulo": "Escalera apoyada contra pared lisa (reacciones y rozamiento límite)",
@@ -471,6 +1283,103 @@
         "u09-prac-13"
       ],
       "imagen": "figures/u09_barra_articulada_cable.svg"
+    },
+    {
+      "id": "ej-u09-03",
+      "unidad": 9,
+      "titulo": "Varilla inclinada articulada con cuerda límite y carga móvil",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Final",
+      "referencias_finales": "Finales UTN-FRC, Guía 2024 Unidad 9",
+      "por_que_se_toma": "Exige precisión trigonométrica para distinguir el ángulo respecto de la vertical ($53^\\circ$), el ángulo respecto de la horizontal ($37^\\circ$) y el ángulo entre la cuerda y la varilla ($74^\\circ$) al tomar momentos en la articulación.",
+      "enunciado_modelo": "Una varilla uniforme $AB$ de longitud $L = 5{,}0\\text{ m}$ y peso $50\\text{ N}$ pivota en una pared vertical en $A$ (formando $53^\\circ$ con la pared, es decir $37^\\circ$ sobre la horizontal) y se sostiene en $B$ mediante una cuerda que forma $37^\\circ$ sobre la horizontal ($74^\\circ$ con la varilla). Si la cuerda soporta como máximo $T_{\\max} = 50\\text{ N}$, ¿a qué distancia máxima $x$ medida desde $A$ a lo largo de la varilla se puede colgar una carga de $100\\text{ N}$?",
+      "estrategia_pasos": [
+        "Elegí la articulación $A$ como centro de momentos para eliminar inmediatamente las reacciones desconocidas $R_{Ax}$ y $R_{Ay}$.",
+        "Identificá los brazos de palanca horizontales para las fuerzas verticales: peso propio $50\\text{ N}$ en $\\frac{L}{2}\\cos 37^\\circ$ y carga $100\\text{ N}$ en $x\\cos 37^\\circ$.",
+        "Para la tensión $\\vec{T}$ en $B$, usá directamente el ángulo entre la cuerda y la varilla ($\\phi = 37^\\circ + 37^\\circ = 74^\\circ$): $\\tau_T = +T\\,L\\operatorname{sen}74^\\circ$.",
+        "Imponé $\\sum\\tau_A = 0$ con $T = T_{\\max} = 50\\text{ N}$ y despejá $x_{\\max}$."
+      ],
+      "resolucion_resumida": "Equilibrio rotacional respecto de $A$ ($\\sum\\tau_A = 0$, con $T = 50\\text{ N}$):\n$50 \\times 5{,}0\\,\\operatorname{sen}74^\\circ = 50\\times 2{,}5\\,\\cos 37^\\circ + 100\\,x\\,\\cos 37^\\circ$.\nNuméricamente: $240{,}32 = 99{,}83 + 79{,}86\\,x \\implies x_{\\max} = \\frac{140{,}49}{79{,}86} \\approx 1{,}76\\text{ m}$ desde $A$.",
+      "errores_tipicos": [
+        "Usar $\\operatorname{sen}37^\\circ$ en lugar de $\\operatorname{sen}74^\\circ$ para el torque de la tensión $T$ (confundiendo el ángulo con la horizontal con el ángulo respecto de la varilla).",
+        "Olvidar el peso propio de la varilla aplicado en su centro geométrico $L/2$."
+      ],
+      "formulas_clave": [
+        "\\sum \\tau_A = T L\\operatorname{sen}\\phi_T - P_v\\frac{L}{2}\\cos\\alpha - Q x\\cos\\alpha = 0",
+        "\\phi_T = 37^\\circ + 37^\\circ = 74^\\circ\\quad (\\text{entre varilla y cuerda})",
+        "\\sum F_x = 0,\\quad \\sum F_y = 0\\text{ (para hallar } R_A \\text{)}"
+      ],
+      "ids_relacionados": [
+        "u09-prac-04",
+        "u09-prac-02",
+        "u09-teo-01"
+      ],
+      "imagen": "figures/u09_varilla_equilibrio.svg"
+    },
+    {
+      "id": "ej-u09-04",
+      "unidad": 9,
+      "titulo": "Momento de torsión resultante de fuerzas coplanares (Final UTN-FRC)",
+      "frecuencia": "alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Final 04/07/2022 (Ej. 4), Guía 2024 Unidad 9",
+      "por_que_se_toma": "Evalúa directamente la definición vectorial de momento $\\tau = r F \\operatorname{sen}\\phi$, el concepto de brazo de palanca nulo para fuerzas colineales con el pivote y la suma algebraica con signos de giro.",
+      "enunciado_modelo": "Sobre una llave que gira en torno al punto $A$ (brazo $AB = 30\\text{ cm}$) se aplican en el extremo $B$ tres fuerzas de módulo $100\\text{ N}$ cada una: $F_1$ a $30^\\circ$ por encima de la prolongación de $AB$ (giro antihorario), $F_2$ colineal a lo largo de $AB$ ($0^\\circ$) y $F_3$ perpendicular hacia abajo ($90^\\circ$, giro horario). Calcule el momento de torsión resultante respecto de $A$.",
+      "estrategia_pasos": [
+        "Convertí la distancia a metros ($r = 0{,}30\\text{ m}$) y adoptá una convención explícita: antihorario ($+$), horario ($-$).",
+        "Calculá $\\tau_1 = +r F_1\\operatorname{sen}30^\\circ$.",
+        "Observá que la línea de acción de $F_2$ pasa por el pivote $A$ ($\\phi_2 = 0^\\circ$), por lo tanto $\\tau_2 = 0$.",
+        "Calculá $\\tau_3 = -r F_3\\operatorname{sen}90^\\circ$ y sumá algebraicamente $\\tau_A = \\tau_1 + \\tau_2 + \\tau_3$."
+      ],
+      "resolucion_resumida": "Con $r = 0{,}30\\text{ m}$ y convención antihorario ($+$):\n- $\\tau_1 = +0{,}30 \\times 100 \\times \\operatorname{sen}30^\\circ = +15{,}0\\text{ N}\\cdot\\text{m}$.\n- $\\tau_2 = 0{,}30 \\times 100 \\times \\operatorname{sen}0^\\circ = 0\\text{ N}\\cdot\\text{m}$.\n- $\\tau_3 = -0{,}30 \\times 100 \\times \\operatorname{sen}90^\\circ = -30{,}0\\text{ N}\\cdot\\text{m}$.\nResultante: $\\tau_A = +15{,}0 + 0 - 30{,}0 = -15{,}0\\text{ N}\\cdot\\text{m}$ (módulo $15\\text{ N}\\cdot\\text{m}$, sentido horario).",
+      "errores_tipicos": [
+        "Sumar todos los momentos con el mismo signo sin respetar si tienden a girar horario o antihorario.",
+        "Usar $\\cos 30^\\circ$ en vez de $\\operatorname{sen}30^\\circ$ cuando el ángulo se mide respecto de la barra $AB$."
+      ],
+      "formulas_clave": [
+        "\\vec{\\tau}_A = \\vec{r}_{AB} \\times \\vec{F} \\implies |\\tau_A| = r\\,F\\operatorname{sen}\\phi",
+        "\\tau_{\\text{res}} = \\sum \\tau_i\\text{ (respetando signo }+ / -\\text{)}",
+        "\\text{Línea de acción pasa por } A \\implies \\tau = 0"
+      ],
+      "ids_relacionados": [
+        "u09-prac-05",
+        "u09-teo-04",
+        "u09-teo-16"
+      ],
+      "imagen": "figures/u09_llave_torques.svg"
+    },
+    {
+      "id": "ej-u09-05",
+      "unidad": 9,
+      "titulo": "Viga horizontal simplemente apoyada con peso propio y carga descentrada",
+      "frecuencia": "muy_alta",
+      "tipo_examen": "Parcial y Final",
+      "referencias_finales": "Guía 2024 Unidad 9, Parciales 2",
+      "por_que_se_toma": "Es la base de toda estática de vigas y puentes: enseña a elegir el punto de momentos sobre uno de los apoyos para desacoplar incógnitas y verificar luego con $\\sum F_y = 0$.",
+      "enunciado_modelo": "Una viga horizontal uniforme de longitud $L = 6{,}0\\text{ m}$ y peso propio $P_v = 600\\text{ N}$ descansa sobre dos apoyos simples en sus extremos $A$ (izquierdo) y $B$ (derecho). Si se coloca una carga puntual $Q = 900\\text{ N}$ a $x_Q = 2{,}0\\text{ m}$ del apoyo $A$, calcule las reacciones verticales $R_A$ y $R_B$ en los apoyos.",
+      "estrategia_pasos": [
+        "Ubicá el peso propio $P_v$ exactamente en el centro de gravedad $L/2 = 3{,}0\\text{ m}$ y la carga $Q$ en $x_Q = 2{,}0\\text{ m}$.",
+        "Planteá $\\sum\\tau_A = 0$ alrededor del apoyo izquierdo $A$: así $R_A$ tiene brazo nulo y despejás $R_B$ directamente.",
+        "Aplicá la 1.ª condición de equilibrio $\\sum F_y = R_A + R_B - P_v - Q = 0$ para hallar $R_A$.",
+        "Verificá intuitivamente: como $Q$ está más cerca de $A$ que de $B$, debe cumplirse $R_A > R_B$."
+      ],
+      "resolucion_resumida": "Momentos respecto de $A$ ($\\sum\\tau_A = 0$):\n$R_B(6{,}0) - 600(3{,}0) - 900(2{,}0) = 0 \\implies R_B = \\frac{1800 + 1800}{6{,}0} = 600\\text{ N}$.\nEquilibrio vertical ($\\sum F_y = 0$):\n$R_A = P_v + Q - R_B = 600 + 900 - 600 = 900\\text{ N}$.\n(Check en $B$: $900\\times 6 = 600\\times 3 + 900\\times 4 = 5400\\text{ N}\\cdot\\text{m}$).",
+      "errores_tipicos": [
+        "Repartir las cargas por mitad ($R_A = R_B = 750\\text{ N}$) ignorando que la carga $Q$ está descentrada.",
+        "Olvidar incluir el peso propio de la viga en $\\frac{L}{2}$."
+      ],
+      "formulas_clave": [
+        "\\sum \\tau_A = R_B L - P_v\\frac{L}{2} - Q x_Q = 0",
+        "\\sum F_y = R_A + R_B - P_v - Q = 0",
+        "x_Q < \\frac{L}{2} \\implies R_A > R_B"
+      ],
+      "ids_relacionados": [
+        "u09-prac-12",
+        "u09-prac-10",
+        "u09-teo-07",
+        "u09-teo-12"
+      ],
+      "imagen": "figures/u09_viga_apoyada.svg"
     },
     {
       "id": "ej-u10-01",

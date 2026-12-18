@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-labelledby="title desc">
+  <title id="title">Movimiento relativo en cruce de río</title>
+  <desc id="desc">Barco apuntando río arriba a un ángulo theta para compensar la corriente y cruzar perpendicularmente.</desc>
+  <rect x="3" y="3" width="674" height="374" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <text x="340.0" y="28.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">Cruce perpendicular de un río (Movimiento relativo)</text>
+  <rect x="44" y="90.0" width="290" height="206.0" fill="#DBEAFE" opacity="0.65" />
+  <line x1="44" y1="90.0" x2="334" y2="90.0" stroke="#2B2118" stroke-width="2.6" />
+  <line x1="44" y1="296.0" x2="334" y2="296.0" stroke="#2B2118" stroke-width="2.6" />
+  <text x="189.0" y="77.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Orilla opuesta (B)</text>
+  <text x="189.0" y="316.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Orilla de partida (A)</text>
+  <line x1="56" y1="90.0" x2="56" y2="296.0" stroke="none" />
+  <g>
+    <line x1="76.0" y1="94.9" x2="76.0" y2="291.1" stroke="#655343" stroke-width="1.8" />
+    <polygon points="76.0,90.0 73.1,97.0 78.9,97.0" fill="#655343" />
+    <polygon points="76.0,296.0 73.1,289.0 78.9,289.0" fill="#655343" />
+  </g>
+  <text x="66.0" y="197.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="end">L</text>
+  <g>
+    <line x1="110.0" y1="150.0" x2="169.6" y2="150.0" stroke="#1D4ED8" stroke-width="2.2" stroke-linecap="round" />
+    <polygon points="175.0,150.0 167.5,153.3 167.5,146.7" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="248.0" y1="222.0" x2="309.6" y2="222.0" stroke="#1D4ED8" stroke-width="2.2" stroke-linecap="round" />
+    <polygon points="315.0,222.0 307.5,225.3 307.5,218.7" fill="#1D4ED8" />
+  </g>
+  <text x="142.0" y="139.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#1D4ED8" text-anchor="middle">Corriente v_A/T</text>
+  <line x1="225.0" y1="296.0" x2="225.0" y2="90.0" stroke="#15803D" stroke-width="2.2" stroke-dasharray="6 4" />
+  <g>
+    <line x1="225.0" y1="274.0" x2="225.0" y2="209.8" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="225.0,204.0 228.5,212.0 221.5,212.0" fill="#15803D" />
+  </g>
+  <circle cx="225.0" cy="296.0" r="4.5" fill="#2B2118" />
+  <circle cx="225.0" cy="90.0" r="4.5" fill="#15803D" />
+  <g>
+    <line x1="225.0" y1="296.0" x2="165.7" y2="216.9" stroke="#B91C1C" stroke-width="2.8" stroke-linecap="round" />
+    <polygon points="162.0,212.0 170.1,216.6 164.1,221.0" fill="#B91C1C" />
+  </g>
+  <path d="M 225.0 248.0 A 48.0 48.0 0 0 0 196.2 257.6" fill="none" stroke="#B45309" stroke-width="1.8" />
+  <text x="204.0" y="240.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="middle">θ</text>
+  <text x="157.0" y="206.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">Proa (v_B/A)</text>
+  <text x="237.0" y="234.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="start">v_B/T</text>
+  <rect x="358" y="64" width="290" height="260" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
+  <text x="503.0" y="88.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2B2118" text-anchor="middle">Triángulo vectorial de velocidades</text>
+  <g>
+    <line x1="515.0" y1="268.0" x2="410.9" y2="129.2" stroke="#B91C1C" stroke-width="3.0" stroke-linecap="round" />
+    <polygon points="407.0,124.0 415.6,128.8 409.2,133.6" fill="#B91C1C" />
+  </g>
+  <g>
+    <line x1="407.0" y1="124.0" x2="508.5" y2="124.0" stroke="#1D4ED8" stroke-width="3.0" stroke-linecap="round" />
+    <polygon points="515.0,124.0 506.0,128.0 506.0,120.0" fill="#1D4ED8" />
+  </g>
+  <g>
+    <line x1="515.0" y1="268.0" x2="515.0" y2="130.5" stroke="#15803D" stroke-width="3.2" stroke-linecap="round" />
+    <polygon points="515.0,124.0 519.0,133.0 511.0,133.0" fill="#15803D" />
+  </g>
+  <polyline points="502.0,124.0 502.0,137.0 515.0,137.0" fill="none" stroke="#2B2118" stroke-width="1.5" />
+  <path d="M 515.0 224.0 A 44.0 44.0 0 0 0 488.6 232.8" fill="none" stroke="#B45309" stroke-width="1.8" />
+  <text x="495.0" y="216.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B45309" text-anchor="middle">θ</text>
+  <text x="447.0" y="204.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#B91C1C" text-anchor="end">v_B/A</text>
+  <text x="461.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="middle">v_A/T</text>
+  <text x="525.0" y="200.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="start">v_B/T</text>
+  <text x="503.0" y="294.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">v_B/T = √(v_B/A² - v_A/T²)</text>
+  <text x="503.0" y="312.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#655343" text-anchor="middle">sen θ = v_A/T / v_B/A   |   t = L / v_B/T</text>
+  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">Vectores:  v_B/T = v_B/A + v_A/T  (rumbo inclinado río arriba para anular la deriva)</text>
+</svg>

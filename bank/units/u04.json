@@ -109,7 +109,8 @@
     "explicacion": "La aceleración del sistema es:\n$a = \\frac{(m_p - m_L)g}{m_p + m_L} = \\frac{(56{,}0 - 30{,}0)(9{,}8)}{56{,}0 + 30{,}0} = \\frac{254{,}8}{86{,}0} \\approx 2{,}963\\text{ m/s}^2$.\nReemplazando en la ecuación de la carga que sube ($T - m_L g = m_L a$):\n$T = m_L(g + a) = 30{,}0(9{,}8 + 2{,}963) \\approx 382{,}88\\text{ N}$.",
     "fuente": "Examen Final Física I UTN-FRC (04/07/2022), Ej. 2b (Data/Finales/Copia de F 04.07. 2022.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u04_maquina_atwood.svg"
   },
   {
     "id": "u04-prac-02",
@@ -289,7 +290,8 @@
     "explicacion": "1) Aceleración del sistema: $a = \\frac{m_B g}{m_A + m_B} = \\frac{4{,}0 \\times 9{,}8}{6{,}0 + 4{,}0} = 3{,}92\\text{ m/s}^2$.\n2) Tensión sobre el carrito: $T = m_A a = 6{,}0 \\times 3{,}92 = 23{,}52\\text{ N}$.",
     "fuente": "Variante numérica de Examen Final Física I UTN-FRC (2023), Problema 4d (Data/Finales/Copia de F 2023.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u04_mesa_polea_bloques.svg"
   },
   {
     "id": "u04-prac-07",
@@ -323,7 +325,8 @@
     "explicacion": "La fuerza motriz neta es $(m_2 - m_1)g$ sobre la masa total $(m_1 + m_2)$:\n$a = \\frac{(20{,}0 - 12{,}0)(9{,}8)}{20{,}0 + 12{,}0} = \\frac{8{,}0 \\times 9{,}8}{32{,}0} = 2{,}45\\text{ m/s}^2$.",
     "fuente": "Variante numérica de Examen Final Física I UTN-FRC (04/07/2022), Ej. 2b (Data/Finales/Copia de F 04.07. 2022.jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u04_maquina_atwood.svg"
   },
   {
     "id": "u04-prac-09",
@@ -521,7 +524,8 @@
     "explicacion": "Dividiendo ambas ecuaciones de equilibrio vertical y dinámica radial: $\\tan\\theta = \\frac{v^2}{gR} = \\frac{400}{9{,}8 \\times 80} \\approx 0{,}5102$.\nPor lo tanto, $\\theta = \\arctan(0{,}5102) \\approx 27{,}03^\\circ$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 5 (Sec. 5.4); Serway 7ª ed., Cap. 6",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u04_curva_peralte.svg"
   },
   {
     "id": "u04-prac-15",

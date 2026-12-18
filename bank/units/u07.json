@@ -126,7 +126,8 @@
     "explicacion": "El desplazamiento angular total es $\\theta = 12 \\times 2\\pi = 24\\pi\\text{ rad}$.\nComo parte del reposo con aceleración angular constante:\n$\\omega_f = \\frac{2\\theta}{t} = \\frac{48\\pi}{9{,}8} \\approx 15{,}39\\text{ rad/s}$.\nLa aceleración centrípeta final en el borde es:\n$a_c = \\omega_f^2 r = (15{,}39)^2 \\times 0{,}025 \\approx 5{,}92\\text{ m/s}^2$.",
     "fuente": "Examen Final Física I UTN-FRC, Ej. 4d (Data/Finales/Copia de Final aa (2).jpeg)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u07_carrete_pesa.svg"
   },
   {
     "id": "u07-prac-03",
@@ -178,7 +179,8 @@
     "explicacion": "Igualando aceleraciones tangenciales en la correa: $\\alpha_2 = \\alpha_1 \\frac{r_1}{r_2} = 6{,}0 \\times \\frac{0{,}15}{0{,}45} = 2{,}0\\text{ rad/s}^2$.\nEl ángulo girado por la polea mayor en $10\\text{ s}$ desde el reposo es:\n$\\theta_2 = \\frac{1}{2}\\alpha_2 t^2 = \\frac{1}{2}(2{,}0)(10)^2 = 100\\text{ rad}$.\nPasando a vueltas: $N_2 = \\frac{100}{2\\pi} \\approx 15{,}92\\text{ vueltas}$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 7; Sears-Zemansky 12ª ed., Vol. 1, Cap. 9",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u07_poleas_correa.svg"
   },
   {
     "id": "u07-teo-06",
@@ -307,7 +309,8 @@
     "explicacion": "1) Desplazamiento angular: $\\theta = \\frac{1}{2}(8{,}0)(5{,}0)^2 = 100\\text{ rad}$.\n2) Longitud desenrollada: $s = \\theta r = 100 \\times 0{,}050 = 5{,}0\\text{ m}$.",
     "fuente": "Variante Final Física I UTN-FRC (Data/Finales/Copia de Final aa (2).jpeg, Ej. 4)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u07_carrete_pesa.svg"
   },
   {
     "id": "u07-prac-08",
@@ -487,7 +490,8 @@
     "explicacion": "Al no deslizar la correa, todos sus puntos tienen la misma rapidez tangencial $v = \\omega_1 R_1 = \\omega_2 R_2$.\nDespejando: $\\omega_2 = \\omega_1 \\frac{R_1}{R_2} = 120 \\times \\frac{0{,}10}{0{,}25} = 48\\text{ rad/s}$.",
     "fuente": "Nueva Guía de Física I-2024, Unidad 7",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u07_poleas_correa.svg"
   },
   {
     "id": "u07-prac-13",
@@ -538,7 +542,8 @@
     "explicacion": "$a_t = \\alpha R = 12 \\times 0{,}20 = 2{,}4\\text{ m/s}^2$ y $a_n = \\omega^2 R = 25 \\times 0{,}20 = 5{,}0\\text{ m/s}^2$.\nLa aceleración total resulta $a = \\sqrt{2{,}4^2 + 5{,}0^2} = \\sqrt{30{,}76} \\approx 5{,}55\\text{ m/s}^2$.",
     "fuente": "Sears-Zemansky 12ª ed., Vol. 1, Cap. 9 (Sec. 9.3)",
     "estado": "aprobada",
-    "editada_manualmente": false
+    "editada_manualmente": false,
+    "imagen": "figures/u07_aceleracion_rotor.svg"
   },
   {
     "id": "u07-teo-16",

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" role="img" aria-labelledby="title desc">
+  <title id="title">Acoplamiento de discos coaxiales</title>
+  <desc id="desc">Disco superior en reposo cae coaxialmente sobre disco inferior giratorio acoplándose por fricción interna.</desc>
+  <rect x="3" y="3" width="674" height="374" rx="14" fill="#FAF3DD" stroke="#2B2118" stroke-width="3" />
+  <text x="340.0" y="28.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#2B2118" text-anchor="middle">Acoplamiento coaxial de discos (conservación de L)</text>
+  <rect x="34" y="54" width="296" height="270" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
+  <text x="182.0" y="80.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="middle">Antes del acoplamiento</text>
+  <rect x="177.0" y="96" width="10" height="190" fill="#D5C7AE" stroke="#2B2118" stroke-width="1.6" />
+  <path d="M 92.0 240 L 92.0 255 A 90 21 0 0 0 272.0 255 L 272.0 240 Z" fill="#93C5FD" stroke="#2B2118" stroke-width="2" />
+  <ellipse cx="182.0" cy="240" rx="90" ry="21" fill="#DBEAFE" stroke="#2B2118" stroke-width="2" />
+  <path d="M 114.0 140 L 114.0 152 A 68 16 0 0 0 250.0 152 L 250.0 140 Z" fill="#FCA5A5" stroke="#2B2118" stroke-width="2" />
+  <ellipse cx="182.0" cy="140" rx="68" ry="16" fill="#FEE2E2" stroke="#2B2118" stroke-width="2" />
+  <rect x="177.0" y="96" width="10" height="44" fill="#D5C7AE" stroke="#2B2118" stroke-width="1.6" />
+  <g>
+    <line x1="262.0" y1="130.0" x2="262.0" y2="166.6" stroke="#B91C1C" stroke-width="2.4" stroke-linecap="round" />
+    <polygon points="262.0,172.0 258.7,164.5 265.3,164.5" fill="#B91C1C" />
+  </g>
+  <text x="318.0" y="122.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="end">Cae sin girar</text>
+  <text x="108.0" y="144.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#B91C1C" text-anchor="end">I₂, ω₂ = 0</text>
+  <text x="88.0" y="248.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="end">I₁</text>
+  <path d="M 132.0 270 A 54 13 0 0 0 232.0 270" fill="none" stroke="#1D4ED8" stroke-width="2.6" />
+  <g>
+    <line x1="222.0" y1="272.0" x2="231.1" y2="270.1" stroke="#1D4ED8" stroke-width="2.2" stroke-linecap="round" />
+    <polygon points="236.0,269.0 229.8,273.5 228.5,267.5" fill="#1D4ED8" />
+  </g>
+  <text x="182.0" y="308.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">ω₁ ≠ 0   (Lᵢ = I₁·ω₁)</text>
+  <rect x="350" y="54" width="296" height="270" rx="12" fill="#FFFDF7" stroke="#655343" stroke-width="1.6" />
+  <text x="498.0" y="80.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#15803D" text-anchor="middle">Después del acoplamiento</text>
+  <rect x="493.0" y="190" width="10" height="96" fill="#D5C7AE" stroke="#2B2118" stroke-width="1.6" />
+  <path d="M 408.0 244 L 408.0 259 A 90 21 0 0 0 588.0 259 L 588.0 244 Z" fill="#93C5FD" stroke="#2B2118" stroke-width="2" />
+  <ellipse cx="498.0" cy="244" rx="90" ry="21" fill="#DBEAFE" stroke="#2B2118" stroke-width="2" />
+  <path d="M 430.0 230 L 430.0 242 A 68 16 0 0 0 566.0 242 L 566.0 230 Z" fill="#FCA5A5" stroke="#2B2118" stroke-width="2" />
+  <ellipse cx="498.0" cy="230" rx="68" ry="16" fill="#FEE2E2" stroke="#2B2118" stroke-width="2" />
+  <rect x="493.0" y="190" width="10" height="40" fill="#D5C7AE" stroke="#2B2118" stroke-width="1.6" />
+  <path d="M 448.0 274 A 54 13 0 0 0 548.0 274" fill="none" stroke="#15803D" stroke-width="2.6" />
+  <g>
+    <line x1="538.0" y1="276.0" x2="547.1" y2="274.1" stroke="#15803D" stroke-width="2.2" stroke-linecap="round" />
+    <polygon points="552.0,273.0 545.8,277.5 544.5,271.5" fill="#15803D" />
+  </g>
+  <text x="498.0" y="308.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">ω_f = I₁·ω₁ / (I₁ + I₂)</text>
+  <text x="498.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#2B2118" text-anchor="middle">Torque externo neto τ_ext = 0</text>
+  <text x="498.0" y="136.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#15803D" text-anchor="middle">⇒ L_f = (I₁ + I₂)·ω_f = Lᵢ</text>
+  <text x="498.0" y="160.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="800" fill="#B91C1C" text-anchor="middle">¡K_f &lt; Kᵢ! (fricción interna disipa ΔK)</text>
+  <text x="340.0" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#655343" text-anchor="middle">La fricción entre discos es fuerza interna: conserva L pero reduce la energía cinética rotacional</text>
+</svg>
